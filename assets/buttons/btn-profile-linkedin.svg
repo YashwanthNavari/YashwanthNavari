@@ -3,7 +3,7 @@
   <desc>Clickable button for LINKEDIN</desc>
   
   <rect width="184" height="58" fill="#F7F8FA" />
-  <rect x="0.5" y="0.5" width="183" height="57" rx="5" fill="#FFFFFF" stroke="#D9DEE7" stroke-width="1" />
+  <rect x="0.5" y="0.5" width="183" height="57" rx="6" fill="#FFFFFF" stroke="#D9DEE7" stroke-width="1" />
   <line x1="0" y1="1" x2="184" y2="1" stroke="#3457D5" stroke-width="2" />
   <g transform="translate(12, 12)" fill="none" stroke="#3457D5" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect x="2.5" y="5" width="13" height="10" rx="1.2"/><path d="M6.5 5V3.5A1.5 1.5 0 0 1 8 2h2a1.5 1.5 0 0 1 1.5 1.5V5M2.5 9.5h13"/></g>
   <text x="36" y="25" font-family="'IBM Plex Mono', Consolas, 'Liberation Mono', monospace" font-size="10" font-weight="700" fill="#3457D5">LINKEDIN</text>

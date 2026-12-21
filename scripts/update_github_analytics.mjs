@@ -1,7 +1,7 @@
 import https from 'https';
 import fs from 'fs';
 import path from 'path';
-import { C, F, esc, icon, sectionFrame, writeSvg } from './atlas_design_system.mjs';
+import { C, F, esc, icon, creativeHeader, writeSvg } from './atlas_creative_ds.mjs';
 
 const USERNAME = 'YashwanthNavari';
 
@@ -9,7 +9,7 @@ function httpReq(url, opts = {}) {
   return new Promise((resolve, reject) => {
     const req = https.request(url, {
       method: opts.method || 'GET',
-      headers: { 'User-Agent': 'Engineering-Atlas-Signature-Analytics', ...(opts.headers || {}) },
+      headers: { 'User-Agent': 'Engineering-Atlas-Creative-Analytics', ...(opts.headers || {}) },
     }, (res) => {
       let data = '';
       res.on('data', (c) => (data += c));
@@ -155,22 +155,22 @@ function renderAll(data) {
   ];
   const ovCards = metrics.map((m, i) => `
   <g transform="translate(${48 + i * 174}, 126)">
-    <rect x="0" y="0" width="164" height="112" rx="6" fill="${C.surface}" stroke="${C.border}" stroke-width="1" />
-    <line x1="0" y1="0" x2="164" y2="0" stroke="${i === 1 ? C.accent : C.border}" stroke-width="2" />
+    <rect x="0" y="0" width="164" height="114" rx="8" fill="${C.surface}" stroke="${C.border}" stroke-width="1" filter="url(#elev)" />
+    <line x1="0" y1="0" x2="164" y2="0" stroke="${i === 1 ? C.accent : C.border}" stroke-width="2.5" />
     ${icon(m.ic, 12, 14, i === 1 ? C.accent : C.muted)}
     <text x="36" y="27" font-family="${F.mono}" font-size="8.5" font-weight="600" fill="${C.muted}">${esc(m.label)}</text>
-    <text x="14" y="68" font-family="${F.display}" font-size="28" font-weight="700" fill="${i === 1 ? C.accent : C.ink}">${esc(m.val)}</text>
+    <text x="14" y="68" font-family="${F.syne}" font-size="28" font-weight="800" fill="${i === 1 ? C.accent : C.ink}">${esc(m.val)}</text>
     <text x="14" y="94" font-family="${F.mono}" font-size="9" fill="${C.muted}">${esc(m.sub)}</text>
   </g>`).join('');
 
   writeSvg('28-github-account-overview.svg', `
-  ${sectionFrame(960, 270, '13', 'GITHUB ANALYTICS · OVERVIEW', 'Account-Wide Engineering Record', `Synchronized ${todayStr} — account metrics are distinct from curated portfolio counts.`, `SYNCED ${todayStr}`)}
+  ${creativeHeader(960, 270, '13', 'GITHUB ANALYTICS · OVERVIEW', 'Account-Wide', 'Engineering Record', `Synchronized ${todayStr} — account metrics are distinct from curated portfolio counts.`, `SYNCED ${todayStr}`)}
   ${ovCards}
-`, 960, 270, 'GitHub Account Overview', 'Verified GitHub account metrics.');
+`, 960, 270, 'GitHub Account Overview V3', 'Verified GitHub account metrics.');
 
   // 29 — CONTRIBUTION CALENDAR (960x260)
   const sortedDays = [...days].sort((a, b) => a.date.localeCompare(b.date));
-  const levelColors = ['#EEF1F6', '#D9DEE7', '#98ACE6', '#5C7BE0', '#3457D5'];
+  const levelColors = ['#EEF1F6', '#D9DEE7', '#98ACE6', '#5A78DF', '#3457D5'];
   let cells = '';
   sortedDays.forEach((d, idx) => {
     const week = Math.floor(idx / 7);
@@ -178,13 +178,13 @@ function renderAll(data) {
     if (week < 53) {
       const cx = 64 + week * 15.8;
       const cy = 136 + dow * 12.5;
-      cells += `<rect x="${cx.toFixed(1)}" y="${cy.toFixed(1)}" width="11.5" height="9.5" rx="2" fill="${levelColors[d.level] || levelColors[0]}" />`;
+      cells += `<rect x="${cx.toFixed(1)}" y="${cy.toFixed(1)}" width="11.5" height="9.5" rx="2.5" fill="${levelColors[d.level] || levelColors[0]}" />`;
     }
   });
 
   writeSvg('29-github-contribution-calendar.svg', `
-  ${sectionFrame(960, 260, '13', 'GITHUB ANALYTICS · CALENDAR', '365-Day Contribution Heatmap', `${activeDays} active days with ${totalContributions ?? 0} total public contributions over the last 12 months.`)}
-  <rect x="48" y="122" width="864" height="122" rx="6" fill="${C.surface}" stroke="${C.border}" stroke-width="1" />
+  ${creativeHeader(960, 260, '13', 'GITHUB ANALYTICS · CALENDAR', '365-Day Contribution', 'Heatmap', `${activeDays} active days with ${totalContributions ?? 0} total public contributions over the last 12 months.`)}
+  <rect x="48" y="122" width="864" height="122" rx="8" fill="${C.surface}" stroke="${C.border}" stroke-width="1" filter="url(#elev)" />
   ${cells}
   <text x="64" y="234" font-family="${F.mono}" font-size="9" fill="${C.muted}">INTENSITY SCALE: LESS</text>
   <rect x="190" y="225" width="10" height="10" rx="2" fill="${levelColors[0]}" stroke="${C.border}" stroke-width="0.5" />
@@ -193,9 +193,9 @@ function renderAll(data) {
   <rect x="232" y="225" width="10" height="10" rx="2" fill="${levelColors[3]}" />
   <rect x="246" y="225" width="10" height="10" rx="2" fill="${levelColors[4]}" />
   <text x="264" y="234" font-family="${F.mono}" font-size="9" fill="${C.muted}">MORE</text>
-`, 960, 260, 'GitHub Contribution Calendar', '365-day contribution calendar heatmap.');
+`, 960, 260, 'GitHub Contribution Calendar V3', '365-day contribution calendar heatmap.');
 
-  // 30 — MONTHLY TRENDS (960x310)
+  // 30 — MONTHLY TRENDS (960x330)
   const monthTotals = {};
   const weekdayTotals = [0, 0, 0, 0, 0, 0, 0];
   for (const d of days) {
@@ -205,7 +205,7 @@ function renderAll(data) {
   }
   const months = Object.entries(monthTotals).sort((a, b) => a[0].localeCompare(b[0])).slice(-12);
   const maxM = Math.max(1, ...months.map(([, v]) => v));
-  const cX = 76, cY = 148, cW = 468, cH = 112;
+  const cX = 76, cY = 158, cW = 468, cH = 116;
   const pts = months.map(([ym, v], i) => ({
     x: cX + (months.length > 1 ? (i / (months.length - 1)) * cW : cW / 2),
     y: cY + cH - (v / maxM) * cH,
@@ -227,44 +227,44 @@ function renderAll(data) {
   }).join('');
 
   const dotSvg = pts.map((p) => `
-    <circle cx="${p.x.toFixed(1)}" cy="${p.y.toFixed(1)}" r="${p.v === maxM ? 4.5 : 3}" fill="${p.v === maxM ? C.accent : C.surface}" stroke="${p.v === maxM ? C.surface : C.accent}" stroke-width="1.8" />
+    <circle cx="${p.x.toFixed(1)}" cy="${p.y.toFixed(1)}" r="${p.v === maxM ? 5 : 3}" fill="${p.v === maxM ? C.accent : C.surface}" stroke="${p.v === maxM ? C.surface : C.accent}" stroke-width="2" />
     <text x="${p.x.toFixed(1)}" y="${cY + cH + 18}" text-anchor="middle" font-family="${F.mono}" font-size="8.5" fill="${C.muted}">${p.m}</text>
   `).join('');
 
   const dowNames = ['Sun', 'Mon', 'Tue', 'Wed', 'Thu', 'Fri', 'Sat'];
   const maxD = Math.max(1, ...weekdayTotals);
   const dowSvg = weekdayTotals.map((v, i) => {
-    const y = 152 + i * 19;
+    const y = 162 + i * 20;
     const bw = Math.max(4, Math.round((v / maxD) * 168));
     return `
     <text x="616" y="${y + 10}" font-family="${F.mono}" font-size="9.5" fill="${C.ink}">${dowNames[i]}</text>
-    <rect x="652" y="${y + 1}" width="168" height="10" rx="3" fill="${C.tint}" />
-    <rect x="652" y="${y + 1}" width="${bw}" height="10" rx="3" fill="${v === maxD ? C.accent : C.ink}" opacity="${v === maxD ? '1' : '0.75'}" />
-    <text x="892" y="${y + 10}" text-anchor="end" font-family="${F.mono}" font-size="9.5" fill="${C.muted}">${v}</text>`;
+    <rect x="652" y="${y + 1}" width="168" height="10" rx="5" fill="${C.tint}" />
+    <rect x="652" y="${y + 1}" width="${bw}" height="10" rx="5" fill="${v === maxD ? C.accent : C.ink}" opacity="${v === maxD ? '1' : '0.75'}" />
+    <text x="892" y="${y + 10}" text-anchor="end" font-family="${F.mono}" font-size="9.5" font-weight="600" fill="${v === maxD ? C.accent : C.muted}">${v}</text>`;
   }).join('');
 
   const peakM = months.reduce((b, c) => (c[1] > b[1] ? c : b), ['N/A', 0]);
   writeSvg('30-github-monthly-trends.svg', `
+  ${creativeHeader(960, 330, '13', 'GITHUB ANALYTICS · TRENDS', 'Monthly & Weekly', 'Contribution Patterns', `Verified 12-month contribution curve with peak activity in ${peakM[0]} (${peakM[1]} contributions).`)}
   <defs>
-    <linearGradient id="areaCobalt" x1="0%" y1="0%" x2="0%" y2="100%">
-      <stop offset="0%" stop-color="${C.accent}" stop-opacity="0.22" />
+    <linearGradient id="v3Area" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="${C.accent}" stop-opacity="0.28" />
       <stop offset="100%" stop-color="${C.accent}" stop-opacity="0.01" />
     </linearGradient>
   </defs>
-  ${sectionFrame(960, 310, '13', 'GITHUB ANALYTICS · TRENDS', 'Monthly & Weekly Contribution Patterns', `Verified 12-month contribution curve with peak activity in ${peakM[0]} (${peakM[1]} contributions).`)}
-  <rect x="48" y="122" width="524" height="168" rx="6" fill="${C.surface}" stroke="${C.border}" stroke-width="1" />
-  <text x="68" y="142" font-family="${F.mono}" font-size="9.5" font-weight="600" fill="${C.accent}">MONTHLY CONTRIBUTION CURVE</text>
+  <rect x="48" y="126" width="524" height="182" rx="8" fill="${C.surface}" stroke="${C.border}" stroke-width="1" filter="url(#elev)" />
+  <text x="68" y="148" font-family="${F.mono}" font-size="9.5" font-weight="600" fill="${C.accent}">MONTHLY CONTRIBUTION CURVE</text>
   ${gridY}
-  ${areaD ? `<path d="${areaD}" fill="url(#areaCobalt)" />` : ''}
-  ${pathD ? `<path d="${pathD}" fill="none" stroke="${C.accent}" stroke-width="2" />` : ''}
+  ${areaD ? `<path d="${areaD}" fill="url(#v3Area)" />` : ''}
+  ${pathD ? `<path d="${pathD}" fill="none" stroke="${C.accent}" stroke-width="2.2" />` : ''}
   ${dotSvg}
 
-  <rect x="592" y="122" width="320" height="168" rx="6" fill="${C.surface}" stroke="${C.border}" stroke-width="1" />
-  <text x="616" y="142" font-family="${F.mono}" font-size="9.5" font-weight="600" fill="${C.accent}">WEEKDAY CADENCE</text>
+  <rect x="592" y="126" width="320" height="182" rx="8" fill="${C.surface}" stroke="${C.border}" stroke-width="1" filter="url(#elev)" />
+  <text x="616" y="148" font-family="${F.mono}" font-size="9.5" font-weight="600" fill="${C.accent}">WEEKDAY CADENCE</text>
   ${dowSvg}
-`, 960, 310, 'GitHub Monthly and Weekly Trends', 'Smooth area chart of monthly contributions and weekday cadence.');
+`, 960, 330, 'GitHub Monthly Trends V3', 'Smooth area chart of monthly contributions and weekday cadence.');
 
-  // 31 — LANGUAGE ANALYSIS (960x340)
+  // 31 — LANGUAGE ANALYSIS (960x346)
   const totalBytes = Object.values(langBytes).reduce((a, b) => a + b, 0) || 1;
   const sortedBytes = Object.entries(langBytes).sort((a, b) => b[1] - a[1]);
   const topLangs = sortedBytes.slice(0, 6);
@@ -276,44 +276,44 @@ function renderAll(data) {
   const topRepoLangs = Object.entries(repoLangCounts).sort((a, b) => b[1] - a[1]).slice(0, 6);
 
   const byteRows = topLangs.map(([lang, bytes], i) => {
-    const y = 160 + i * 26;
+    const y = 164 + i * 26;
     const pct = ((bytes / totalBytes) * 100).toFixed(1);
     const bw = Math.max(6, Math.round((bytes / totalBytes) * 200));
     const mb = bytes >= 1048576 ? `${(bytes / 1048576).toFixed(2)} MB` : `${Math.round(bytes / 1024)} KB`;
     return `
   <text x="68" y="${y + 11}" font-family="${F.mono}" font-size="10" fill="${C.ink}">${esc(lang)}</text>
-  <rect x="178" y="${y + 2}" width="200" height="10" rx="3" fill="${C.tint}" />
-  <rect x="178" y="${y + 2}" width="${bw}" height="10" rx="3" fill="${i === 0 ? C.accent : C.ink}" opacity="${i === 0 ? '1' : String(Math.max(0.35, 0.85 - i * 0.1))}" />
+  <rect x="178" y="${y + 2}" width="200" height="10" rx="5" fill="${C.tint}" />
+  <rect x="178" y="${y + 2}" width="${bw}" height="10" rx="5" fill="${i === 0 ? C.accent : C.ink}" opacity="${i === 0 ? '1' : String(Math.max(0.35, 0.85 - i * 0.1))}" />
   <text x="488" y="${y + 11}" text-anchor="end" font-family="${F.mono}" font-size="9.5" fill="${C.muted}">${pct}% (${mb})</text>`;
   }).join('');
 
   const repoRows = topRepoLangs.map(([lang, cnt], i) => {
-    const y = 160 + i * 26;
+    const y = 164 + i * 26;
     const bw = Math.max(8, Math.round((cnt / repos.length) * 140));
     return `
   <text x="546" y="${y + 11}" font-family="${F.mono}" font-size="10" fill="${C.ink}">${esc(lang)}</text>
-  <rect x="676" y="${y + 2}" width="140" height="10" rx="3" fill="${C.tint}" />
-  <rect x="676" y="${y + 2}" width="${bw}" height="10" rx="3" fill="${i === 0 ? C.accent : C.ink}" opacity="${i === 0 ? '1' : String(Math.max(0.35, 0.85 - i * 0.1))}" />
+  <rect x="676" y="${y + 2}" width="140" height="10" rx="5" fill="${C.tint}" />
+  <rect x="676" y="${y + 2}" width="${bw}" height="10" rx="5" fill="${i === 0 ? C.accent : C.ink}" opacity="${i === 0 ? '1' : String(Math.max(0.35, 0.85 - i * 0.1))}" />
   <text x="892" y="${y + 11}" text-anchor="end" font-family="${F.mono}" font-size="9.5" fill="${C.muted}">${cnt} repos</text>`;
   }).join('');
 
   writeSvg('31-github-language-analysis.svg', `
-  ${sectionFrame(960, 340, '13', 'GITHUB ANALYTICS · LANGUAGES', 'Code Volume & Primary Languages', `${(totalBytes / 1048576).toFixed(2)} MB indexed across ${repos.length} public repositories.`)}
-  <rect x="48" y="122" width="460" height="198" rx="6" fill="${C.surface}" stroke="${C.border}" stroke-width="1" />
-  <text x="68" y="146" font-family="${F.mono}" font-size="9.5" font-weight="600" fill="${C.accent}">BYTE-WEIGHTED VOLUME</text>
+  ${creativeHeader(960, 346, '13', 'GITHUB ANALYTICS · LANGUAGES', 'Code Volume &', 'Primary Languages', `${(totalBytes / 1048576).toFixed(2)} MB indexed across ${repos.length} public repositories.`)}
+  <rect x="48" y="126" width="460" height="198" rx="8" fill="${C.surface}" stroke="${C.border}" stroke-width="1" filter="url(#elev)" />
+  <text x="68" y="150" font-family="${F.mono}" font-size="9.5" font-weight="600" fill="${C.accent}">BYTE-WEIGHTED VOLUME</text>
   ${byteRows}
 
-  <rect x="526" y="122" width="386" height="198" rx="6" fill="${C.surface}" stroke="${C.border}" stroke-width="1" />
-  <text x="546" y="146" font-family="${F.mono}" font-size="9.5" font-weight="600" fill="${C.accent}">PRIMARY REPOSITORY LANGUAGE</text>
+  <rect x="526" y="126" width="386" height="198" rx="8" fill="${C.surface}" stroke="${C.border}" stroke-width="1" filter="url(#elev)" />
+  <text x="546" y="150" font-family="${F.mono}" font-size="9.5" font-weight="600" fill="${C.accent}">PRIMARY REPOSITORY LANGUAGE</text>
   ${repoRows}
-`, 960, 340, 'GitHub Language Analysis', 'Byte-weighted language distribution and primary repository counts.');
+`, 960, 346, 'GitHub Language Analysis V3', 'Byte-weighted language distribution and primary repository counts.');
 
-  // 32 — REPOSITORY RANKINGS (960x350)
+  // 32 — REPOSITORY RANKINGS (960x356)
   const topStarred = [...repos].sort((a, b) => b.stargazers_count - a.stargazers_count || b.pushed_at.localeCompare(a.pushed_at)).slice(0, 6);
   const recentPushed = [...repos].sort((a, b) => b.pushed_at.localeCompare(a.pushed_at)).slice(0, 6);
 
   const starList = topStarred.map((r, i) => {
-    const y = 156 + i * 28;
+    const y = 160 + i * 28;
     return `
   <line x1="68" y1="${y}" x2="448" y2="${y}" stroke="${C.border}" stroke-width="0.7" />
   <text x="68" y="${y + 19}" font-family="${F.mono}" font-size="10" fill="${C.ink}">${esc(r.name.slice(0, 26))}</text>
@@ -322,7 +322,7 @@ function renderAll(data) {
   }).join('');
 
   const recentList = recentPushed.map((r, i) => {
-    const y = 156 + i * 28;
+    const y = 160 + i * 28;
     return `
   <line x1="512" y1="${y}" x2="892" y2="${y}" stroke="${C.border}" stroke-width="0.7" />
   <text x="512" y="${y + 19}" font-family="${F.mono}" font-size="10" fill="${C.ink}">${esc(r.name.slice(0, 25))}</text>
@@ -331,15 +331,15 @@ function renderAll(data) {
   }).join('');
 
   writeSvg('32-github-repository-rankings.svg', `
-  ${sectionFrame(960, 350, '13', 'GITHUB ANALYTICS · REPOSITORIES', 'Most-Starred & Recently Updated', `${originalRepos} original repositories and ${forkedRepos} forks.`)}
-  <rect x="48" y="122" width="420" height="208" rx="6" fill="${C.surface}" stroke="${C.border}" stroke-width="1" />
-  <text x="68" y="144" font-family="${F.mono}" font-size="9.5" font-weight="600" fill="${C.accent}">MOST-STARRED REPOSITORIES</text>
+  ${creativeHeader(960, 356, '13', 'GITHUB ANALYTICS · REPOSITORIES', 'Most-Starred &', 'Recently Updated', `${originalRepos} original repositories and ${forkedRepos} forks.`)}
+  <rect x="48" y="126" width="420" height="208" rx="8" fill="${C.surface}" stroke="${C.border}" stroke-width="1" filter="url(#elev)" />
+  <text x="68" y="148" font-family="${F.mono}" font-size="9.5" font-weight="600" fill="${C.accent}">MOST-STARRED REPOSITORIES</text>
   ${starList}
 
-  <rect x="492" y="122" width="420" height="208" rx="6" fill="${C.surface}" stroke="${C.border}" stroke-width="1" />
-  <text x="512" y="144" font-family="${F.mono}" font-size="9.5" font-weight="600" fill="${C.accent}">RECENTLY UPDATED REPOSITORIES</text>
+  <rect x="492" y="126" width="420" height="208" rx="8" fill="${C.surface}" stroke="${C.border}" stroke-width="1" filter="url(#elev)" />
+  <text x="512" y="148" font-family="${F.mono}" font-size="9.5" font-weight="600" fill="${C.accent}">RECENTLY UPDATED REPOSITORIES</text>
   ${recentList}
-`, 960, 350, 'GitHub Repository Rankings', 'Most-starred and recently updated repositories.');
+`, 960, 356, 'GitHub Repository Rankings V3', 'Most-starred and recently updated repositories.');
 
   // 33 — DEVELOPMENT ACTIVITY (960x270)
   const pushCount = events.filter((e) => e.type === 'PushEvent').length;
@@ -360,17 +360,17 @@ function renderAll(data) {
 
   const devCards = devMetrics.map((m, i) => `
   <g transform="translate(${48 + i * 220}, 126)">
-    <rect x="0" y="0" width="206" height="110" rx="6" fill="${C.surface}" stroke="${C.border}" stroke-width="1" />
-    <line x1="0" y1="0" x2="206" y2="0" stroke="${i === 0 ? C.accent : C.border}" stroke-width="2" />
+    <rect x="0" y="0" width="206" height="112" rx="8" fill="${C.surface}" stroke="${C.border}" stroke-width="1" filter="url(#elev)" />
+    <line x1="0" y1="0" x2="206" y2="0" stroke="${i === 0 ? C.accent : C.border}" stroke-width="2.5" />
     <text x="16" y="26" font-family="${F.mono}" font-size="9" font-weight="600" fill="${C.muted}">${esc(m.k)}</text>
-    <text x="16" y="68" font-family="${F.display}" font-size="28" font-weight="700" fill="${i === 0 ? C.accent : C.ink}">${esc(m.v)}</text>
+    <text x="16" y="68" font-family="${F.syne}" font-size="28" font-weight="800" fill="${i === 0 ? C.accent : C.ink}">${esc(m.v)}</text>
     <text x="16" y="92" font-family="${F.mono}" font-size="9" fill="${C.muted}">${esc(m.s)}</text>
   </g>`).join('');
 
   writeSvg('33-github-development-activity.svg', `
-  ${sectionFrame(960, 270, '13', 'GITHUB ANALYTICS · ACTIVITY', 'Development Activity Breakdown', graphqlActivity ? 'Synchronized from GitHub GraphQL contributionsCollection.' : 'Synchronized from GitHub REST API & contribution calendar (GraphQL runs in Actions).')}
+  ${creativeHeader(960, 270, '13', 'GITHUB ANALYTICS · ACTIVITY', 'Development Activity', 'Breakdown', graphqlActivity ? 'Synchronized from GitHub GraphQL contributionsCollection.' : 'Synchronized from GitHub REST API & contribution calendar (GraphQL runs in Actions).')}
   ${devCards}
-`, 960, 270, 'GitHub Development Activity', 'Verified development activity breakdown.');
+`, 960, 270, 'GitHub Development Activity V3', 'Verified development activity breakdown.');
 }
 
 loadData()
