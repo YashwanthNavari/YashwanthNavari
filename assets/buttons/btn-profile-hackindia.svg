@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 184 56" width="100%" role="img" aria-label="HACKINDIA">
+  <title>HACKINDIA</title>
+  <desc>Clickable button for HACKINDIA</desc>
+  <rect width="184" height="56" fill="#F7F8FA" />
+  
+  <rect x="0.5" y="0.5" width="183" height="55" fill="#FFFFFF" stroke="#D9DEE7" stroke-width="1" />
+  <line x1="0" y1="1" x2="184" y2="1" stroke="#3457D5" stroke-width="2" />
+  <text x="14" y="23" font-family="'IBM Plex Mono', Consolas, 'Liberation Mono', monospace" font-size="10" font-weight="700" fill="#3457D5" letter-spacing="1">HACKINDIA</text>
+  <text x="14" y="42" font-family="'IBM Plex Mono', Consolas, 'Liberation Mono', monospace" font-size="8.5" fill="#151922">navari_yashwanth_reddy</text>
+
+</svg>

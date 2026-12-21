@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 399" width="100%" role="img" aria-label="NeuroVision &amp; DeepFER-Live — Real-Time Vision">
+  <title>NeuroVision &amp; DeepFER-Live — Real-Time Vision</title>
+  <desc>Deliver custom YOLO object detection (NeuroVision) and live 7-class facial emotion classification (DeepFER-Live).</desc>
+  <rect width="960" height="399" fill="#F7F8FA" />
+  
+  <rect x="0.5" y="0.5" width="959" height="398" fill="#F7F8FA" stroke="#D9DEE7" stroke-width="1" />
+  <line x1="0" y1="2" x2="960" y2="2" stroke="#3457D5" stroke-width="2" />
+
+  <text x="48" y="34" font-family="'IBM Plex Mono', Consolas, 'Liberation Mono', monospace" font-size="10" fill="#3457D5" letter-spacing="1.6">CASE STUDY 09 // OBJECT DETECTION · EMOTION CNN</text>
+  <text x="912" y="34" text-anchor="end" font-family="'IBM Plex Mono', Consolas, 'Liberation Mono', monospace" font-size="9.5" fill="#667085">DEPLOYED (NEUROVISION) · COMPLETED (DEEPFER)</text>
+  <line x1="48" y1="46" x2="912" y2="46" stroke="#D9DEE7" stroke-width="1" />
+  <text x="48" y="82" font-family="'Space Grotesk', 'Segoe UI', Arial, sans-serif" font-size="24" font-weight="700" fill="#151922">NeuroVision &amp; DeepFER-Live — Real-Time Vision</text>
+  <line x1="48" y1="98" x2="912" y2="98" stroke="#D9DEE7" stroke-width="1" />
+
+  <!-- Row 1: Problem & Objective -->
+  <rect x="48" y="114" width="420" height="68" fill="#FFFFFF" stroke="#D9DEE7" stroke-width="1" />
+  <text x="64" y="136" font-family="'IBM Plex Mono', Consolas, 'Liberation Mono', monospace" font-size="9.5" fill="#3457D5">PROBLEM</text>
+  <text x="64" y="156" font-family="'Manrope', 'Segoe UI', Arial, sans-serif" font-size="12" font-weight="400" fill="#151922">Real-time video analytics require balanced precision/recall</text>
+  <text x="64" y="173" font-family="'Manrope', 'Segoe UI', Arial, sans-serif" font-size="12" font-weight="400" fill="#151922">and low-latency frame processing on standard hardware.</text>
+
+  <rect x="492" y="114" width="420" height="68" fill="#FFFFFF" stroke="#D9DEE7" stroke-width="1" />
+  <text x="508" y="136" font-family="'IBM Plex Mono', Consolas, 'Liberation Mono', monospace" font-size="9.5" fill="#3457D5">OBJECTIVE</text>
+  <text x="508" y="156" font-family="'Manrope', 'Segoe UI', Arial, sans-serif" font-size="12" font-weight="400" fill="#151922">Deliver custom YOLO object detection (NeuroVision) and live</text>
+  <text x="508" y="173" font-family="'Manrope', 'Segoe UI', Arial, sans-serif" font-size="12" font-weight="400" fill="#151922">7-class facial emotion classification (DeepFER-Live).</text>
+
+  <!-- Row 2: Solution & Engineering Contribution -->
+  <rect x="48" y="204" width="420" height="85" fill="#FFFFFF" stroke="#D9DEE7" stroke-width="1" />
+  <text x="64" y="226" font-family="'IBM Plex Mono', Consolas, 'Liberation Mono', monospace" font-size="9.5" fill="#3457D5">SOLUTION &amp; ARCHITECTURE</text>
+  <text x="64" y="246" font-family="'Manrope', 'Segoe UI', Arial, sans-serif" font-size="12" font-weight="400" fill="#151922">Annotated and augmented custom datasets for YOLO fine-tuning</text>
+  <text x="64" y="263" font-family="'Manrope', 'Segoe UI', Arial, sans-serif" font-size="12" font-weight="400" fill="#151922">with OpenCV inference, plus a custom FER-2013 CNN in</text>
+  <text x="64" y="280" font-family="'Manrope', 'Segoe UI', Arial, sans-serif" font-size="12" font-weight="400" fill="#151922">TensorFlow/Keras.</text>
+
+  <rect x="492" y="204" width="420" height="85" fill="#FFFFFF" stroke="#D9DEE7" stroke-width="1" />
+  <text x="508" y="226" font-family="'IBM Plex Mono', Consolas, 'Liberation Mono', monospace" font-size="9.5" fill="#3457D5">ENGINEERING CONTRIBUTION</text>
+  <text x="508" y="246" font-family="'Manrope', 'Segoe UI', Arial, sans-serif" font-size="12" font-weight="400" fill="#151922">Trained and evaluated mAP detection models and integrated</text>
+  <text x="508" y="263" font-family="'Manrope', 'Segoe UI', Arial, sans-serif" font-size="12" font-weight="400" fill="#151922">real-time OpenCV webcam bounding-box pipelines.</text>
+
+  <!-- Architecture Mini Flow -->
+  
+  <g>
+    <rect x="48" y="307" width="192" height="44" fill="#F7F8FA" stroke="#3457D5" stroke-width="1" />
+    <text x="144" y="333" text-anchor="middle" font-family="'IBM Plex Mono', Consolas, 'Liberation Mono', monospace" font-size="9.5" font-weight="600" fill="#151922">Video / Webcam Frame</text>
+    <line x1="240" y1="329" x2="268" y2="329" stroke="#3457D5" stroke-width="1.2" />
+         <polygon points="272,329 266,325.5 266,332.5" fill="#3457D5" />
+  </g>
+  <g>
+    <rect x="272" y="307" width="192" height="44" fill="#F7F8FA" stroke="#D9DEE7" stroke-width="1" />
+    <text x="368" y="333" text-anchor="middle" font-family="'IBM Plex Mono', Consolas, 'Liberation Mono', monospace" font-size="9.5" font-weight="600" fill="#151922">OpenCV Preprocess</text>
+    <line x1="464" y1="329" x2="492" y2="329" stroke="#3457D5" stroke-width="1.2" />
+         <polygon points="496,329 490,325.5 490,332.5" fill="#3457D5" />
+  </g>
+  <g>
+    <rect x="496" y="307" width="192" height="44" fill="#F7F8FA" stroke="#D9DEE7" stroke-width="1" />
+    <text x="592" y="333" text-anchor="middle" font-family="'IBM Plex Mono', Consolas, 'Liberation Mono', monospace" font-size="9.5" font-weight="600" fill="#151922">YOLO / FER-2013 CNN</text>
+    <line x1="688" y1="329" x2="716" y2="329" stroke="#3457D5" stroke-width="1.2" />
+         <polygon points="720,329 714,325.5 714,332.5" fill="#3457D5" />
+  </g>
+  <g>
+    <rect x="720" y="307" width="192" height="44" fill="#F7F8FA" stroke="#3457D5" stroke-width="1" />
+    <text x="816" y="333" text-anchor="middle" font-family="'IBM Plex Mono', Consolas, 'Liberation Mono', monospace" font-size="9.5" font-weight="600" fill="#151922">Live Overlay UI</text>
+    
+  </g>
+
+  <!-- Stack Footer -->
+  <text x="48" y="373" font-family="'IBM Plex Mono', Consolas, 'Liberation Mono', monospace" font-size="10" fill="#667085">STACK: <tspan fill="#151922">Python · YOLO · OpenCV · TensorFlow / Keras · React 19 · TypeScript · Vite</tspan></text>
+
+</svg>

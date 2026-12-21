@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 320" width="100%" role="img" aria-label="Verified Certifications">
+  <title>Verified Certifications</title>
+  <desc>14 verified certifications grouped by engineering domain.</desc>
+  <rect width="960" height="320" fill="#F7F8FA" />
+  
+  <rect x="0.5" y="0.5" width="959" height="319" fill="#F7F8FA" stroke="#D9DEE7" stroke-width="1" />
+  <line x1="0" y1="2" x2="960" y2="2" stroke="#3457D5" stroke-width="2" />
+  <text x="48" y="34" font-family="'IBM Plex Mono', Consolas, 'Liberation Mono', monospace" font-size="10" fill="#3457D5" letter-spacing="1.8">SECTION 12 // VERIFIED CERTIFICATIONS (14 CREDENTIALS)</text>
+  <text x="912" y="34" text-anchor="end" font-family="'IBM Plex Mono', Consolas, 'Liberation Mono', monospace" font-size="10" fill="#667085">COURSERA · HACKERRANK</text>
+  <line x1="48" y1="46" x2="912" y2="46" stroke="#D9DEE7" stroke-width="1" />
+  <text x="48" y="80" font-family="'Space Grotesk', 'Segoe UI', Arial, sans-serif" font-size="24" font-weight="700" fill="#151922">Academic &amp; Technical Credentials by Domain</text>
+
+  <rect x="48" y="102" width="420" height="92" fill="#FFFFFF" stroke="#D9DEE7" stroke-width="1" />
+  <text x="64" y="124" font-family="'IBM Plex Mono', Consolas, 'Liberation Mono', monospace" font-size="9.5" fill="#3457D5">SOFTWARE &amp; ALGORITHMS</text>
+  <text x="64" y="146" font-family="'Manrope', 'Segoe UI', Arial, sans-serif" font-size="12" fill="#151922">· Duke University — Java Programming &amp; Problem Solving</text>
+  <text x="64" y="164" font-family="'Manrope', 'Segoe UI', Arial, sans-serif" font-size="12" fill="#151922">· Univ. of Alberta — Object-Oriented Design &amp; Patterns</text>
+  <text x="64" y="182" font-family="'Manrope', 'Segoe UI', Arial, sans-serif" font-size="12" fill="#151922">· Packt — DSA in Python · HackerRank — React &amp; Go</text>
+
+  <rect x="492" y="102" width="420" height="92" fill="#FFFFFF" stroke="#D9DEE7" stroke-width="1" />
+  <text x="508" y="124" font-family="'IBM Plex Mono', Consolas, 'Liberation Mono', monospace" font-size="9.5" fill="#3457D5">IOT &amp; EMBEDDED SYSTEMS</text>
+  <text x="508" y="146" font-family="'Manrope', 'Segoe UI', Arial, sans-serif" font-size="12" fill="#151922">· UC Irvine — The Arduino Platform &amp; C Programming</text>
+  <text x="508" y="164" font-family="'Manrope', 'Segoe UI', Arial, sans-serif" font-size="12" fill="#151922">· UC Irvine — Interfacing with Arduino Microcontroller</text>
+  <text x="508" y="182" font-family="'Manrope', 'Segoe UI', Arial, sans-serif" font-size="12" fill="#667085">Embedded C, GPIO, UART/SPI/I2C hardware buses</text>
+
+  <rect x="48" y="208" width="420" height="90" fill="#FFFFFF" stroke="#D9DEE7" stroke-width="1" />
+  <text x="64" y="230" font-family="'IBM Plex Mono', Consolas, 'Liberation Mono', monospace" font-size="9.5" fill="#3457D5">SECURITY &amp; EMERGING SYSTEMS</text>
+  <text x="64" y="252" font-family="'Manrope', 'Segoe UI', Arial, sans-serif" font-size="12" fill="#151922">· NYU Tandon — Cyber Attacks &amp; Defensive Systems</text>
+  <text x="64" y="270" font-family="'Manrope', 'Segoe UI', Arial, sans-serif" font-size="12" fill="#151922">· Fractal Analytics — Quantum Computing For Everyone</text>
+  <text x="64" y="288" font-family="'Manrope', 'Segoe UI', Arial, sans-serif" font-size="12" fill="#151922">· Technion — Nanotechnology and Nanosensors</text>
+
+  <rect x="492" y="208" width="420" height="90" fill="#FFFFFF" stroke="#D9DEE7" stroke-width="1" />
+  <text x="508" y="230" font-family="'IBM Plex Mono', Consolas, 'Liberation Mono', monospace" font-size="9.5" fill="#3457D5">COMMUNICATION &amp; CLOUD EXPOSURE</text>
+  <text x="508" y="252" font-family="'Manrope', 'Segoe UI', Arial, sans-serif" font-size="12" fill="#151922">· Georgia Tech — Professional Technical Communications</text>
+  <text x="508" y="270" font-family="'Manrope', 'Segoe UI', Arial, sans-serif" font-size="12" fill="#667085">Plus applied AWS &amp; AI project credentials (14 total)</text>
+
+</svg>

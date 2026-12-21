@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 416" width="100%" role="img" aria-label="DeveloperZip — Native Project Packager">
+  <title>DeveloperZip — Native Project Packager</title>
+  <desc>Provide a fast, cross-platform desktop utility that inspects project trees and strips non-essential build artifacts safely.</desc>
+  <rect width="960" height="416" fill="#F7F8FA" />
+  
+  <rect x="0.5" y="0.5" width="959" height="415" fill="#F7F8FA" stroke="#D9DEE7" stroke-width="1" />
+  <line x1="0" y1="2" x2="960" y2="2" stroke="#3457D5" stroke-width="2" />
+
+  <text x="48" y="34" font-family="'IBM Plex Mono', Consolas, 'Liberation Mono', monospace" font-size="10" fill="#3457D5" letter-spacing="1.6">CASE STUDY 10 // SYSTEMS TOOLING · DESKTOP APP</text>
+  <text x="912" y="34" text-anchor="end" font-family="'IBM Plex Mono', Consolas, 'Liberation Mono', monospace" font-size="9.5" fill="#667085">COMPLETED &amp; DEPLOYED (GITHUB PAGES + TAURI)</text>
+  <line x1="48" y1="46" x2="912" y2="46" stroke="#D9DEE7" stroke-width="1" />
+  <text x="48" y="82" font-family="'Space Grotesk', 'Segoe UI', Arial, sans-serif" font-size="24" font-weight="700" fill="#151922">DeveloperZip — Native Project Packager</text>
+  <line x1="48" y1="98" x2="912" y2="98" stroke="#D9DEE7" stroke-width="1" />
+
+  <!-- Row 1: Problem & Objective -->
+  <rect x="48" y="114" width="420" height="85" fill="#FFFFFF" stroke="#D9DEE7" stroke-width="1" />
+  <text x="64" y="136" font-family="'IBM Plex Mono', Consolas, 'Liberation Mono', monospace" font-size="9.5" fill="#3457D5">PROBLEM</text>
+  <text x="64" y="156" font-family="'Manrope', 'Segoe UI', Arial, sans-serif" font-size="12" font-weight="400" fill="#151922">Archiving or sharing developer repositories manually often</text>
+  <text x="64" y="173" font-family="'Manrope', 'Segoe UI', Arial, sans-serif" font-size="12" font-weight="400" fill="#151922">includes bloated dependency folders like node_modules and</text>
+  <text x="64" y="190" font-family="'Manrope', 'Segoe UI', Arial, sans-serif" font-size="12" font-weight="400" fill="#151922">build caches.</text>
+
+  <rect x="492" y="114" width="420" height="85" fill="#FFFFFF" stroke="#D9DEE7" stroke-width="1" />
+  <text x="508" y="136" font-family="'IBM Plex Mono', Consolas, 'Liberation Mono', monospace" font-size="9.5" fill="#3457D5">OBJECTIVE</text>
+  <text x="508" y="156" font-family="'Manrope', 'Segoe UI', Arial, sans-serif" font-size="12" font-weight="400" fill="#151922">Provide a fast, cross-platform desktop utility that inspects</text>
+  <text x="508" y="173" font-family="'Manrope', 'Segoe UI', Arial, sans-serif" font-size="12" font-weight="400" fill="#151922">project trees and strips non-essential build artifacts</text>
+  <text x="508" y="190" font-family="'Manrope', 'Segoe UI', Arial, sans-serif" font-size="12" font-weight="400" fill="#151922">safely.</text>
+
+  <!-- Row 2: Solution & Engineering Contribution -->
+  <rect x="48" y="221" width="420" height="85" fill="#FFFFFF" stroke="#D9DEE7" stroke-width="1" />
+  <text x="64" y="243" font-family="'IBM Plex Mono', Consolas, 'Liberation Mono', monospace" font-size="9.5" fill="#3457D5">SOLUTION &amp; ARCHITECTURE</text>
+  <text x="64" y="263" font-family="'Manrope', 'Segoe UI', Arial, sans-serif" font-size="12" font-weight="400" fill="#151922">Native Tauri v2 + Rust backend analyzing Node.js, Rust,</text>
+  <text x="64" y="280" font-family="'Manrope', 'Segoe UI', Arial, sans-serif" font-size="12" font-weight="400" fill="#151922">Python, and Java project structures with a React 18.2 +</text>
+  <text x="64" y="297" font-family="'Manrope', 'Segoe UI', Arial, sans-serif" font-size="12" font-weight="400" fill="#151922">TypeScript UI.</text>
+
+  <rect x="492" y="221" width="420" height="85" fill="#FFFFFF" stroke="#D9DEE7" stroke-width="1" />
+  <text x="508" y="243" font-family="'IBM Plex Mono', Consolas, 'Liberation Mono', monospace" font-size="9.5" fill="#3457D5">ENGINEERING CONTRIBUTION</text>
+  <text x="508" y="263" font-family="'Manrope', 'Segoe UI', Arial, sans-serif" font-size="12" font-weight="400" fill="#151922">Built Rust directory walker and artifact filter rules</text>
+  <text x="508" y="280" font-family="'Manrope', 'Segoe UI', Arial, sans-serif" font-size="12" font-weight="400" fill="#151922">preserving repository integrity while reducing bundle size.</text>
+
+  <!-- Architecture Mini Flow -->
+  
+  <g>
+    <rect x="48" y="324" width="192" height="44" fill="#F7F8FA" stroke="#3457D5" stroke-width="1" />
+    <text x="144" y="350" text-anchor="middle" font-family="'IBM Plex Mono', Consolas, 'Liberation Mono', monospace" font-size="9.5" font-weight="600" fill="#151922">Project Directory</text>
+    <line x1="240" y1="346" x2="268" y2="346" stroke="#3457D5" stroke-width="1.2" />
+         <polygon points="272,346 266,342.5 266,349.5" fill="#3457D5" />
+  </g>
+  <g>
+    <rect x="272" y="324" width="192" height="44" fill="#F7F8FA" stroke="#D9DEE7" stroke-width="1" />
+    <text x="368" y="350" text-anchor="middle" font-family="'IBM Plex Mono', Consolas, 'Liberation Mono', monospace" font-size="9.5" font-weight="600" fill="#151922">Rust Tree Analyzer</text>
+    <line x1="464" y1="346" x2="492" y2="346" stroke="#3457D5" stroke-width="1.2" />
+         <polygon points="496,346 490,342.5 490,349.5" fill="#3457D5" />
+  </g>
+  <g>
+    <rect x="496" y="324" width="192" height="44" fill="#F7F8FA" stroke="#D9DEE7" stroke-width="1" />
+    <text x="592" y="350" text-anchor="middle" font-family="'IBM Plex Mono', Consolas, 'Liberation Mono', monospace" font-size="9.5" font-weight="600" fill="#151922">Artifact Filter Rules</text>
+    <line x1="688" y1="346" x2="716" y2="346" stroke="#3457D5" stroke-width="1.2" />
+         <polygon points="720,346 714,342.5 714,349.5" fill="#3457D5" />
+  </g>
+  <g>
+    <rect x="720" y="324" width="192" height="44" fill="#F7F8FA" stroke="#3457D5" stroke-width="1" />
+    <text x="816" y="350" text-anchor="middle" font-family="'IBM Plex Mono', Consolas, 'Liberation Mono', monospace" font-size="9.5" font-weight="600" fill="#151922">Clean Zip Archive</text>
+    
+  </g>
+
+  <!-- Stack Footer -->
+  <text x="48" y="390" font-family="'IBM Plex Mono', Consolas, 'Liberation Mono', monospace" font-size="10" fill="#667085">STACK: <tspan fill="#151922">Tauri v2 · Rust · React 18.2 · TypeScript</tspan></text>
+
+</svg>

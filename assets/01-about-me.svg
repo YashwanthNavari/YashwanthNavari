@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 310" width="100%" role="img" aria-label="About Navari Yashwanth Reddy">
+  <title>About Navari Yashwanth Reddy</title>
+  <desc>Professional introduction covering academic background, engineering focus, and systems orientation.</desc>
+  <rect width="960" height="310" fill="#F7F8FA" />
+  
+  <rect x="0.5" y="0.5" width="959" height="309" fill="#F7F8FA" stroke="#D9DEE7" stroke-width="1" />
+  <line x1="0" y1="2" x2="960" y2="2" stroke="#3457D5" stroke-width="2" />
+  <text x="48" y="34" font-family="'IBM Plex Mono', Consolas, 'Liberation Mono', monospace" font-size="10" fill="#3457D5" letter-spacing="1.8">SECTION 01 // ABOUT ME</text>
+  <text x="912" y="34" text-anchor="end" font-family="'IBM Plex Mono', Consolas, 'Liberation Mono', monospace" font-size="10" fill="#667085">PROFESSIONAL PROFILE</text>
+  <line x1="48" y1="46" x2="912" y2="46" stroke="#D9DEE7" stroke-width="1" />
+  <text x="48" y="82" font-family="'Space Grotesk', 'Segoe UI', Arial, sans-serif" font-size="24" font-weight="700" fill="#151922">Connecting Data Science, AI &amp; Systems Engineering</text>
+
+  <text x="48" y="118" font-family="'Manrope', 'Segoe UI', Arial, sans-serif" font-size="13.5" font-weight="400" fill="#151922">I am Navari Yashwanth Reddy, a B.Tech Data Science undergraduate at</text>
+  <text x="48" y="139" font-family="'Manrope', 'Segoe UI', Arial, sans-serif" font-size="13.5" font-weight="400" fill="#151922">Woxsen University in Hyderabad, India. My engineering work connects</text>
+  <text x="48" y="160" font-family="'Manrope', 'Segoe UI', Arial, sans-serif" font-size="13.5" font-weight="400" fill="#151922">applied machine learning, computer vision, full-stack software</text>
+  <text x="48" y="181" font-family="'Manrope', 'Segoe UI', Arial, sans-serif" font-size="13.5" font-weight="400" fill="#151922">development, cloud infrastructure, and connected IoT hardware.</text>
+  <text x="48" y="198" font-family="'Manrope', 'Segoe UI', Arial, sans-serif" font-size="13.5" font-weight="400" fill="#667085">Rather than treating models as isolated experiments, I build the</text>
+  <text x="48" y="219" font-family="'Manrope', 'Segoe UI', Arial, sans-serif" font-size="13.5" font-weight="400" fill="#667085">complete engineering system around them: leakage-controlled data</text>
+  <text x="48" y="240" font-family="'Manrope', 'Segoe UI', Arial, sans-serif" font-size="13.5" font-weight="400" fill="#667085">pipelines, Grad-CAM and TreeSHAP explainability, typed FastAPI and</text>
+  <text x="48" y="261" font-family="'Manrope', 'Segoe UI', Arial, sans-serif" font-size="13.5" font-weight="400" fill="#667085">Express backends, SQLite WAL and PostgreSQL persistence, React and</text>
+  <text x="48" y="282" font-family="'Manrope', 'Segoe UI', Arial, sans-serif" font-size="13.5" font-weight="400" fill="#667085">Next.js interfaces, and Dockerized AWS deployments.</text>
+
+  <!-- Right architectural summary panel -->
+  <rect x="616" y="102" width="296" height="176" fill="#FFFFFF" stroke="#D9DEE7" stroke-width="1" />
+  <line x1="616" y1="102" x2="912" y2="102" stroke="#3457D5" stroke-width="2" />
+  <text x="636" y="130" font-family="'IBM Plex Mono', Consolas, 'Liberation Mono', monospace" font-size="9.5" fill="#3457D5" letter-spacing="1.2">CORE FOCUS</text>
+  <text x="636" y="158" font-family="'DM Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13" font-weight="600" fill="#151922">· Explainable Computer Vision</text>
+  <text x="636" y="184" font-family="'DM Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13" font-weight="600" fill="#151922">· Leakage-Controlled Tabular ML</text>
+  <text x="636" y="210" font-family="'DM Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13" font-weight="600" fill="#151922">· Full-Stack TypeScript &amp; FastAPI</text>
+  <text x="636" y="236" font-family="'DM Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13" font-weight="600" fill="#151922">· AWS, Docker &amp; CI/CD Assurance</text>
+  <text x="636" y="262" font-family="'DM Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13" font-weight="600" fill="#151922">· Registered IoT Hardware Design</text>
+
+</svg>

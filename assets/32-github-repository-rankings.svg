@@ -1,0 +1,89 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 320" width="100%" role="img" aria-label="GitHub Repository Rankings">
+  <title>GitHub Repository Rankings</title>
+  <desc>Most-starred and recently updated repositories.</desc>
+  <rect width="960" height="320" fill="#F7F8FA" />
+  
+  <rect x="0.5" y="0.5" width="959" height="319" fill="#F7F8FA" stroke="#D9DEE7" stroke-width="1" />
+  <line x1="0" y1="2" x2="960" y2="2" stroke="#3457D5" stroke-width="2" />
+  <text x="48" y="34" font-family="'IBM Plex Mono', Consolas, 'Liberation Mono', monospace" font-size="10" fill="#3457D5" letter-spacing="1.8">REPOSITORY RANKINGS // MOST-STARRED &amp; RECENTLY UPDATED</text>
+  <text x="912" y="34" text-anchor="end" font-family="'IBM Plex Mono', Consolas, 'Liberation Mono', monospace" font-size="10" fill="#667085">32 ORIGINAL · 0 FORKS</text>
+  <line x1="48" y1="46" x2="912" y2="46" stroke="#D9DEE7" stroke-width="1" />
+  <text x="48" y="74" font-family="'IBM Plex Mono', Consolas, 'Liberation Mono', monospace" font-size="9.5" fill="#667085">MOST-STARRED REPOSITORIES</text>
+  
+  <g transform="translate(48, 92)">
+    <line x1="0" y1="0" x2="404" y2="0" stroke="#D9DEE7" stroke-width="1" />
+    <text x="0" y="22" font-family="'IBM Plex Mono', Consolas, 'Liberation Mono', monospace" font-size="10.5" fill="#151922">yashwanth-portfolio</text>
+    <text x="276" y="22" font-family="'IBM Plex Mono', Consolas, 'Liberation Mono', monospace" font-size="9.5" fill="#667085">HTML</text>
+    <text x="404" y="22" text-anchor="end" font-family="'IBM Plex Mono', Consolas, 'Liberation Mono', monospace" font-size="10" fill="#3457D5">1 ★</text>
+  </g>
+  <g transform="translate(48, 126)">
+    <line x1="0" y1="0" x2="404" y2="0" stroke="#D9DEE7" stroke-width="1" />
+    <text x="0" y="22" font-family="'IBM Plex Mono', Consolas, 'Liberation Mono', monospace" font-size="10.5" fill="#151922">agrisathi--smart-farmer-assi</text>
+    <text x="276" y="22" font-family="'IBM Plex Mono', Consolas, 'Liberation Mono', monospace" font-size="9.5" fill="#667085">TypeScript</text>
+    <text x="404" y="22" text-anchor="end" font-family="'IBM Plex Mono', Consolas, 'Liberation Mono', monospace" font-size="10" fill="#3457D5">1 ★</text>
+  </g>
+  <g transform="translate(48, 160)">
+    <line x1="0" y1="0" x2="404" y2="0" stroke="#D9DEE7" stroke-width="1" />
+    <text x="0" y="22" font-family="'IBM Plex Mono', Consolas, 'Liberation Mono', monospace" font-size="10.5" fill="#151922">-Heart-Disease-Risk-Predicti</text>
+    <text x="276" y="22" font-family="'IBM Plex Mono', Consolas, 'Liberation Mono', monospace" font-size="9.5" fill="#667085">JavaScript</text>
+    <text x="404" y="22" text-anchor="end" font-family="'IBM Plex Mono', Consolas, 'Liberation Mono', monospace" font-size="10" fill="#3457D5">1 ★</text>
+  </g>
+  <g transform="translate(48, 194)">
+    <line x1="0" y1="0" x2="404" y2="0" stroke="#D9DEE7" stroke-width="1" />
+    <text x="0" y="22" font-family="'IBM Plex Mono', Consolas, 'Liberation Mono', monospace" font-size="10.5" fill="#151922">nuerovision-ml-platform</text>
+    <text x="276" y="22" font-family="'IBM Plex Mono', Consolas, 'Liberation Mono', monospace" font-size="9.5" fill="#667085">TypeScript</text>
+    <text x="404" y="22" text-anchor="end" font-family="'IBM Plex Mono', Consolas, 'Liberation Mono', monospace" font-size="10" fill="#3457D5">1 ★</text>
+  </g>
+  <g transform="translate(48, 228)">
+    <line x1="0" y1="0" x2="404" y2="0" stroke="#D9DEE7" stroke-width="1" />
+    <text x="0" y="22" font-family="'IBM Plex Mono', Consolas, 'Liberation Mono', monospace" font-size="10.5" fill="#151922">smart-campus-network</text>
+    <text x="276" y="22" font-family="'IBM Plex Mono', Consolas, 'Liberation Mono', monospace" font-size="9.5" fill="#667085">Python</text>
+    <text x="404" y="22" text-anchor="end" font-family="'IBM Plex Mono', Consolas, 'Liberation Mono', monospace" font-size="10" fill="#3457D5">1 ★</text>
+  </g>
+  <g transform="translate(48, 262)">
+    <line x1="0" y1="0" x2="404" y2="0" stroke="#D9DEE7" stroke-width="1" />
+    <text x="0" y="22" font-family="'IBM Plex Mono', Consolas, 'Liberation Mono', monospace" font-size="10.5" fill="#151922">Real-Time-Priority-Aware-Dis</text>
+    <text x="276" y="22" font-family="'IBM Plex Mono', Consolas, 'Liberation Mono', monospace" font-size="9.5" fill="#667085">Python</text>
+    <text x="404" y="22" text-anchor="end" font-family="'IBM Plex Mono', Consolas, 'Liberation Mono', monospace" font-size="10" fill="#3457D5">1 ★</text>
+  </g>
+  <line x1="480" y1="62" x2="480" y2="296" stroke="#D9DEE7" stroke-width="1" />
+  <text x="508" y="74" font-family="'IBM Plex Mono', Consolas, 'Liberation Mono', monospace" font-size="9.5" fill="#667085">RECENTLY UPDATED REPOSITORIES</text>
+  
+  <g transform="translate(508, 92)">
+    <line x1="0" y1="0" x2="404" y2="0" stroke="#D9DEE7" stroke-width="1" />
+    <text x="0" y="22" font-family="'IBM Plex Mono', Consolas, 'Liberation Mono', monospace" font-size="10.5" fill="#151922">DeveloperZip-Intelligent-P</text>
+    <text x="250" y="22" font-family="'IBM Plex Mono', Consolas, 'Liberation Mono', monospace" font-size="9.5" fill="#667085">TypeScript</text>
+    <text x="404" y="22" text-anchor="end" font-family="'IBM Plex Mono', Consolas, 'Liberation Mono', monospace" font-size="9.5" fill="#3457D5">2026-12-21</text>
+  </g>
+  <g transform="translate(508, 126)">
+    <line x1="0" y1="0" x2="404" y2="0" stroke="#D9DEE7" stroke-width="1" />
+    <text x="0" y="22" font-family="'IBM Plex Mono', Consolas, 'Liberation Mono', monospace" font-size="10.5" fill="#151922">DeepFER-Live</text>
+    <text x="250" y="22" font-family="'IBM Plex Mono', Consolas, 'Liberation Mono', monospace" font-size="9.5" fill="#667085">Python</text>
+    <text x="404" y="22" text-anchor="end" font-family="'IBM Plex Mono', Consolas, 'Liberation Mono', monospace" font-size="9.5" fill="#3457D5">2026-12-20</text>
+  </g>
+  <g transform="translate(508, 160)">
+    <line x1="0" y1="0" x2="404" y2="0" stroke="#D9DEE7" stroke-width="1" />
+    <text x="0" y="22" font-family="'IBM Plex Mono', Consolas, 'Liberation Mono', monospace" font-size="10.5" fill="#151922">yashwanth-portfolio</text>
+    <text x="250" y="22" font-family="'IBM Plex Mono', Consolas, 'Liberation Mono', monospace" font-size="9.5" fill="#667085">HTML</text>
+    <text x="404" y="22" text-anchor="end" font-family="'IBM Plex Mono', Consolas, 'Liberation Mono', monospace" font-size="9.5" fill="#3457D5">2026-12-20</text>
+  </g>
+  <g transform="translate(508, 194)">
+    <line x1="0" y1="0" x2="404" y2="0" stroke="#D9DEE7" stroke-width="1" />
+    <text x="0" y="22" font-family="'IBM Plex Mono', Consolas, 'Liberation Mono', monospace" font-size="10.5" fill="#151922">releascope</text>
+    <text x="250" y="22" font-family="'IBM Plex Mono', Consolas, 'Liberation Mono', monospace" font-size="9.5" fill="#667085">TypeScript</text>
+    <text x="404" y="22" text-anchor="end" font-family="'IBM Plex Mono', Consolas, 'Liberation Mono', monospace" font-size="9.5" fill="#3457D5">2026-12-20</text>
+  </g>
+  <g transform="translate(508, 228)">
+    <line x1="0" y1="0" x2="404" y2="0" stroke="#D9DEE7" stroke-width="1" />
+    <text x="0" y="22" font-family="'IBM Plex Mono', Consolas, 'Liberation Mono', monospace" font-size="10.5" fill="#151922">YashwanthNavari</text>
+    <text x="250" y="22" font-family="'IBM Plex Mono', Consolas, 'Liberation Mono', monospace" font-size="9.5" fill="#667085">Python</text>
+    <text x="404" y="22" text-anchor="end" font-family="'IBM Plex Mono', Consolas, 'Liberation Mono', monospace" font-size="9.5" fill="#3457D5">2026-12-16</text>
+  </g>
+  <g transform="translate(508, 262)">
+    <line x1="0" y1="0" x2="404" y2="0" stroke="#D9DEE7" stroke-width="1" />
+    <text x="0" y="22" font-family="'IBM Plex Mono', Consolas, 'Liberation Mono', monospace" font-size="10.5" fill="#151922">testingfile</text>
+    <text x="250" y="22" font-family="'IBM Plex Mono', Consolas, 'Liberation Mono', monospace" font-size="9.5" fill="#667085">TypeScript</text>
+    <text x="404" y="22" text-anchor="end" font-family="'IBM Plex Mono', Consolas, 'Liberation Mono', monospace" font-size="9.5" fill="#3457D5">2026-11-02</text>
+  </g>
+
+</svg>

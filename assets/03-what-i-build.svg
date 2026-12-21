@@ -1,0 +1,80 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 450" width="100%" role="img" aria-label="What I Build and How I Engineer">
+  <title>What I Build and How I Engineer</title>
+  <desc>Six engineering domains covering data science, AI/ML, full-stack, cloud/DevOps, IoT, and research.</desc>
+  <rect width="960" height="450" fill="#F7F8FA" />
+  
+  <rect x="0.5" y="0.5" width="959" height="449" fill="#F7F8FA" stroke="#D9DEE7" stroke-width="1" />
+  <line x1="0" y1="2" x2="960" y2="2" stroke="#3457D5" stroke-width="2" />
+  <text x="48" y="34" font-family="'IBM Plex Mono', Consolas, 'Liberation Mono', monospace" font-size="10" fill="#3457D5" letter-spacing="1.8">SECTION 03 // WHAT I BUILD &amp; HOW I ENGINEER</text>
+  <text x="912" y="34" text-anchor="end" font-family="'IBM Plex Mono', Consolas, 'Liberation Mono', monospace" font-size="10" fill="#667085">06 ENGINEERING DOMAINS</text>
+  <line x1="48" y1="46" x2="912" y2="46" stroke="#D9DEE7" stroke-width="1" />
+  <text x="48" y="80" font-family="'Space Grotesk', 'Segoe UI', Arial, sans-serif" font-size="24" font-weight="700" fill="#151922">Core Engineering Responsibilities Across the Stack</text>
+  
+  <g transform="translate(48, 104)">
+    <rect x="0" y="0" width="276" height="146" fill="#FFFFFF" stroke="#D9DEE7" stroke-width="1" />
+    <line x1="0" y1="0" x2="276" y2="0" stroke="#D9DEE7" stroke-width="2" />
+    <text x="16" y="26" font-family="'IBM Plex Mono', Consolas, 'Liberation Mono', monospace" font-size="10" fill="#3457D5">DOMAIN 01</text>
+    <text x="16" y="50" font-family="'Space Grotesk', 'Segoe UI', Arial, sans-serif" font-size="16.5" font-weight="700" fill="#151922">Data Science &amp; Analytics</text>
+    <line x1="16" y1="62" x2="260" y2="62" stroke="#D9DEE7" stroke-width="1" />
+    <text x="16" y="82" font-family="'Manrope', 'Segoe UI', Arial, sans-serif" font-size="12" font-weight="400" fill="#667085">Reproducible EDA, feature</text>
+  <text x="16" y="99" font-family="'Manrope', 'Segoe UI', Arial, sans-serif" font-size="12" font-weight="400" fill="#667085">engineering, Hadoop/Hive/PySpark</text>
+  <text x="16" y="116" font-family="'Manrope', 'Segoe UI', Arial, sans-serif" font-size="12" font-weight="400" fill="#667085">pipelines, and strict inside-fold</text>
+  <text x="16" y="133" font-family="'Manrope', 'Segoe UI', Arial, sans-serif" font-size="12" font-weight="400" fill="#667085">split isolation.</text>
+  </g>
+  <g transform="translate(342, 104)">
+    <rect x="0" y="0" width="276" height="146" fill="#FFFFFF" stroke="#D9DEE7" stroke-width="1" />
+    <line x1="0" y1="0" x2="276" y2="0" stroke="#3457D5" stroke-width="2" />
+    <text x="16" y="26" font-family="'IBM Plex Mono', Consolas, 'Liberation Mono', monospace" font-size="10" fill="#3457D5">DOMAIN 02</text>
+    <text x="16" y="50" font-family="'Space Grotesk', 'Segoe UI', Arial, sans-serif" font-size="16.5" font-weight="700" fill="#151922">AI &amp; Machine Learning</text>
+    <line x1="16" y1="62" x2="260" y2="62" stroke="#D9DEE7" stroke-width="1" />
+    <text x="16" y="82" font-family="'Manrope', 'Segoe UI', Arial, sans-serif" font-size="12" font-weight="400" fill="#667085">Supervised classification, CNNs,</text>
+  <text x="16" y="99" font-family="'Manrope', 'Segoe UI', Arial, sans-serif" font-size="12" font-weight="400" fill="#667085">transfer learning, SMOTE calibration,</text>
+  <text x="16" y="116" font-family="'Manrope', 'Segoe UI', Arial, sans-serif" font-size="12" font-weight="400" fill="#667085">Grad-CAM, TreeSHAP, and reliability</text>
+  <text x="16" y="133" font-family="'Manrope', 'Segoe UI', Arial, sans-serif" font-size="12" font-weight="400" fill="#667085">abstention.</text>
+  </g>
+  <g transform="translate(636, 104)">
+    <rect x="0" y="0" width="276" height="146" fill="#FFFFFF" stroke="#D9DEE7" stroke-width="1" />
+    <line x1="0" y1="0" x2="276" y2="0" stroke="#D9DEE7" stroke-width="2" />
+    <text x="16" y="26" font-family="'IBM Plex Mono', Consolas, 'Liberation Mono', monospace" font-size="10" fill="#3457D5">DOMAIN 03</text>
+    <text x="16" y="50" font-family="'Space Grotesk', 'Segoe UI', Arial, sans-serif" font-size="16.5" font-weight="700" fill="#151922">Full-Stack Engineering</text>
+    <line x1="16" y1="62" x2="260" y2="62" stroke="#D9DEE7" stroke-width="1" />
+    <text x="16" y="82" font-family="'Manrope', 'Segoe UI', Arial, sans-serif" font-size="12" font-weight="400" fill="#667085">React 18/19, Next.js 15, TypeScript,</text>
+  <text x="16" y="99" font-family="'Manrope', 'Segoe UI', Arial, sans-serif" font-size="12" font-weight="400" fill="#667085">FastAPI, Express, JWT/RBAC,</text>
+  <text x="16" y="116" font-family="'Manrope', 'Segoe UI', Arial, sans-serif" font-size="12" font-weight="400" fill="#667085">WebSockets, and SQLite WAL /</text>
+  <text x="16" y="133" font-family="'Manrope', 'Segoe UI', Arial, sans-serif" font-size="12" font-weight="400" fill="#667085">PostgreSQL.</text>
+  </g>
+  <g transform="translate(48, 268)">
+    <rect x="0" y="0" width="276" height="146" fill="#FFFFFF" stroke="#D9DEE7" stroke-width="1" />
+    <line x1="0" y1="0" x2="276" y2="0" stroke="#3457D5" stroke-width="2" />
+    <text x="16" y="26" font-family="'IBM Plex Mono', Consolas, 'Liberation Mono', monospace" font-size="10" fill="#3457D5">DOMAIN 04</text>
+    <text x="16" y="50" font-family="'Space Grotesk', 'Segoe UI', Arial, sans-serif" font-size="16.5" font-weight="700" fill="#151922">Cloud &amp; DevOps</text>
+    <line x1="16" y1="62" x2="260" y2="62" stroke="#D9DEE7" stroke-width="1" />
+    <text x="16" y="82" font-family="'Manrope', 'Segoe UI', Arial, sans-serif" font-size="12" font-weight="400" fill="#667085">AWS EC2, Amplify, S3, CloudWatch,</text>
+  <text x="16" y="99" font-family="'Manrope', 'Segoe UI', Arial, sans-serif" font-size="12" font-weight="400" fill="#667085">Docker Compose, Caddy automatic</text>
+  <text x="16" y="116" font-family="'Manrope', 'Segoe UI', Arial, sans-serif" font-size="12" font-weight="400" fill="#667085">HTTPS, and GitHub Actions CI/CD</text>
+  <text x="16" y="133" font-family="'Manrope', 'Segoe UI', Arial, sans-serif" font-size="12" font-weight="400" fill="#667085">gates.</text>
+  </g>
+  <g transform="translate(342, 268)">
+    <rect x="0" y="0" width="276" height="146" fill="#FFFFFF" stroke="#D9DEE7" stroke-width="1" />
+    <line x1="0" y1="0" x2="276" y2="0" stroke="#D9DEE7" stroke-width="2" />
+    <text x="16" y="26" font-family="'IBM Plex Mono', Consolas, 'Liberation Mono', monospace" font-size="10" fill="#3457D5">DOMAIN 05</text>
+    <text x="16" y="50" font-family="'Space Grotesk', 'Segoe UI', Arial, sans-serif" font-size="16.5" font-weight="700" fill="#151922">IoT &amp; Embedded Systems</text>
+    <line x1="16" y1="62" x2="260" y2="62" stroke="#D9DEE7" stroke-width="1" />
+    <text x="16" y="82" font-family="'Manrope', 'Segoe UI', Arial, sans-serif" font-size="12" font-weight="400" fill="#667085">ESP32, Arduino, Embedded C/C++,</text>
+  <text x="16" y="99" font-family="'Manrope', 'Segoe UI', Arial, sans-serif" font-size="12" font-weight="400" fill="#667085">UART/SPI/I2C serial buses,</text>
+  <text x="16" y="116" font-family="'Manrope', 'Segoe UI', Arial, sans-serif" font-size="12" font-weight="400" fill="#667085">duty-cycled power, and registered M2M</text>
+  <text x="16" y="133" font-family="'Manrope', 'Segoe UI', Arial, sans-serif" font-size="12" font-weight="400" fill="#667085">hardware.</text>
+  </g>
+  <g transform="translate(636, 268)">
+    <rect x="0" y="0" width="276" height="146" fill="#FFFFFF" stroke="#D9DEE7" stroke-width="1" />
+    <line x1="0" y1="0" x2="276" y2="0" stroke="#D9DEE7" stroke-width="2" />
+    <text x="16" y="26" font-family="'IBM Plex Mono', Consolas, 'Liberation Mono', monospace" font-size="10" fill="#3457D5">DOMAIN 06</text>
+    <text x="16" y="50" font-family="'Space Grotesk', 'Segoe UI', Arial, sans-serif" font-size="16.5" font-weight="700" fill="#151922">Research &amp; System Design</text>
+    <line x1="16" y1="62" x2="260" y2="62" stroke="#D9DEE7" stroke-width="1" />
+    <text x="16" y="82" font-family="'Manrope', 'Segoe UI', Arial, sans-serif" font-size="12" font-weight="400" fill="#667085">Empirical ablations, latency vs.</text>
+  <text x="16" y="99" font-family="'Manrope', 'Segoe UI', Arial, sans-serif" font-size="12" font-weight="400" fill="#667085">accuracy benchmarking, and</text>
+  <text x="16" y="116" font-family="'Manrope', 'Segoe UI', Arial, sans-serif" font-size="12" font-weight="400" fill="#667085">risk-calibrated multi-agent</text>
+  <text x="16" y="133" font-family="'Manrope', 'Segoe UI', Arial, sans-serif" font-size="12" font-weight="400" fill="#667085">orchestration.</text>
+  </g>
+
+</svg>

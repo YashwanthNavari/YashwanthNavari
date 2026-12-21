@@ -1,4 +1,4 @@
-name: The Signature — GitHub Analytics Sync
+name: Engineering Atlas — GitHub Analytics Sync
 
 on:
   schedule:
@@ -22,7 +22,7 @@ jobs:
         with:
           node-version: "20"
 
-      - name: Generate Editorial GitHub Analytics SVGs
+      - name: Generate Engineering Atlas GitHub Analytics SVGs
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: node scripts/update_github_analytics.mjs
@@ -31,9 +31,9 @@ jobs:
         run: |
           git config --global user.name "github-actions[bot]"
           git config --global user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add assets/analytics/*.svg
+          git add assets/28-*.svg assets/29-*.svg assets/30-*.svg assets/31-*.svg assets/32-*.svg assets/33-*.svg
           if [ -n "$(git status --porcelain)" ]; then
-            git commit -m "chore(analytics): update verified GitHub editorial analytics [skip ci]"
+            git commit -m "chore(analytics): update Engineering Atlas GitHub metrics [skip ci]"
             git push
           else
             echo "No changes to commit"

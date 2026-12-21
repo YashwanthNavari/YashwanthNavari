@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 100" width="100%" role="img" aria-label="Professional Profiles">
+  <title>Professional Profiles</title>
+  <desc>Header for clickable professional profile links.</desc>
+  <rect width="960" height="100" fill="#F7F8FA" />
+  
+  <rect x="0.5" y="0.5" width="959" height="99" fill="#F7F8FA" stroke="#D9DEE7" stroke-width="1" />
+  <line x1="0" y1="2" x2="960" y2="2" stroke="#3457D5" stroke-width="2" />
+  <text x="48" y="34" font-family="'IBM Plex Mono', Consolas, 'Liberation Mono', monospace" font-size="10" fill="#3457D5" letter-spacing="1.8">SECTION 14 // PROFESSIONAL PROFILES</text>
+  <text x="912" y="34" text-anchor="end" font-family="'IBM Plex Mono', Consolas, 'Liberation Mono', monospace" font-size="10" fill="#667085">VERIFIED DESTINATIONS</text>
+  <text x="48" y="72" font-family="'Space Grotesk', 'Segoe UI', Arial, sans-serif" font-size="24" font-weight="700" fill="#151922">Connect &amp; Inspect Live Engineering Work</text>
+
+</svg>

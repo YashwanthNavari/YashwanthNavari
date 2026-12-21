@@ -1,0 +1,80 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="100%" role="img" aria-label="Technical Expertise Matrix">
+  <title>Technical Expertise Matrix</title>
+  <desc>Thirteen-category verified technology matrix.</desc>
+  <rect width="960" height="540" fill="#F7F8FA" />
+  
+  <rect x="0.5" y="0.5" width="959" height="539" fill="#F7F8FA" stroke="#D9DEE7" stroke-width="1" />
+  <line x1="0" y1="2" x2="960" y2="2" stroke="#3457D5" stroke-width="2" />
+  <text x="48" y="34" font-family="'IBM Plex Mono', Consolas, 'Liberation Mono', monospace" font-size="10" fill="#3457D5" letter-spacing="1.8">SECTION 04 // TECHNICAL EXPERTISE</text>
+  <text x="912" y="34" text-anchor="end" font-family="'IBM Plex Mono', Consolas, 'Liberation Mono', monospace" font-size="10" fill="#667085">VERIFIED TECHNOLOGIES</text>
+  <line x1="48" y1="46" x2="912" y2="46" stroke="#D9DEE7" stroke-width="1" />
+  <text x="48" y="80" font-family="'Space Grotesk', 'Segoe UI', Arial, sans-serif" font-size="24" font-weight="700" fill="#151922">Verified Stack Across 13 Engineering Layers</text>
+  
+  <g transform="translate(48, 102)">
+    <line x1="0" y1="0" x2="864" y2="0" stroke="#D9DEE7" stroke-width="1" />
+    <text x="0" y="21" font-family="'IBM Plex Mono', Consolas, 'Liberation Mono', monospace" font-size="9.5" font-weight="600" fill="#3457D5">PROGRAMMING LANGUAGES</text>
+    <text x="236" y="21" font-family="'Manrope', 'Segoe UI', Arial, sans-serif" font-size="12.5" fill="#151922">Python, TypeScript, JavaScript, SQL, Java, Go, Embedded C/C++, Rust</text>
+  </g>
+  <g transform="translate(48, 134)">
+    <line x1="0" y1="0" x2="864" y2="0" stroke="#D9DEE7" stroke-width="1" />
+    <text x="0" y="21" font-family="'IBM Plex Mono', Consolas, 'Liberation Mono', monospace" font-size="9.5" font-weight="600" fill="#3457D5">DATA SCIENCE</text>
+    <text x="236" y="21" font-family="'Manrope', 'Segoe UI', Arial, sans-serif" font-size="12.5" fill="#151922">Pandas, NumPy, Exploratory Data Analysis, Feature Engineering, Apache Hadoop, Hive, PySpark</text>
+  </g>
+  <g transform="translate(48, 166)">
+    <line x1="0" y1="0" x2="864" y2="0" stroke="#D9DEE7" stroke-width="1" />
+    <text x="0" y="21" font-family="'IBM Plex Mono', Consolas, 'Liberation Mono', monospace" font-size="9.5" font-weight="600" fill="#3457D5">MACHINE LEARNING</text>
+    <text x="236" y="21" font-family="'Manrope', 'Segoe UI', Arial, sans-serif" font-size="12.5" fill="#151922">Scikit-Learn, LightGBM, XGBoost, SMOTE Calibration, Leakage-Controlled CV, TreeSHAP</text>
+  </g>
+  <g transform="translate(48, 198)">
+    <line x1="0" y1="0" x2="864" y2="0" stroke="#D9DEE7" stroke-width="1" />
+    <text x="0" y="21" font-family="'IBM Plex Mono', Consolas, 'Liberation Mono', monospace" font-size="9.5" font-weight="600" fill="#3457D5">DEEP LEARNING</text>
+    <text x="236" y="21" font-family="'Manrope', 'Segoe UI', Arial, sans-serif" font-size="12.5" fill="#151922">TensorFlow, Keras, PyTorch, Custom CNNs, Transfer Learning, Faster-Whisper, Silero VAD</text>
+  </g>
+  <g transform="translate(48, 230)">
+    <line x1="0" y1="0" x2="864" y2="0" stroke="#D9DEE7" stroke-width="1" />
+    <text x="0" y="21" font-family="'IBM Plex Mono', Consolas, 'Liberation Mono', monospace" font-size="9.5" font-weight="600" fill="#3457D5">COMPUTER VISION</text>
+    <text x="236" y="21" font-family="'Manrope', 'Segoe UI', Arial, sans-serif" font-size="12.5" fill="#151922">OpenCV, EfficientNetB0, YOLO Object Detection, Grad-CAM Spatial Explainability, FER-2013</text>
+  </g>
+  <g transform="translate(48, 262)">
+    <line x1="0" y1="0" x2="864" y2="0" stroke="#D9DEE7" stroke-width="1" />
+    <text x="0" y="21" font-family="'IBM Plex Mono', Consolas, 'Liberation Mono', monospace" font-size="9.5" font-weight="600" fill="#3457D5">FRONTEND DEVELOPMENT</text>
+    <text x="236" y="21" font-family="'Manrope', 'Segoe UI', Arial, sans-serif" font-size="12.5" fill="#151922">React 18 / 19, Next.js 15, Vite, Tailwind CSS, Streamlit, HTML5 / CSS3, Tauri v2</text>
+  </g>
+  <g transform="translate(48, 294)">
+    <line x1="0" y1="0" x2="864" y2="0" stroke="#D9DEE7" stroke-width="1" />
+    <text x="0" y="21" font-family="'IBM Plex Mono', Consolas, 'Liberation Mono', monospace" font-size="9.5" font-weight="600" fill="#3457D5">BACKEND DEVELOPMENT</text>
+    <text x="236" y="21" font-family="'Manrope', 'Segoe UI', Arial, sans-serif" font-size="12.5" fill="#151922">FastAPI, Flask, Node.js, Express.js, REST APIs, WebSockets, JWT / Bcrypt / RBAC</text>
+  </g>
+  <g transform="translate(48, 326)">
+    <line x1="0" y1="0" x2="864" y2="0" stroke="#D9DEE7" stroke-width="1" />
+    <text x="0" y="21" font-family="'IBM Plex Mono', Consolas, 'Liberation Mono', monospace" font-size="9.5" font-weight="600" fill="#3457D5">DATABASES</text>
+    <text x="236" y="21" font-family="'Manrope', 'Segoe UI', Arial, sans-serif" font-size="12.5" fill="#151922">PostgreSQL, MySQL, SQLite (WAL Mode), MongoDB, Redis, FAISS Vector Store</text>
+  </g>
+  <g transform="translate(48, 358)">
+    <line x1="0" y1="0" x2="864" y2="0" stroke="#D9DEE7" stroke-width="1" />
+    <text x="0" y="21" font-family="'IBM Plex Mono', Consolas, 'Liberation Mono', monospace" font-size="9.5" font-weight="600" fill="#3457D5">CLOUD</text>
+    <text x="236" y="21" font-family="'Manrope', 'Segoe UI', Arial, sans-serif" font-size="12.5" fill="#151922">AWS EC2, AWS Amplify, AWS S3 (AES256), AWS CloudWatch, Vercel, GitHub Pages</text>
+  </g>
+  <g transform="translate(48, 390)">
+    <line x1="0" y1="0" x2="864" y2="0" stroke="#D9DEE7" stroke-width="1" />
+    <text x="0" y="21" font-family="'IBM Plex Mono', Consolas, 'Liberation Mono', monospace" font-size="9.5" font-weight="600" fill="#3457D5">DEVOPS</text>
+    <text x="236" y="21" font-family="'Manrope', 'Segoe UI', Arial, sans-serif" font-size="12.5" fill="#151922">Docker, Docker Compose, Caddy Automatic HTTPS, GitHub Actions, Vitest, MLflow, Linux</text>
+  </g>
+  <g transform="translate(48, 422)">
+    <line x1="0" y1="0" x2="864" y2="0" stroke="#D9DEE7" stroke-width="1" />
+    <text x="0" y="21" font-family="'IBM Plex Mono', Consolas, 'Liberation Mono', monospace" font-size="9.5" font-weight="600" fill="#3457D5">IOT</text>
+    <text x="236" y="21" font-family="'Manrope', 'Segoe UI', Arial, sans-serif" font-size="12.5" fill="#151922">ESP32, Arduino, UART / SPI / I2C Serial Buses, Duty-Cycled Power, M2M Telemetry</text>
+  </g>
+  <g transform="translate(48, 454)">
+    <line x1="0" y1="0" x2="864" y2="0" stroke="#D9DEE7" stroke-width="1" />
+    <text x="0" y="21" font-family="'IBM Plex Mono', Consolas, 'Liberation Mono', monospace" font-size="9.5" font-weight="600" fill="#3457D5">SOFTWARE ARCHITECTURE</text>
+    <text x="236" y="21" font-family="'Manrope', 'Segoe UI', Arial, sans-serif" font-size="12.5" fill="#151922">Microservices, Deterministic Policy Gates, Multi-Model Consensus, Audit Logging</text>
+  </g>
+  <g transform="translate(48, 486)">
+    <line x1="0" y1="0" x2="864" y2="0" stroke="#D9DEE7" stroke-width="1" />
+    <text x="0" y="21" font-family="'IBM Plex Mono', Consolas, 'Liberation Mono', monospace" font-size="9.5" font-weight="600" fill="#3457D5">DEVELOPMENT TOOLS</text>
+    <text x="236" y="21" font-family="'Manrope', 'Segoe UI', Arial, sans-serif" font-size="12.5" fill="#151922">Git, GitHub, VS Code, Postman, OpenAPI / Swagger, Jupyter Notebook</text>
+  </g>
+  <line x1="48" y1="518" x2="912" y2="518" stroke="#D9DEE7" stroke-width="1" />
+
+</svg>

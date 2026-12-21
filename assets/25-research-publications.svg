@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 260" width="100%" role="img" aria-label="Research and Publications">
+  <title>Research and Publications</title>
+  <desc>Accepted manuscript on Risk-Calibrated Adaptive Multi-Agent Orchestration and empirical studies.</desc>
+  <rect width="960" height="260" fill="#F7F8FA" />
+  
+  <rect x="0.5" y="0.5" width="959" height="259" fill="#F7F8FA" stroke="#D9DEE7" stroke-width="1" />
+  <line x1="0" y1="2" x2="960" y2="2" stroke="#3457D5" stroke-width="2" />
+  <text x="48" y="34" font-family="'IBM Plex Mono', Consolas, 'Liberation Mono', monospace" font-size="10" fill="#3457D5" letter-spacing="1.8">SECTION 10 // RESEARCH &amp; PUBLICATIONS</text>
+  <text x="912" y="34" text-anchor="end" font-family="'IBM Plex Mono', Consolas, 'Liberation Mono', monospace" font-size="10" fill="#667085">EMPIRICAL &amp; MANUSCRIPT WORK</text>
+  <line x1="48" y1="46" x2="912" y2="46" stroke="#D9DEE7" stroke-width="1" />
+
+  <rect x="48" y="68" width="864" height="164" fill="#FFFFFF" stroke="#D9DEE7" stroke-width="1" />
+  <line x1="48" y1="68" x2="912" y2="68" stroke="#3457D5" stroke-width="2" />
+  <text x="68" y="94" font-family="'IBM Plex Mono', Consolas, 'Liberation Mono', monospace" font-size="9.5" fill="#3457D5" letter-spacing="1.2">ACCEPTED MANUSCRIPT · AWAITING PUBLICATION</text>
+  <text x="68" y="122" font-family="'Space Grotesk', 'Segoe UI', Arial, sans-serif" font-size="22" font-weight="700" fill="#151922">Risk-Calibrated Adaptive Multi-Agent Orchestration</text>
+  <line x1="68" y1="136" x2="892" y2="136" stroke="#D9DEE7" stroke-width="1" />
+  <text x="68" y="160" font-family="'Manrope', 'Segoe UI', Arial, sans-serif" font-size="12.5" font-weight="400" fill="#667085">Investigates adaptive orchestration policies that calibrate multi-agent routing and execution against estimated task</text>
+  <text x="68" y="179" font-family="'Manrope', 'Segoe UI', Arial, sans-serif" font-size="12.5" font-weight="400" fill="#667085">risk, addressing compounding upstream errors in tool-augmented LLM workflows. Status: Accepted manuscript (not yet</text>
+  <text x="68" y="198" font-family="'Manrope', 'Segoe UI', Arial, sans-serif" font-size="12.5" font-weight="400" fill="#667085">published).</text>
+  <text x="68" y="216" font-family="'IBM Plex Mono', Consolas, 'Liberation Mono', monospace" font-size="10" fill="#151922">APPLIED EMPIRICAL STUDIES: SURFACE AI (NEU-CLS BENCHMARK) · PATIENT360 (LEAKAGE-CONTROLLED CLINICAL ML)</text>
+
+</svg>
