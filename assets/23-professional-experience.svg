@@ -1,35 +1,56 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 310" width="100%" role="img" aria-label="Professional Experience">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 340" width="100%" role="img" aria-label="Professional Experience">
   <title>Professional Experience</title>
   <desc>Verified internships at Innovexis and InAmigos Foundation.</desc>
-  <rect width="960" height="310" fill="#F7F8FA" />
   
-  <rect x="0.5" y="0.5" width="959" height="309" fill="#F7F8FA" stroke="#D9DEE7" stroke-width="1" />
-  <line x1="0" y1="2" x2="960" y2="2" stroke="#3457D5" stroke-width="2" />
-  <text x="48" y="34" font-family="'IBM Plex Mono', Consolas, 'Liberation Mono', monospace" font-size="10" fill="#3457D5" letter-spacing="1.8">SECTION 08 // PROFESSIONAL EXPERIENCE</text>
-  <text x="912" y="34" text-anchor="end" font-family="'IBM Plex Mono', Consolas, 'Liberation Mono', monospace" font-size="10" fill="#667085">VERIFIED INTERNSHIPS</text>
-  <line x1="48" y1="46" x2="912" y2="46" stroke="#D9DEE7" stroke-width="1" />
-  <text x="48" y="80" font-family="'Space Grotesk', 'Segoe UI', Arial, sans-serif" font-size="24" font-weight="700" fill="#151922">Industry Internships &amp; Applied Delivery</text>
+  
+  <defs>
+    <pattern id="atlasGrid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <path d="M 24 0 L 0 0 0 24" fill="none" stroke="#D9DEE7" stroke-width="0.6" opacity="0.45" />
+    </pattern>
+    <linearGradient id="topAccent" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#3457D5" />
+      <stop offset="45%" stop-color="#7E97EA" />
+      <stop offset="100%" stop-color="#D9DEE7" />
+    </linearGradient>
+  </defs>
+  <rect width="960" height="340" fill="#F7F8FA" />
+  <rect x="1" y="1" width="958" height="338" fill="url(#atlasGrid)" />
+  <rect x="0.5" y="0.5" width="959" height="339" fill="none" stroke="#D9DEE7" stroke-width="1" />
+  <rect x="0" y="0" width="960" height="3" fill="url(#topAccent)" />
 
-  <!-- Innovexis -->
-  <rect x="48" y="102" width="420" height="182" fill="#FFFFFF" stroke="#D9DEE7" stroke-width="1" />
-  <line x1="48" y1="102" x2="468" y2="102" stroke="#3457D5" stroke-width="2" />
-  <text x="68" y="128" font-family="'IBM Plex Mono', Consolas, 'Liberation Mono', monospace" font-size="9.5" fill="#3457D5">01 JUL 2026 – 01 OCT 2026 · REMOTE</text>
-  <text x="68" y="156" font-family="'Space Grotesk', 'Segoe UI', Arial, sans-serif" font-size="20" font-weight="700" fill="#151922">Data Science with Gen AI Intern</text>
-  <text x="68" y="176" font-family="'DM Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" font-weight="600" fill="#667085">Innovexis Pvt. Ltd. · Completion Cert. + LOR</text>
-  <line x1="68" y1="190" x2="448" y2="190" stroke="#D9DEE7" stroke-width="1" />
-  <text x="68" y="212" font-family="'Manrope', 'Segoe UI', Arial, sans-serif" font-size="12" font-weight="400" fill="#151922">Built machine learning and deep learning pipelines,</text>
-  <text x="68" y="230" font-family="'Manrope', 'Segoe UI', Arial, sans-serif" font-size="12" font-weight="400" fill="#151922">LLM-integrated workflows, and Python AI applications over</text>
-  <text x="68" y="248" font-family="'Manrope', 'Segoe UI', Arial, sans-serif" font-size="12" font-weight="400" fill="#151922">a 3-month verified internship.</text>
+  <!-- Oversized Subtle Chapter Watermark -->
+  <text x="912" y="106" text-anchor="end" font-family="'Space Grotesk', 'Segoe UI', Arial, sans-serif" font-size="88" font-weight="700" fill="#EEF1F6" letter-spacing="-3">08</text>
 
-  <!-- InAmigos -->
-  <rect x="492" y="102" width="420" height="182" fill="#FFFFFF" stroke="#D9DEE7" stroke-width="1" />
-  <line x1="492" y1="102" x2="912" y2="102" stroke="#D9DEE7" stroke-width="2" />
-  <text x="512" y="128" font-family="'IBM Plex Mono', Consolas, 'Liberation Mono', monospace" font-size="9.5" fill="#3457D5">23 JUN 2026 – 06 JUL 2026 · VERIFIED</text>
-  <text x="512" y="156" font-family="'Space Grotesk', 'Segoe UI', Arial, sans-serif" font-size="20" font-weight="700" fill="#151922">AI Web Development Intern</text>
-  <text x="512" y="176" font-family="'DM Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" font-weight="600" fill="#667085">InAmigos Foundation (IAF) · Verified Certificate</text>
-  <line x1="512" y1="190" x2="892" y2="190" stroke="#D9DEE7" stroke-width="1" />
-  <text x="512" y="212" font-family="'Manrope', 'Segoe UI', Arial, sans-serif" font-size="12" font-weight="400" fill="#151922">Engineered responsive React and JavaScript frontend</text>
-  <text x="512" y="230" font-family="'Manrope', 'Segoe UI', Arial, sans-serif" font-size="12" font-weight="400" fill="#151922">interfaces, integrated REST APIs, and delivered</text>
-  <text x="512" y="248" font-family="'Manrope', 'Segoe UI', Arial, sans-serif" font-size="12" font-weight="400" fill="#151922">AI-assisted web features.</text>
+  <!-- Header Pill & Metadata -->
+  <rect x="48" y="24" width="12" height="12" rx="2" fill="#EDF1FC" stroke="#3457D5" stroke-width="1.2" />
+  <circle cx="54" cy="30" r="2.2" fill="#3457D5" />
+  <text x="70" y="34" font-family="'IBM Plex Mono', Consolas, 'Liberation Mono', monospace" font-size="10" font-weight="600" fill="#3457D5" letter-spacing="1.6">CHAPTER 08 // PROFESSIONAL EXPERIENCE</text>
+  <text x="912" y="34" text-anchor="end" font-family="'IBM Plex Mono', Consolas, 'Liberation Mono', monospace" font-size="9.5" fill="#667085" letter-spacing="1.2">ENGINEERING ATLAS · SIGNATURE EDITION</text>
+  <line x1="48" y1="48" x2="912" y2="48" stroke="#D9DEE7" stroke-width="1" />
+
+  <text x="48" y="84" font-family="'Space Grotesk', 'Segoe UI', Arial, sans-serif" font-size="26" font-weight="700" fill="#151922" letter-spacing="-0.4">Industry Internships &amp; Applied Delivery</text>
+  <text x="48" y="106" font-family="'Manrope', 'Segoe UI', Arial, sans-serif" font-size="13" fill="#667085">Verified internship roles with completion certificates and executive recommendations.</text>
+
+
+  <rect x="48" y="128" width="420" height="186" rx="6" fill="#FFFFFF" stroke="#D9DEE7" stroke-width="1" />
+  <line x1="48" y1="128" x2="468" y2="128" stroke="#3457D5" stroke-width="2.5" />
+  <g transform="translate(68, 146)" fill="none" stroke="#3457D5" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect x="2.5" y="5" width="13" height="10" rx="1.2"/><path d="M6.5 5V3.5A1.5 1.5 0 0 1 8 2h2a1.5 1.5 0 0 1 1.5 1.5V5M2.5 9.5h13"/></g>
+  <text x="96" y="159" font-family="'IBM Plex Mono', Consolas, 'Liberation Mono', monospace" font-size="9.5" font-weight="600" fill="#3457D5">01 JUL 2026 – 01 OCT 2026 · REMOTE</text>
+  <text x="68" y="186" font-family="'Space Grotesk', 'Segoe UI', Arial, sans-serif" font-size="19" font-weight="700" fill="#151922">Data Science with Gen AI Intern</text>
+  <text x="68" y="206" font-family="'DM Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" font-weight="600" fill="#667085">Innovexis Pvt. Ltd. · Certificate + LOR</text>
+  <line x1="68" y1="220" x2="448" y2="220" stroke="#D9DEE7" stroke-width="1" />
+  <text x="68" y="242" font-family="'Manrope', 'Segoe UI', Arial, sans-serif" font-size="12" font-weight="400" fill="#151922">Built ML/DL pipelines, LLM-integrated workflows, and Python</text>
+  <text x="68" y="260" font-family="'Manrope', 'Segoe UI', Arial, sans-serif" font-size="12" font-weight="400" fill="#151922">AI applications across a 3-month verified internship.</text>
+
+  <rect x="492" y="128" width="420" height="186" rx="6" fill="#FFFFFF" stroke="#D9DEE7" stroke-width="1" />
+  <line x1="492" y1="128" x2="912" y2="128" stroke="#D9DEE7" stroke-width="2.5" />
+  <g transform="translate(512, 146)" fill="none" stroke="#3457D5" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="3" width="14" height="12" rx="1.5"/><path d="M2 6.5h14M6.5 6.5v8.5"/></g>
+  <text x="540" y="159" font-family="'IBM Plex Mono', Consolas, 'Liberation Mono', monospace" font-size="9.5" font-weight="600" fill="#3457D5">23 JUN 2026 – 06 JUL 2026 · VERIFIED</text>
+  <text x="512" y="186" font-family="'Space Grotesk', 'Segoe UI', Arial, sans-serif" font-size="19" font-weight="700" fill="#151922">AI Web Development Intern</text>
+  <text x="512" y="206" font-family="'DM Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" font-weight="600" fill="#667085">InAmigos Foundation (IAF) · Certificate</text>
+  <line x1="512" y1="220" x2="892" y2="220" stroke="#D9DEE7" stroke-width="1" />
+  <text x="512" y="242" font-family="'Manrope', 'Segoe UI', Arial, sans-serif" font-size="12" font-weight="400" fill="#151922">Engineered responsive React and JavaScript interfaces,</text>
+  <text x="512" y="260" font-family="'Manrope', 'Segoe UI', Arial, sans-serif" font-size="12" font-weight="400" fill="#151922">integrated REST APIs, and delivered AI-assisted web</text>
+  <text x="512" y="278" font-family="'Manrope', 'Segoe UI', Arial, sans-serif" font-size="12" font-weight="400" fill="#151922">features.</text>
 
 </svg>

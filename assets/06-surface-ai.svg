@@ -1,70 +1,113 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 416" width="100%" role="img" aria-label="Surface AI — Industrial Steel-Defect Inspection">
-  <title>Surface AI — Industrial Steel-Defect Inspection</title>
-  <desc>Automate 6-class NEU-CLS defect classification (1,800 images, 270 untouched test split) while pairing predictions with spatial Grad-CAM and reliability gating.</desc>
-  <rect width="960" height="416" fill="#F7F8FA" />
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 490" width="100%" role="img" aria-label="Surface AI Case Study">
+  <title>Surface AI Case Study</title>
+  <desc>Industrial steel defect inspection with NEU-CLS benchmark and reliability pipeline.</desc>
   
-  <rect x="0.5" y="0.5" width="959" height="415" fill="#F7F8FA" stroke="#D9DEE7" stroke-width="1" />
-  <line x1="0" y1="2" x2="960" y2="2" stroke="#3457D5" stroke-width="2" />
-
-  <text x="48" y="34" font-family="'IBM Plex Mono', Consolas, 'Liberation Mono', monospace" font-size="10" fill="#3457D5" letter-spacing="1.6">CASE STUDY 01 // COMPUTER VISION · XAI · RELIABILITY</text>
-  <text x="912" y="34" text-anchor="end" font-family="'IBM Plex Mono', Consolas, 'Liberation Mono', monospace" font-size="9.5" fill="#667085">COMPLETED &amp; DEPLOYED (VERCEL)</text>
-  <line x1="48" y1="46" x2="912" y2="46" stroke="#D9DEE7" stroke-width="1" />
-  <text x="48" y="82" font-family="'Space Grotesk', 'Segoe UI', Arial, sans-serif" font-size="24" font-weight="700" fill="#151922">Surface AI — Industrial Steel-Defect Inspection</text>
-  <line x1="48" y1="98" x2="912" y2="98" stroke="#D9DEE7" stroke-width="1" />
-
-  <!-- Row 1: Problem & Objective -->
-  <rect x="48" y="114" width="420" height="85" fill="#FFFFFF" stroke="#D9DEE7" stroke-width="1" />
-  <text x="64" y="136" font-family="'IBM Plex Mono', Consolas, 'Liberation Mono', monospace" font-size="9.5" fill="#3457D5">PROBLEM</text>
-  <text x="64" y="156" font-family="'Manrope', 'Segoe UI', Arial, sans-serif" font-size="12" font-weight="400" fill="#151922">Manual visual inspection of rolled steel surfaces misses</text>
-  <text x="64" y="173" font-family="'Manrope', 'Segoe UI', Arial, sans-serif" font-size="12" font-weight="400" fill="#151922">subtle micro-defects under varying illumination and lacks</text>
-  <text x="64" y="190" font-family="'Manrope', 'Segoe UI', Arial, sans-serif" font-size="12" font-weight="400" fill="#151922">quantitative reproducibility.</text>
-
-  <rect x="492" y="114" width="420" height="85" fill="#FFFFFF" stroke="#D9DEE7" stroke-width="1" />
-  <text x="508" y="136" font-family="'IBM Plex Mono', Consolas, 'Liberation Mono', monospace" font-size="9.5" fill="#3457D5">OBJECTIVE</text>
-  <text x="508" y="156" font-family="'Manrope', 'Segoe UI', Arial, sans-serif" font-size="12" font-weight="400" fill="#151922">Automate 6-class NEU-CLS defect classification (1,800 images,</text>
-  <text x="508" y="173" font-family="'Manrope', 'Segoe UI', Arial, sans-serif" font-size="12" font-weight="400" fill="#151922">270 untouched test split) while pairing predictions with</text>
-  <text x="508" y="190" font-family="'Manrope', 'Segoe UI', Arial, sans-serif" font-size="12" font-weight="400" fill="#151922">spatial Grad-CAM and reliability gating.</text>
-
-  <!-- Row 2: Solution & Engineering Contribution -->
-  <rect x="48" y="221" width="420" height="85" fill="#FFFFFF" stroke="#D9DEE7" stroke-width="1" />
-  <text x="64" y="243" font-family="'IBM Plex Mono', Consolas, 'Liberation Mono', monospace" font-size="9.5" fill="#3457D5">SOLUTION &amp; ARCHITECTURE</text>
-  <text x="64" y="263" font-family="'Manrope', 'Segoe UI', Arial, sans-serif" font-size="12" font-weight="400" fill="#151922">Benchmarked Custom 4-Stage CNN (91.11%, 59.2 FPS, 4.9 MB) vs.</text>
-  <text x="64" y="280" font-family="'Manrope', 'Segoe UI', Arial, sans-serif" font-size="12" font-weight="400" fill="#151922">Fine-Tuned EfficientNetB0 (98.89% test accuracy, 98.89% Macro</text>
-  <text x="64" y="297" font-family="'Manrope', 'Segoe UI', Arial, sans-serif" font-size="12" font-weight="400" fill="#151922">F1, 25.9 ms), exposed via FastAPI + React + SQLite.</text>
-
-  <rect x="492" y="221" width="420" height="85" fill="#FFFFFF" stroke="#D9DEE7" stroke-width="1" />
-  <text x="508" y="243" font-family="'IBM Plex Mono', Consolas, 'Liberation Mono', monospace" font-size="9.5" fill="#3457D5">ENGINEERING CONTRIBUTION</text>
-  <text x="508" y="263" font-family="'Manrope', 'Segoe UI', Arial, sans-serif" font-size="12" font-weight="400" fill="#151922">Enforced strict training-only augmentation, multi-model 3/3</text>
-  <text x="508" y="280" font-family="'Manrope', 'Segoe UI', Arial, sans-serif" font-size="12" font-weight="400" fill="#151922">consensus arbitration, Grad-CAM heatmaps, and reliability</text>
-  <text x="508" y="297" font-family="'Manrope', 'Segoe UI', Arial, sans-serif" font-size="12" font-weight="400" fill="#151922">metrics (calibration, OOD, uncertainty, abstention).</text>
-
-  <!-- Architecture Mini Flow -->
   
-  <g>
-    <rect x="48" y="324" width="192" height="44" fill="#F7F8FA" stroke="#3457D5" stroke-width="1" />
-    <text x="144" y="350" text-anchor="middle" font-family="'IBM Plex Mono', Consolas, 'Liberation Mono', monospace" font-size="9.5" font-weight="600" fill="#151922">NEU-CLS Image</text>
-    <line x1="240" y1="346" x2="268" y2="346" stroke="#3457D5" stroke-width="1.2" />
-         <polygon points="272,346 266,342.5 266,349.5" fill="#3457D5" />
-  </g>
-  <g>
-    <rect x="272" y="324" width="192" height="44" fill="#F7F8FA" stroke="#D9DEE7" stroke-width="1" />
-    <text x="368" y="350" text-anchor="middle" font-family="'IBM Plex Mono', Consolas, 'Liberation Mono', monospace" font-size="9.5" font-weight="600" fill="#151922">3-Model Inference</text>
-    <line x1="464" y1="346" x2="492" y2="346" stroke="#3457D5" stroke-width="1.2" />
-         <polygon points="496,346 490,342.5 490,349.5" fill="#3457D5" />
-  </g>
-  <g>
-    <rect x="496" y="324" width="192" height="44" fill="#F7F8FA" stroke="#D9DEE7" stroke-width="1" />
-    <text x="592" y="350" text-anchor="middle" font-family="'IBM Plex Mono', Consolas, 'Liberation Mono', monospace" font-size="9.5" font-weight="600" fill="#151922">Consensus &amp; Reliability</text>
-    <line x1="688" y1="346" x2="716" y2="346" stroke="#3457D5" stroke-width="1.2" />
-         <polygon points="720,346 714,342.5 714,349.5" fill="#3457D5" />
-  </g>
-  <g>
-    <rect x="720" y="324" width="192" height="44" fill="#F7F8FA" stroke="#3457D5" stroke-width="1" />
-    <text x="816" y="350" text-anchor="middle" font-family="'IBM Plex Mono', Consolas, 'Liberation Mono', monospace" font-size="9.5" font-weight="600" fill="#151922">Grad-CAM + SQLite</text>
-    
-  </g>
+  <defs>
+    <pattern id="atlasGrid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <path d="M 24 0 L 0 0 0 24" fill="none" stroke="#D9DEE7" stroke-width="0.6" opacity="0.45" />
+    </pattern>
+    <linearGradient id="topAccent" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#3457D5" />
+      <stop offset="45%" stop-color="#7E97EA" />
+      <stop offset="100%" stop-color="#D9DEE7" />
+    </linearGradient>
+  </defs>
+  <rect width="960" height="490" fill="#F7F8FA" />
+  <rect x="1" y="1" width="958" height="488" fill="url(#atlasGrid)" />
+  <rect x="0.5" y="0.5" width="959" height="489" fill="none" stroke="#D9DEE7" stroke-width="1" />
+  <rect x="0" y="0" width="960" height="3" fill="url(#topAccent)" />
 
-  <!-- Stack Footer -->
-  <text x="48" y="390" font-family="'IBM Plex Mono', Consolas, 'Liberation Mono', monospace" font-size="10" fill="#667085">STACK: <tspan fill="#151922">Python · TensorFlow 2.16 · FastAPI · React 18 · OpenCV · SQLite (inspections.db)</tspan></text>
+  <!-- Oversized Subtle Chapter Watermark -->
+  <text x="912" y="106" text-anchor="end" font-family="'Space Grotesk', 'Segoe UI', Arial, sans-serif" font-size="88" font-weight="700" fill="#EEF1F6" letter-spacing="-3">06</text>
+
+  <!-- Header Pill & Metadata -->
+  <rect x="48" y="24" width="12" height="12" rx="2" fill="#EDF1FC" stroke="#3457D5" stroke-width="1.2" />
+  <circle cx="54" cy="30" r="2.2" fill="#3457D5" />
+  <text x="70" y="34" font-family="'IBM Plex Mono', Consolas, 'Liberation Mono', monospace" font-size="10" font-weight="600" fill="#3457D5" letter-spacing="1.6">CHAPTER 06 // INDUSTRIAL VISION · CASE STUDY 01</text>
+  <text x="912" y="34" text-anchor="end" font-family="'IBM Plex Mono', Consolas, 'Liberation Mono', monospace" font-size="9.5" fill="#667085" letter-spacing="1.2">ENGINEERING ATLAS · SIGNATURE EDITION</text>
+  <line x1="48" y1="48" x2="912" y2="48" stroke="#D9DEE7" stroke-width="1" />
+
+  <text x="48" y="84" font-family="'Space Grotesk', 'Segoe UI', Arial, sans-serif" font-size="26" font-weight="700" fill="#151922" letter-spacing="-0.4">Surface AI — Manufacturing Defect Inspection</text>
+  <text x="48" y="106" font-family="'Manrope', 'Segoe UI', Arial, sans-serif" font-size="13" fill="#667085">Automated 6-class NEU-CLS steel defect classification, spatial Grad-CAM, and reliability engine.</text>
+
+
+  <!-- Left Column: Problem & Engineering Contribution -->
+  <rect x="48" y="128" width="436" height="104" rx="6" fill="#FFFFFF" stroke="#D9DEE7" stroke-width="1" />
+  <g transform="translate(66, 144)" fill="none" stroke="#3457D5" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M1.5 9s3-5 7.5-5 7.5 5 7.5 5-3 5-7.5 5-7.5-5-7.5-5Z"/><circle cx="9" cy="9" r="2.2"/></g>
+  <text x="92" y="158" font-family="'IBM Plex Mono', Consolas, 'Liberation Mono', monospace" font-size="10" font-weight="600" fill="#3457D5">PROBLEM &amp; BENCHMARK CONTEXT</text>
+  <text x="66" y="180" font-family="'Manrope', 'Segoe UI', Arial, sans-serif" font-size="12.5" font-weight="400" fill="#151922">Manual inspection of rolled steel surfaces misses subtle</text>
+  <text x="66" y="198" font-family="'Manrope', 'Segoe UI', Arial, sans-serif" font-size="12.5" font-weight="400" fill="#151922">micro-defects under varying light and lacks quantitative</text>
+  <text x="66" y="216" font-family="'Manrope', 'Segoe UI', Arial, sans-serif" font-size="12.5" font-weight="400" fill="#151922">auditability.</text>
+
+  <rect x="48" y="246" width="436" height="136" rx="6" fill="#FFFFFF" stroke="#D9DEE7" stroke-width="1" />
+  <g transform="translate(66, 262)" fill="none" stroke="#3457D5" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="9" r="3.5"/><path d="M9 1.5v2.5M9 14v2.5M1.5 9H4M14 9h2.5M3.7 3.7l1.8 1.8M12.5 12.5l1.8 1.8M14.3 3.7l-1.8 1.8M5.5 12.5l-1.8 1.8"/></g>
+  <text x="92" y="276" font-family="'IBM Plex Mono', Consolas, 'Liberation Mono', monospace" font-size="10" font-weight="600" fill="#3457D5">ARCHITECTURE &amp; RELIABILITY ENGINE</text>
+  <text x="66" y="298" font-family="'Manrope', 'Segoe UI', Arial, sans-serif" font-size="12.5" font-weight="400" fill="#151922">Benchmarked 4-stage Custom CNN (91.11%, 59.2 FPS, 4.9 MB)</text>
+  <text x="66" y="316" font-family="'Manrope', 'Segoe UI', Arial, sans-serif" font-size="12.5" font-weight="400" fill="#151922">vs. Fine-Tuned EfficientNetB0 (98.89%, 25.9 ms) with 3/3</text>
+  <text x="66" y="334" font-family="'Manrope', 'Segoe UI', Arial, sans-serif" font-size="12.5" font-weight="400" fill="#151922">consensus arbitration, Grad-CAM heatmaps, FastAPI, React 18,</text>
+  <text x="66" y="352" font-family="'Manrope', 'Segoe UI', Arial, sans-serif" font-size="12.5" font-weight="400" fill="#151922">and SQLite audit logging.</text>
+
+  <!-- Right Column: Visual NEU-CLS Model Comparison Chart + Inspection Pipeline -->
+  <rect x="504" y="128" width="408" height="254" rx="6" fill="#FFFFFF" stroke="#D9DEE7" stroke-width="1" />
+  <line x1="504" y1="128" x2="912" y2="128" stroke="#3457D5" stroke-width="2" />
+  <text x="524" y="154" font-family="'IBM Plex Mono', Consolas, 'Liberation Mono', monospace" font-size="10" font-weight="600" fill="#3457D5">NEU-CLS BENCHMARK (270 TEST IMAGES)</text>
+
+  <!-- Benchmark bars -->
+  <text x="524" y="182" font-family="'DM Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" font-weight="600" fill="#151922">EfficientNetB0 (Fine-Tuned)</text>
+  <text x="892" y="182" text-anchor="end" font-family="'IBM Plex Mono', Consolas, 'Liberation Mono', monospace" font-size="11" font-weight="700" fill="#3457D5">98.89% · 38.6 FPS</text>
+  <rect x="524" y="190" width="368" height="8" rx="4" fill="#EEF1F6" />
+  <rect x="524" y="190" width="364" height="8" rx="4" fill="#3457D5" />
+
+  <text x="524" y="220" font-family="'DM Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" font-weight="600" fill="#151922">EfficientNetB0 (Frozen)</text>
+  <text x="892" y="220" text-anchor="end" font-family="'IBM Plex Mono', Consolas, 'Liberation Mono', monospace" font-size="11" fill="#667085">98.15% · 31.4 FPS</text>
+  <rect x="524" y="228" width="368" height="8" rx="4" fill="#EEF1F6" />
+  <rect x="524" y="228" width="361" height="8" rx="4" fill="#7E97EA" />
+
+  <text x="524" y="258" font-family="'DM Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" font-weight="600" fill="#151922">Custom 4-Stage CNN (Edge)</text>
+  <text x="892" y="258" text-anchor="end" font-family="'IBM Plex Mono', Consolas, 'Liberation Mono', monospace" font-size="11" fill="#151922">91.11% · 59.2 FPS</text>
+  <rect x="524" y="266" width="368" height="8" rx="4" fill="#EEF1F6" />
+  <rect x="524" y="266" width="335" height="8" rx="4" fill="#151922" />
+
+  <line x1="524" y1="292" x2="892" y2="292" stroke="#D9DEE7" stroke-width="1" />
+  <text x="524" y="314" font-family="'IBM Plex Mono', Consolas, 'Liberation Mono', monospace" font-size="9.5" fill="#667085">RELIABILITY PIPELINE (compute_reliability_metrics_v3.py)</text>
+  <rect x="524" y="326" width="114" height="36" rx="4" fill="#EEF1F6" stroke="#D9DEE7" stroke-width="0.8" />
+  <text x="581" y="348" text-anchor="middle" font-family="'IBM Plex Mono', Consolas, 'Liberation Mono', monospace" font-size="9" fill="#151922">Calibration</text>
+  <rect x="650" y="326" width="114" height="36" rx="4" fill="#EEF1F6" stroke="#D9DEE7" stroke-width="0.8" />
+  <text x="707" y="348" text-anchor="middle" font-family="'IBM Plex Mono', Consolas, 'Liberation Mono', monospace" font-size="9" fill="#151922">OOD / Uncert.</text>
+  <rect x="776" y="326" width="116" height="36" rx="4" fill="#EDF1FC" stroke="#7E97EA" stroke-width="0.8" />
+  <text x="834" y="348" text-anchor="middle" font-family="'IBM Plex Mono', Consolas, 'Liberation Mono', monospace" font-size="9" font-weight="600" fill="#3457D5">Abstention</text>
+
+  <!-- Tech Stack Chips & Status -->
+  <text x="48" y="420" font-family="'IBM Plex Mono', Consolas, 'Liberation Mono', monospace" font-size="9.5" fill="#667085">VERIFIED STACK &amp; STATUS: COMPLETED &amp; DEPLOYED (VERCEL)</text>
+  
+  <g transform="translate(48, 434)">
+    <rect x="0" y="0" width="99" height="22" rx="4" fill="#EDF1FC" stroke="#7E97EA" stroke-width="0.8" />
+    <text x="49.5" y="14.5" text-anchor="middle" font-family="'IBM Plex Mono', Consolas, 'Liberation Mono', monospace" font-size="9.5" font-weight="500" fill="#3457D5">Python 3.10+</text>
+  </g>
+  <g transform="translate(155, 434)">
+    <rect x="0" y="0" width="118" height="22" rx="4" fill="#EDF1FC" stroke="#7E97EA" stroke-width="0.8" />
+    <text x="59" y="14.5" text-anchor="middle" font-family="'IBM Plex Mono', Consolas, 'Liberation Mono', monospace" font-size="9.5" font-weight="500" fill="#3457D5">TensorFlow 2.16</text>
+  </g>
+  <g transform="translate(281, 434)">
+    <rect x="0" y="0" width="67" height="22" rx="4" fill="#EEF1F6" stroke="#D9DEE7" stroke-width="0.8" />
+    <text x="33.5" y="14.5" text-anchor="middle" font-family="'IBM Plex Mono', Consolas, 'Liberation Mono', monospace" font-size="9.5" font-weight="500" fill="#151922">FastAPI</text>
+  </g>
+  <g transform="translate(356, 434)">
+    <rect x="0" y="0" width="73" height="22" rx="4" fill="#EEF1F6" stroke="#D9DEE7" stroke-width="0.8" />
+    <text x="36.5" y="14.5" text-anchor="middle" font-family="'IBM Plex Mono', Consolas, 'Liberation Mono', monospace" font-size="9.5" font-weight="500" fill="#151922">React 18</text>
+  </g>
+  <g transform="translate(437, 434)">
+    <rect x="0" y="0" width="60" height="22" rx="4" fill="#EEF1F6" stroke="#D9DEE7" stroke-width="0.8" />
+    <text x="30" y="14.5" text-anchor="middle" font-family="'IBM Plex Mono', Consolas, 'Liberation Mono', monospace" font-size="9.5" font-weight="500" fill="#151922">OpenCV</text>
+  </g>
+  <g transform="translate(505, 434)">
+    <rect x="0" y="0" width="73" height="22" rx="4" fill="#EDF1FC" stroke="#7E97EA" stroke-width="0.8" />
+    <text x="36.5" y="14.5" text-anchor="middle" font-family="'IBM Plex Mono', Consolas, 'Liberation Mono', monospace" font-size="9.5" font-weight="500" fill="#3457D5">Grad-CAM</text>
+  </g>
+  <g transform="translate(586, 434)">
+    <rect x="0" y="0" width="60" height="22" rx="4" fill="#EEF1F6" stroke="#D9DEE7" stroke-width="0.8" />
+    <text x="30" y="14.5" text-anchor="middle" font-family="'IBM Plex Mono', Consolas, 'Liberation Mono', monospace" font-size="9.5" font-weight="500" fill="#151922">SQLite</text>
+  </g>
 
 </svg>

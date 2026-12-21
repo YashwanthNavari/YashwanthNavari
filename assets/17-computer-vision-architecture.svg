@@ -1,58 +1,84 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 260" width="100%" role="img" aria-label="Industrial Inspection &amp; Spatial Explainability Flow">
-  <title>Industrial Inspection &amp; Spatial Explainability Flow</title>
-  <desc>ARCHITECTURE // COMPUTER VISION</desc>
-  <rect width="960" height="260" fill="#F7F8FA" />
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 300" width="100%" role="img" aria-label="Industrial Inspection &amp; Spatial Explainability">
+  <title>Industrial Inspection &amp; Spatial Explainability</title>
+  <desc>Multi-model inference tier with consensus arbitration and Grad-CAM audit logging.</desc>
   
-  <rect x="0.5" y="0.5" width="959" height="259" fill="#F7F8FA" stroke="#D9DEE7" stroke-width="1" />
-  <line x1="0" y1="2" x2="960" y2="2" stroke="#3457D5" stroke-width="2" />
-  <text x="48" y="34" font-family="'IBM Plex Mono', Consolas, 'Liberation Mono', monospace" font-size="10" fill="#3457D5" letter-spacing="1.6">SECTION 17 // ARCHITECTURE // COMPUTER VISION</text>
-  <text x="912" y="34" text-anchor="end" font-family="'IBM Plex Mono', Consolas, 'Liberation Mono', monospace" font-size="10" fill="#667085">SYSTEM ARCHITECTURE</text>
-  <line x1="48" y1="46" x2="912" y2="46" stroke="#D9DEE7" stroke-width="1" />
-  <text x="48" y="80" font-family="'Space Grotesk', 'Segoe UI', Arial, sans-serif" font-size="22" font-weight="700" fill="#151922">Industrial Inspection &amp; Spatial Explainability Flow</text>
+  
+  <defs>
+    <pattern id="atlasGrid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <path d="M 24 0 L 0 0 0 24" fill="none" stroke="#D9DEE7" stroke-width="0.6" opacity="0.45" />
+    </pattern>
+    <linearGradient id="topAccent" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#3457D5" />
+      <stop offset="45%" stop-color="#7E97EA" />
+      <stop offset="100%" stop-color="#D9DEE7" />
+    </linearGradient>
+  </defs>
+  <rect width="960" height="300" fill="#F7F8FA" />
+  <rect x="1" y="1" width="958" height="298" fill="url(#atlasGrid)" />
+  <rect x="0.5" y="0.5" width="959" height="299" fill="none" stroke="#D9DEE7" stroke-width="1" />
+  <rect x="0" y="0" width="960" height="3" fill="url(#topAccent)" />
+
+  <!-- Oversized Subtle Chapter Watermark -->
+  <text x="912" y="106" text-anchor="end" font-family="'Space Grotesk', 'Segoe UI', Arial, sans-serif" font-size="88" font-weight="700" fill="#EEF1F6" letter-spacing="-3">17</text>
+
+  <!-- Header Pill & Metadata -->
+  <rect x="48" y="24" width="12" height="12" rx="2" fill="#EDF1FC" stroke="#3457D5" stroke-width="1.2" />
+  <circle cx="54" cy="30" r="2.2" fill="#3457D5" />
+  <text x="70" y="34" font-family="'IBM Plex Mono', Consolas, 'Liberation Mono', monospace" font-size="10" font-weight="600" fill="#3457D5" letter-spacing="1.6">CHAPTER 17 // ARCHITECTURE // COMPUTER VISION</text>
+  <text x="912" y="34" text-anchor="end" font-family="'IBM Plex Mono', Consolas, 'Liberation Mono', monospace" font-size="9.5" fill="#667085" letter-spacing="1.2">ENGINEERING ATLAS · SIGNATURE EDITION</text>
+  <line x1="48" y1="48" x2="912" y2="48" stroke="#D9DEE7" stroke-width="1" />
+
+  <text x="48" y="84" font-family="'Space Grotesk', 'Segoe UI', Arial, sans-serif" font-size="26" font-weight="700" fill="#151922" letter-spacing="-0.4">Industrial Inspection &amp; Spatial Explainability</text>
+  <text x="48" y="106" font-family="'Manrope', 'Segoe UI', Arial, sans-serif" font-size="13" fill="#667085">Multi-model inference tier with consensus arbitration and Grad-CAM audit logging.</text>
+
   
   <g>
-    <rect x="48" y="104" width="198" height="114" fill="#FFFFFF" stroke="#D9DEE7" stroke-width="1" />
-    <line x1="48" y1="104" x2="246" y2="104" stroke="#3457D5" stroke-width="2" />
-    <text x="62" y="126" font-family="'IBM Plex Mono', Consolas, 'Liberation Mono', monospace" font-size="9" fill="#3457D5">01 · INPUT</text>
-    <text x="62" y="148" font-family="'Space Grotesk', 'Segoe UI', Arial, sans-serif" font-size="16" font-weight="700" fill="#151922">Image / Frame</text>
-    <line x1="62" y1="160" x2="232" y2="160" stroke="#D9DEE7" stroke-width="1" />
-    <text x="62" y="180" font-family="'Manrope', 'Segoe UI', Arial, sans-serif" font-size="11.5" fill="#667085">224x224 normalization</text>
-    <text x="62" y="200" font-family="'Manrope', 'Segoe UI', Arial, sans-serif" font-size="11.5" fill="#667085">Training-only aug.</text>
-    <line x1="246" y1="161" x2="266" y2="161" stroke="#3457D5" stroke-width="1.3" />
-           <polygon points="270,161 264,157.5 264,164.5" fill="#3457D5" />
+    <rect x="48" y="132" width="198" height="128" rx="6" fill="#FFFFFF" stroke="#D9DEE7" stroke-width="1" />
+    <line x1="48" y1="132" x2="246" y2="132" stroke="#3457D5" stroke-width="2" />
+    <g transform="translate(62, 146)" fill="none" stroke="#3457D5" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M1.5 9s3-5 7.5-5 7.5 5 7.5 5-3 5-7.5 5-7.5-5-7.5-5Z"/><circle cx="9" cy="9" r="2.2"/></g>
+    <text x="86" y="159" font-family="'IBM Plex Mono', Consolas, 'Liberation Mono', monospace" font-size="9" font-weight="600" fill="#3457D5">01 · INPUT</text>
+    <text x="62" y="184" font-family="'Space Grotesk', 'Segoe UI', Arial, sans-serif" font-size="15.5" font-weight="700" fill="#151922">Image / Frame</text>
+    <line x1="62" y1="196" x2="232" y2="196" stroke="#D9DEE7" stroke-width="1" />
+    <text x="62" y="216" font-family="'Manrope', 'Segoe UI', Arial, sans-serif" font-size="11.5" fill="#667085">224x224 normalization</text>
+    <text x="62" y="236" font-family="'Manrope', 'Segoe UI', Arial, sans-serif" font-size="11.5" fill="#667085">Training-only aug.</text>
+    <line x1="246" y1="196" x2="266" y2="196" stroke="#3457D5" stroke-width="1.4" />
+           <polygon points="270,196 264,192 264,200" fill="#3457D5" />
   </g>
   <g>
-    <rect x="270" y="104" width="198" height="114" fill="#FFFFFF" stroke="#D9DEE7" stroke-width="1" />
-    <line x1="270" y1="104" x2="468" y2="104" stroke="#D9DEE7" stroke-width="2" />
-    <text x="284" y="126" font-family="'IBM Plex Mono', Consolas, 'Liberation Mono', monospace" font-size="9" fill="#3457D5">02 · BACKBONES</text>
-    <text x="284" y="148" font-family="'Space Grotesk', 'Segoe UI', Arial, sans-serif" font-size="16" font-weight="700" fill="#151922">Multi-Model Tier</text>
-    <line x1="284" y1="160" x2="454" y2="160" stroke="#D9DEE7" stroke-width="1" />
-    <text x="284" y="180" font-family="'Manrope', 'Segoe UI', Arial, sans-serif" font-size="11.5" fill="#667085">Custom CNN (59.2 FPS)</text>
-    <text x="284" y="200" font-family="'Manrope', 'Segoe UI', Arial, sans-serif" font-size="11.5" fill="#667085">EfficientNetB0 (98.89%)</text>
-    <line x1="468" y1="161" x2="488" y2="161" stroke="#3457D5" stroke-width="1.3" />
-           <polygon points="492,161 486,157.5 486,164.5" fill="#3457D5" />
+    <rect x="270" y="132" width="198" height="128" rx="6" fill="#FFFFFF" stroke="#D9DEE7" stroke-width="1" />
+    <line x1="270" y1="132" x2="468" y2="132" stroke="#D9DEE7" stroke-width="2" />
+    <g transform="translate(284, 146)" fill="none" stroke="#3457D5" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="9" r="3.5"/><path d="M9 1.5v2.5M9 14v2.5M1.5 9H4M14 9h2.5M3.7 3.7l1.8 1.8M12.5 12.5l1.8 1.8M14.3 3.7l-1.8 1.8M5.5 12.5l-1.8 1.8"/></g>
+    <text x="308" y="159" font-family="'IBM Plex Mono', Consolas, 'Liberation Mono', monospace" font-size="9" font-weight="600" fill="#3457D5">02 · BACKBONES</text>
+    <text x="284" y="184" font-family="'Space Grotesk', 'Segoe UI', Arial, sans-serif" font-size="15.5" font-weight="700" fill="#151922">Multi-Model Tier</text>
+    <line x1="284" y1="196" x2="454" y2="196" stroke="#D9DEE7" stroke-width="1" />
+    <text x="284" y="216" font-family="'Manrope', 'Segoe UI', Arial, sans-serif" font-size="11.5" fill="#667085">Custom CNN (59.2 FPS)</text>
+    <text x="284" y="236" font-family="'Manrope', 'Segoe UI', Arial, sans-serif" font-size="11.5" fill="#667085">EfficientNetB0 (98.89%)</text>
+    <line x1="468" y1="196" x2="488" y2="196" stroke="#3457D5" stroke-width="1.4" />
+           <polygon points="492,196 486,192 486,200" fill="#3457D5" />
   </g>
   <g>
-    <rect x="492" y="104" width="198" height="114" fill="#FFFFFF" stroke="#D9DEE7" stroke-width="1" />
-    <line x1="492" y1="104" x2="690" y2="104" stroke="#D9DEE7" stroke-width="2" />
-    <text x="506" y="126" font-family="'IBM Plex Mono', Consolas, 'Liberation Mono', monospace" font-size="9" fill="#3457D5">03 · ARBITRATION</text>
-    <text x="506" y="148" font-family="'Space Grotesk', 'Segoe UI', Arial, sans-serif" font-size="16" font-weight="700" fill="#151922">Consensus Engine</text>
-    <line x1="506" y1="160" x2="676" y2="160" stroke="#D9DEE7" stroke-width="1" />
-    <text x="506" y="180" font-family="'Manrope', 'Segoe UI', Arial, sans-serif" font-size="11.5" fill="#667085">3/3 agreement check</text>
-    <text x="506" y="200" font-family="'Manrope', 'Segoe UI', Arial, sans-serif" font-size="11.5" fill="#667085">Disagreement flagging</text>
-    <line x1="690" y1="161" x2="710" y2="161" stroke="#3457D5" stroke-width="1.3" />
-           <polygon points="714,161 708,157.5 708,164.5" fill="#3457D5" />
+    <rect x="492" y="132" width="198" height="128" rx="6" fill="#FFFFFF" stroke="#D9DEE7" stroke-width="1" />
+    <line x1="492" y1="132" x2="690" y2="132" stroke="#D9DEE7" stroke-width="2" />
+    <g transform="translate(506, 146)" fill="none" stroke="#3457D5" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M6.5 2.5h5M7.5 2.5v4.2l-3.8 6.8a1.2 1.2 0 0 0 1 1.8h8.6a1.2 1.2 0 0 0 1-1.8l-3.8-6.8V2.5"/></g>
+    <text x="530" y="159" font-family="'IBM Plex Mono', Consolas, 'Liberation Mono', monospace" font-size="9" font-weight="600" fill="#3457D5">03 · ARBITRATION</text>
+    <text x="506" y="184" font-family="'Space Grotesk', 'Segoe UI', Arial, sans-serif" font-size="15.5" font-weight="700" fill="#151922">Consensus Engine</text>
+    <line x1="506" y1="196" x2="676" y2="196" stroke="#D9DEE7" stroke-width="1" />
+    <text x="506" y="216" font-family="'Manrope', 'Segoe UI', Arial, sans-serif" font-size="11.5" fill="#667085">3/3 agreement check</text>
+    <text x="506" y="236" font-family="'Manrope', 'Segoe UI', Arial, sans-serif" font-size="11.5" fill="#667085">Disagreement flagging</text>
+    <line x1="690" y1="196" x2="710" y2="196" stroke="#3457D5" stroke-width="1.4" />
+           <polygon points="714,196 708,192 708,200" fill="#3457D5" />
   </g>
   <g>
-    <rect x="714" y="104" width="198" height="114" fill="#FFFFFF" stroke="#D9DEE7" stroke-width="1" />
-    <line x1="714" y1="104" x2="912" y2="104" stroke="#3457D5" stroke-width="2" />
-    <text x="728" y="126" font-family="'IBM Plex Mono', Consolas, 'Liberation Mono', monospace" font-size="9" fill="#3457D5">04 · XAI &amp; AUDIT</text>
-    <text x="728" y="148" font-family="'Space Grotesk', 'Segoe UI', Arial, sans-serif" font-size="16" font-weight="700" fill="#151922">Grad-CAM + DB</text>
-    <line x1="728" y1="160" x2="898" y2="160" stroke="#D9DEE7" stroke-width="1" />
-    <text x="728" y="180" font-family="'Manrope', 'Segoe UI', Arial, sans-serif" font-size="11.5" fill="#667085">Spatial defect heatmap</text>
-    <text x="728" y="200" font-family="'Manrope', 'Segoe UI', Arial, sans-serif" font-size="11.5" fill="#667085">SQLite inspections.db</text>
+    <rect x="714" y="132" width="198" height="128" rx="6" fill="#FFFFFF" stroke="#D9DEE7" stroke-width="1" />
+    <line x1="714" y1="132" x2="912" y2="132" stroke="#3457D5" stroke-width="2" />
+    <g transform="translate(728, 146)" fill="none" stroke="#3457D5" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><ellipse cx="9" cy="4.5" rx="6" ry="2.2"/><path d="M3 4.5v9c0 1.2 2.7 2.2 6 2.2s6-1 6-2.2v-9M3 9c0 1.2 2.7 2.2 6 2.2s6-1 6-2.2"/></g>
+    <text x="752" y="159" font-family="'IBM Plex Mono', Consolas, 'Liberation Mono', monospace" font-size="9" font-weight="600" fill="#3457D5">04 · XAI &amp; AUDIT</text>
+    <text x="728" y="184" font-family="'Space Grotesk', 'Segoe UI', Arial, sans-serif" font-size="15.5" font-weight="700" fill="#151922">Grad-CAM + DB</text>
+    <line x1="728" y1="196" x2="898" y2="196" stroke="#D9DEE7" stroke-width="1" />
+    <text x="728" y="216" font-family="'Manrope', 'Segoe UI', Arial, sans-serif" font-size="11.5" fill="#667085">Spatial defect heatmap</text>
+    <text x="728" y="236" font-family="'Manrope', 'Segoe UI', Arial, sans-serif" font-size="11.5" fill="#667085">SQLite inspections.db</text>
     
   </g>
-  <text x="48" y="242" font-family="'IBM Plex Mono', Consolas, 'Liberation Mono', monospace" font-size="9.5" fill="#667085">APPLIED IN: SURFACE AI · NEUROVISION · DEEPFER-LIVE</text>
+  <text x="48" y="284" font-family="'IBM Plex Mono', Consolas, 'Liberation Mono', monospace" font-size="9.5" fill="#667085">APPLIED IN: SURFACE AI · NEUROVISION · DEEPFER-LIVE</text>
 
 </svg>

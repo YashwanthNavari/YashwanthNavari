@@ -1,11 +1,12 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 184 56" width="100%" role="img" aria-label="LINKEDIN">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 184 58" width="100%" role="img" aria-label="LINKEDIN">
   <title>LINKEDIN</title>
   <desc>Clickable button for LINKEDIN</desc>
-  <rect width="184" height="56" fill="#F7F8FA" />
   
-  <rect x="0.5" y="0.5" width="183" height="55" fill="#FFFFFF" stroke="#D9DEE7" stroke-width="1" />
+  <rect width="184" height="58" fill="#F7F8FA" />
+  <rect x="0.5" y="0.5" width="183" height="57" rx="5" fill="#FFFFFF" stroke="#D9DEE7" stroke-width="1" />
   <line x1="0" y1="1" x2="184" y2="1" stroke="#3457D5" stroke-width="2" />
-  <text x="14" y="23" font-family="'IBM Plex Mono', Consolas, 'Liberation Mono', monospace" font-size="10" font-weight="700" fill="#3457D5" letter-spacing="1">LINKEDIN</text>
-  <text x="14" y="42" font-family="'IBM Plex Mono', Consolas, 'Liberation Mono', monospace" font-size="8.5" fill="#151922">in/navari-yashwanth-reddy</text>
+  <g transform="translate(12, 12)" fill="none" stroke="#3457D5" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect x="2.5" y="5" width="13" height="10" rx="1.2"/><path d="M6.5 5V3.5A1.5 1.5 0 0 1 8 2h2a1.5 1.5 0 0 1 1.5 1.5V5M2.5 9.5h13"/></g>
+  <text x="36" y="25" font-family="'IBM Plex Mono', Consolas, 'Liberation Mono', monospace" font-size="10" font-weight="700" fill="#3457D5">LINKEDIN</text>
+  <text x="12" y="45" font-family="'IBM Plex Mono', Consolas, 'Liberation Mono', monospace" font-size="8.5" fill="#151922">in/navari-yashwanth-reddy</text>
 
 </svg>

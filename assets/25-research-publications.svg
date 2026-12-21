@@ -1,22 +1,43 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 260" width="100%" role="img" aria-label="Research and Publications">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 280" width="100%" role="img" aria-label="Research and Publications">
   <title>Research and Publications</title>
-  <desc>Accepted manuscript on Risk-Calibrated Adaptive Multi-Agent Orchestration and empirical studies.</desc>
-  <rect width="960" height="260" fill="#F7F8FA" />
+  <desc>Accepted manuscript on Risk-Calibrated Adaptive Multi-Agent Orchestration.</desc>
   
-  <rect x="0.5" y="0.5" width="959" height="259" fill="#F7F8FA" stroke="#D9DEE7" stroke-width="1" />
-  <line x1="0" y1="2" x2="960" y2="2" stroke="#3457D5" stroke-width="2" />
-  <text x="48" y="34" font-family="'IBM Plex Mono', Consolas, 'Liberation Mono', monospace" font-size="10" fill="#3457D5" letter-spacing="1.8">SECTION 10 // RESEARCH &amp; PUBLICATIONS</text>
-  <text x="912" y="34" text-anchor="end" font-family="'IBM Plex Mono', Consolas, 'Liberation Mono', monospace" font-size="10" fill="#667085">EMPIRICAL &amp; MANUSCRIPT WORK</text>
-  <line x1="48" y1="46" x2="912" y2="46" stroke="#D9DEE7" stroke-width="1" />
+  
+  <defs>
+    <pattern id="atlasGrid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <path d="M 24 0 L 0 0 0 24" fill="none" stroke="#D9DEE7" stroke-width="0.6" opacity="0.45" />
+    </pattern>
+    <linearGradient id="topAccent" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#3457D5" />
+      <stop offset="45%" stop-color="#7E97EA" />
+      <stop offset="100%" stop-color="#D9DEE7" />
+    </linearGradient>
+  </defs>
+  <rect width="960" height="280" fill="#F7F8FA" />
+  <rect x="1" y="1" width="958" height="278" fill="url(#atlasGrid)" />
+  <rect x="0.5" y="0.5" width="959" height="279" fill="none" stroke="#D9DEE7" stroke-width="1" />
+  <rect x="0" y="0" width="960" height="3" fill="url(#topAccent)" />
 
-  <rect x="48" y="68" width="864" height="164" fill="#FFFFFF" stroke="#D9DEE7" stroke-width="1" />
-  <line x1="48" y1="68" x2="912" y2="68" stroke="#3457D5" stroke-width="2" />
-  <text x="68" y="94" font-family="'IBM Plex Mono', Consolas, 'Liberation Mono', monospace" font-size="9.5" fill="#3457D5" letter-spacing="1.2">ACCEPTED MANUSCRIPT · AWAITING PUBLICATION</text>
-  <text x="68" y="122" font-family="'Space Grotesk', 'Segoe UI', Arial, sans-serif" font-size="22" font-weight="700" fill="#151922">Risk-Calibrated Adaptive Multi-Agent Orchestration</text>
-  <line x1="68" y1="136" x2="892" y2="136" stroke="#D9DEE7" stroke-width="1" />
-  <text x="68" y="160" font-family="'Manrope', 'Segoe UI', Arial, sans-serif" font-size="12.5" font-weight="400" fill="#667085">Investigates adaptive orchestration policies that calibrate multi-agent routing and execution against estimated task</text>
-  <text x="68" y="179" font-family="'Manrope', 'Segoe UI', Arial, sans-serif" font-size="12.5" font-weight="400" fill="#667085">risk, addressing compounding upstream errors in tool-augmented LLM workflows. Status: Accepted manuscript (not yet</text>
-  <text x="68" y="198" font-family="'Manrope', 'Segoe UI', Arial, sans-serif" font-size="12.5" font-weight="400" fill="#667085">published).</text>
-  <text x="68" y="216" font-family="'IBM Plex Mono', Consolas, 'Liberation Mono', monospace" font-size="10" fill="#151922">APPLIED EMPIRICAL STUDIES: SURFACE AI (NEU-CLS BENCHMARK) · PATIENT360 (LEAKAGE-CONTROLLED CLINICAL ML)</text>
+  <!-- Oversized Subtle Chapter Watermark -->
+  <text x="912" y="106" text-anchor="end" font-family="'Space Grotesk', 'Segoe UI', Arial, sans-serif" font-size="88" font-weight="700" fill="#EEF1F6" letter-spacing="-3">10</text>
+
+  <!-- Header Pill & Metadata -->
+  <rect x="48" y="24" width="12" height="12" rx="2" fill="#EDF1FC" stroke="#3457D5" stroke-width="1.2" />
+  <circle cx="54" cy="30" r="2.2" fill="#3457D5" />
+  <text x="70" y="34" font-family="'IBM Plex Mono', Consolas, 'Liberation Mono', monospace" font-size="10" font-weight="600" fill="#3457D5" letter-spacing="1.6">CHAPTER 10 // RESEARCH &amp; PUBLICATIONS</text>
+  <text x="912" y="34" text-anchor="end" font-family="'IBM Plex Mono', Consolas, 'Liberation Mono', monospace" font-size="9.5" fill="#667085" letter-spacing="1.2">ENGINEERING ATLAS · SIGNATURE EDITION</text>
+  <line x1="48" y1="48" x2="912" y2="48" stroke="#D9DEE7" stroke-width="1" />
+
+  <text x="48" y="84" font-family="'Space Grotesk', 'Segoe UI', Arial, sans-serif" font-size="26" font-weight="700" fill="#151922" letter-spacing="-0.4">Risk-Calibrated Adaptive Multi-Agent Orchestration</text>
+  <text x="48" y="106" font-family="'Manrope', 'Segoe UI', Arial, sans-serif" font-size="13" fill="#667085">Academic manuscript work alongside empirical vision and clinical ML benchmarking.</text>
+
+  <rect x="48" y="128" width="864" height="128" rx="6" fill="#FFFFFF" stroke="#D9DEE7" stroke-width="1" />
+  <line x1="48" y1="128" x2="912" y2="128" stroke="#3457D5" stroke-width="2" />
+  <g transform="translate(68, 146)" fill="none" stroke="#3457D5" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M6.5 2.5h5M7.5 2.5v4.2l-3.8 6.8a1.2 1.2 0 0 0 1 1.8h8.6a1.2 1.2 0 0 0 1-1.8l-3.8-6.8V2.5"/></g>
+  <rect x="96" y="144" width="248" height="20" rx="3" fill="#EDF1FC" />
+  <text x="220" y="157.5" text-anchor="middle" font-family="'IBM Plex Mono', Consolas, 'Liberation Mono', monospace" font-size="9" font-weight="600" fill="#3457D5">ACCEPTED MANUSCRIPT · NOT YET PUBLISHED</text>
+  <text x="68" y="186" font-family="'Manrope', 'Segoe UI', Arial, sans-serif" font-size="12.5" font-weight="400" fill="#151922">Investigates adaptive orchestration policies that calibrate multi-agent routing and execution against estimated task</text>
+  <text x="68" y="204" font-family="'Manrope', 'Segoe UI', Arial, sans-serif" font-size="12.5" font-weight="400" fill="#151922">risk, addressing compounding errors in tool-augmented LLM workflows.</text>
+  <text x="68" y="236" font-family="'IBM Plex Mono', Consolas, 'Liberation Mono', monospace" font-size="9.5" fill="#667085">EMPIRICAL BENCHMARKS: SURFACE AI (NEU-CLS) · PATIENT360 (UCI DIABETES 130-US)</text>
 
 </svg>

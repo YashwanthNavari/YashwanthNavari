@@ -1,58 +1,84 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 260" width="100%" role="img" aria-label="Deterministic CI/CD Diagnostics &amp; Policy Gates">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 300" width="100%" role="img" aria-label="Deterministic CI/CD Diagnostics &amp; Policy Gates">
   <title>Deterministic CI/CD Diagnostics &amp; Policy Gates</title>
-  <desc>ARCHITECTURE // DEVOPS &amp; RELEASE ASSURANCE</desc>
-  <rect width="960" height="260" fill="#F7F8FA" />
+  <desc>Conditional GitHub polling, secret redaction, 47-rule classification, and release locks.</desc>
   
-  <rect x="0.5" y="0.5" width="959" height="259" fill="#F7F8FA" stroke="#D9DEE7" stroke-width="1" />
-  <line x1="0" y1="2" x2="960" y2="2" stroke="#3457D5" stroke-width="2" />
-  <text x="48" y="34" font-family="'IBM Plex Mono', Consolas, 'Liberation Mono', monospace" font-size="10" fill="#3457D5" letter-spacing="1.6">SECTION 21 // ARCHITECTURE // DEVOPS &amp; RELEASE ASSURANCE</text>
-  <text x="912" y="34" text-anchor="end" font-family="'IBM Plex Mono', Consolas, 'Liberation Mono', monospace" font-size="10" fill="#667085">SYSTEM ARCHITECTURE</text>
-  <line x1="48" y1="46" x2="912" y2="46" stroke="#D9DEE7" stroke-width="1" />
-  <text x="48" y="80" font-family="'Space Grotesk', 'Segoe UI', Arial, sans-serif" font-size="22" font-weight="700" fill="#151922">Deterministic CI/CD Diagnostics &amp; Policy Gates</text>
+  
+  <defs>
+    <pattern id="atlasGrid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <path d="M 24 0 L 0 0 0 24" fill="none" stroke="#D9DEE7" stroke-width="0.6" opacity="0.45" />
+    </pattern>
+    <linearGradient id="topAccent" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#3457D5" />
+      <stop offset="45%" stop-color="#7E97EA" />
+      <stop offset="100%" stop-color="#D9DEE7" />
+    </linearGradient>
+  </defs>
+  <rect width="960" height="300" fill="#F7F8FA" />
+  <rect x="1" y="1" width="958" height="298" fill="url(#atlasGrid)" />
+  <rect x="0.5" y="0.5" width="959" height="299" fill="none" stroke="#D9DEE7" stroke-width="1" />
+  <rect x="0" y="0" width="960" height="3" fill="url(#topAccent)" />
+
+  <!-- Oversized Subtle Chapter Watermark -->
+  <text x="912" y="106" text-anchor="end" font-family="'Space Grotesk', 'Segoe UI', Arial, sans-serif" font-size="88" font-weight="700" fill="#EEF1F6" letter-spacing="-3">21</text>
+
+  <!-- Header Pill & Metadata -->
+  <rect x="48" y="24" width="12" height="12" rx="2" fill="#EDF1FC" stroke="#3457D5" stroke-width="1.2" />
+  <circle cx="54" cy="30" r="2.2" fill="#3457D5" />
+  <text x="70" y="34" font-family="'IBM Plex Mono', Consolas, 'Liberation Mono', monospace" font-size="10" font-weight="600" fill="#3457D5" letter-spacing="1.6">CHAPTER 21 // ARCHITECTURE // DEVOPS LIFECYCLE</text>
+  <text x="912" y="34" text-anchor="end" font-family="'IBM Plex Mono', Consolas, 'Liberation Mono', monospace" font-size="9.5" fill="#667085" letter-spacing="1.2">ENGINEERING ATLAS · SIGNATURE EDITION</text>
+  <line x1="48" y1="48" x2="912" y2="48" stroke="#D9DEE7" stroke-width="1" />
+
+  <text x="48" y="84" font-family="'Space Grotesk', 'Segoe UI', Arial, sans-serif" font-size="26" font-weight="700" fill="#151922" letter-spacing="-0.4">Deterministic CI/CD Diagnostics &amp; Policy Gates</text>
+  <text x="48" y="106" font-family="'Manrope', 'Segoe UI', Arial, sans-serif" font-size="13" fill="#667085">Conditional GitHub polling, secret redaction, 47-rule classification, and release locks.</text>
+
   
   <g>
-    <rect x="48" y="104" width="198" height="114" fill="#FFFFFF" stroke="#D9DEE7" stroke-width="1" />
-    <line x1="48" y1="104" x2="246" y2="104" stroke="#3457D5" stroke-width="2" />
-    <text x="62" y="126" font-family="'IBM Plex Mono', Consolas, 'Liberation Mono', monospace" font-size="9" fill="#3457D5">01 · POLLER</text>
-    <text x="62" y="148" font-family="'Space Grotesk', 'Segoe UI', Arial, sans-serif" font-size="16" font-weight="700" fill="#151922">GitHub REST API</text>
-    <line x1="62" y1="160" x2="232" y2="160" stroke="#D9DEE7" stroke-width="1" />
-    <text x="62" y="180" font-family="'Manrope', 'Segoe UI', Arial, sans-serif" font-size="11.5" fill="#667085">500-branch discovery</text>
-    <text x="62" y="200" font-family="'Manrope', 'Segoe UI', Arial, sans-serif" font-size="11.5" fill="#667085">ETag 304 + Deletion Guard</text>
-    <line x1="246" y1="161" x2="266" y2="161" stroke="#3457D5" stroke-width="1.3" />
-           <polygon points="270,161 264,157.5 264,164.5" fill="#3457D5" />
+    <rect x="48" y="132" width="198" height="128" rx="6" fill="#FFFFFF" stroke="#D9DEE7" stroke-width="1" />
+    <line x1="48" y1="132" x2="246" y2="132" stroke="#3457D5" stroke-width="2" />
+    <g transform="translate(62, 146)" fill="none" stroke="#3457D5" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="6" cy="4.5" r="1.8"/><circle cx="12" cy="13.5" r="1.8"/><circle cx="12" cy="4.5" r="1.8"/><path d="M6 6.3v7.2M12 6.3v5.4"/></g>
+    <text x="86" y="159" font-family="'IBM Plex Mono', Consolas, 'Liberation Mono', monospace" font-size="9" font-weight="600" fill="#3457D5">01 · POLLER</text>
+    <text x="62" y="184" font-family="'Space Grotesk', 'Segoe UI', Arial, sans-serif" font-size="15.5" font-weight="700" fill="#151922">GitHub REST API</text>
+    <line x1="62" y1="196" x2="232" y2="196" stroke="#D9DEE7" stroke-width="1" />
+    <text x="62" y="216" font-family="'Manrope', 'Segoe UI', Arial, sans-serif" font-size="11.5" fill="#667085">500-branch discovery</text>
+    <text x="62" y="236" font-family="'Manrope', 'Segoe UI', Arial, sans-serif" font-size="11.5" fill="#667085">ETag 304 + Deletion Guard</text>
+    <line x1="246" y1="196" x2="266" y2="196" stroke="#3457D5" stroke-width="1.4" />
+           <polygon points="270,196 264,192 264,200" fill="#3457D5" />
   </g>
   <g>
-    <rect x="270" y="104" width="198" height="114" fill="#FFFFFF" stroke="#D9DEE7" stroke-width="1" />
-    <line x1="270" y1="104" x2="468" y2="104" stroke="#D9DEE7" stroke-width="2" />
-    <text x="284" y="126" font-family="'IBM Plex Mono', Consolas, 'Liberation Mono', monospace" font-size="9" fill="#3457D5">02 · REDACTOR</text>
-    <text x="284" y="148" font-family="'Space Grotesk', 'Segoe UI', Arial, sans-serif" font-size="16" font-weight="700" fill="#151922">Security Hygiene</text>
-    <line x1="284" y1="160" x2="454" y2="160" stroke="#D9DEE7" stroke-width="1" />
-    <text x="284" y="180" font-family="'Manrope', 'Segoe UI', Arial, sans-serif" font-size="11.5" fill="#667085">10 MB log stream cap</text>
-    <text x="284" y="200" font-family="'Manrope', 'Segoe UI', Arial, sans-serif" font-size="11.5" fill="#667085">Token/key sanitization</text>
-    <line x1="468" y1="161" x2="488" y2="161" stroke="#3457D5" stroke-width="1.3" />
-           <polygon points="492,161 486,157.5 486,164.5" fill="#3457D5" />
+    <rect x="270" y="132" width="198" height="128" rx="6" fill="#FFFFFF" stroke="#D9DEE7" stroke-width="1" />
+    <line x1="270" y1="132" x2="468" y2="132" stroke="#D9DEE7" stroke-width="2" />
+    <g transform="translate(284, 146)" fill="none" stroke="#3457D5" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect x="2.5" y="2.5" width="13" height="5" rx="1"/><rect x="2.5" y="10.5" width="13" height="5" rx="1"/><circle cx="5.5" cy="5" r="0.8" fill="#3457D5"/><circle cx="5.5" cy="13" r="0.8" fill="#3457D5"/></g>
+    <text x="308" y="159" font-family="'IBM Plex Mono', Consolas, 'Liberation Mono', monospace" font-size="9" font-weight="600" fill="#3457D5">02 · REDACTOR</text>
+    <text x="284" y="184" font-family="'Space Grotesk', 'Segoe UI', Arial, sans-serif" font-size="15.5" font-weight="700" fill="#151922">Security Hygiene</text>
+    <line x1="284" y1="196" x2="454" y2="196" stroke="#D9DEE7" stroke-width="1" />
+    <text x="284" y="216" font-family="'Manrope', 'Segoe UI', Arial, sans-serif" font-size="11.5" fill="#667085">10 MB log stream cap</text>
+    <text x="284" y="236" font-family="'Manrope', 'Segoe UI', Arial, sans-serif" font-size="11.5" fill="#667085">Token/key sanitization</text>
+    <line x1="468" y1="196" x2="488" y2="196" stroke="#3457D5" stroke-width="1.4" />
+           <polygon points="492,196 486,192 486,200" fill="#3457D5" />
   </g>
   <g>
-    <rect x="492" y="104" width="198" height="114" fill="#FFFFFF" stroke="#D9DEE7" stroke-width="1" />
-    <line x1="492" y1="104" x2="690" y2="104" stroke="#D9DEE7" stroke-width="2" />
-    <text x="506" y="126" font-family="'IBM Plex Mono', Consolas, 'Liberation Mono', monospace" font-size="9" fill="#3457D5">03 · ANALYZER</text>
-    <text x="506" y="148" font-family="'Space Grotesk', 'Segoe UI', Arial, sans-serif" font-size="16" font-weight="700" fill="#151922">47-Rule Engine</text>
-    <line x1="506" y1="160" x2="676" y2="160" stroke="#D9DEE7" stroke-width="1" />
-    <text x="506" y="180" font-family="'Manrope', 'Segoe UI', Arial, sans-serif" font-size="11.5" fill="#667085">Directional diff grounder</text>
-    <text x="506" y="200" font-family="'Manrope', 'Segoe UI', Arial, sans-serif" font-size="11.5" fill="#667085">6-check patch validator</text>
-    <line x1="690" y1="161" x2="710" y2="161" stroke="#3457D5" stroke-width="1.3" />
-           <polygon points="714,161 708,157.5 708,164.5" fill="#3457D5" />
+    <rect x="492" y="132" width="198" height="128" rx="6" fill="#FFFFFF" stroke="#D9DEE7" stroke-width="1" />
+    <line x1="492" y1="132" x2="690" y2="132" stroke="#D9DEE7" stroke-width="2" />
+    <g transform="translate(506, 146)" fill="none" stroke="#3457D5" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="5.5" cy="9" r="2.5"/><circle cx="12.5" cy="9" r="2.5"/><path d="M8 9h2M5.5 6.5V3.5M12.5 11.5v3"/></g>
+    <text x="530" y="159" font-family="'IBM Plex Mono', Consolas, 'Liberation Mono', monospace" font-size="9" font-weight="600" fill="#3457D5">03 · ANALYZER</text>
+    <text x="506" y="184" font-family="'Space Grotesk', 'Segoe UI', Arial, sans-serif" font-size="15.5" font-weight="700" fill="#151922">47-Rule Engine</text>
+    <line x1="506" y1="196" x2="676" y2="196" stroke="#D9DEE7" stroke-width="1" />
+    <text x="506" y="216" font-family="'Manrope', 'Segoe UI', Arial, sans-serif" font-size="11.5" fill="#667085">Directional diff grounder</text>
+    <text x="506" y="236" font-family="'Manrope', 'Segoe UI', Arial, sans-serif" font-size="11.5" fill="#667085">6-check patch validator</text>
+    <line x1="690" y1="196" x2="710" y2="196" stroke="#3457D5" stroke-width="1.4" />
+           <polygon points="714,196 708,192 708,200" fill="#3457D5" />
   </g>
   <g>
-    <rect x="714" y="104" width="198" height="114" fill="#FFFFFF" stroke="#D9DEE7" stroke-width="1" />
-    <line x1="714" y1="104" x2="912" y2="104" stroke="#3457D5" stroke-width="2" />
-    <text x="728" y="126" font-family="'IBM Plex Mono', Consolas, 'Liberation Mono', monospace" font-size="9" fill="#3457D5">04 · RELEASE GATE</text>
-    <text x="728" y="148" font-family="'Space Grotesk', 'Segoe UI', Arial, sans-serif" font-size="16" font-weight="700" fill="#151922">Human Authority</text>
-    <line x1="728" y1="160" x2="898" y2="160" stroke="#D9DEE7" stroke-width="1" />
-    <text x="728" y="180" font-family="'Manrope', 'Segoe UI', Arial, sans-serif" font-size="11.5" fill="#667085">528/528 Vitest suite</text>
-    <text x="728" y="200" font-family="'Manrope', 'Segoe UI', Arial, sans-serif" font-size="11.5" fill="#667085">BLOCKS on CI failure</text>
+    <rect x="714" y="132" width="198" height="128" rx="6" fill="#FFFFFF" stroke="#D9DEE7" stroke-width="1" />
+    <line x1="714" y1="132" x2="912" y2="132" stroke="#3457D5" stroke-width="2" />
+    <g transform="translate(728, 146)" fill="none" stroke="#3457D5" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 13.5h8.5a3 3 0 0 0 .4-5.97A4.5 4.5 0 0 0 5.3 6.2 3.2 3.2 0 0 0 5 13.5Z"/></g>
+    <text x="752" y="159" font-family="'IBM Plex Mono', Consolas, 'Liberation Mono', monospace" font-size="9" font-weight="600" fill="#3457D5">04 · RELEASE GATE</text>
+    <text x="728" y="184" font-family="'Space Grotesk', 'Segoe UI', Arial, sans-serif" font-size="15.5" font-weight="700" fill="#151922">Human Authority</text>
+    <line x1="728" y1="196" x2="898" y2="196" stroke="#D9DEE7" stroke-width="1" />
+    <text x="728" y="216" font-family="'Manrope', 'Segoe UI', Arial, sans-serif" font-size="11.5" fill="#667085">528/528 Vitest suite</text>
+    <text x="728" y="236" font-family="'Manrope', 'Segoe UI', Arial, sans-serif" font-size="11.5" fill="#667085">BLOCKS on CI failure</text>
     
   </g>
-  <text x="48" y="242" font-family="'IBM Plex Mono', Consolas, 'Liberation Mono', monospace" font-size="9.5" fill="#667085">APPLIED IN: RELEASCOPE · DEPLOYPULSE · GITHUB ACTIONS AUTOMATION</text>
+  <text x="48" y="284" font-family="'IBM Plex Mono', Consolas, 'Liberation Mono', monospace" font-size="9.5" fill="#667085">APPLIED IN: RELEASCOPE · DEPLOYPULSE · GITHUB ACTIONS AUTOMATION</text>
 
 </svg>

@@ -1,42 +1,64 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 210" width="100%" role="img" aria-label="GitHub Development Activity">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 270" width="100%" role="img" aria-label="GitHub Development Activity">
   <title>GitHub Development Activity</title>
   <desc>Verified development activity breakdown.</desc>
-  <rect width="960" height="210" fill="#F7F8FA" />
   
-  <rect x="0.5" y="0.5" width="959" height="209" fill="#F7F8FA" stroke="#D9DEE7" stroke-width="1" />
-  <line x1="0" y1="2" x2="960" y2="2" stroke="#3457D5" stroke-width="2" />
-  <text x="48" y="34" font-family="'IBM Plex Mono', Consolas, 'Liberation Mono', monospace" font-size="10" fill="#3457D5" letter-spacing="1.8">DEVELOPMENT ACTIVITY // PUBLIC ACTIVITY RECORD</text>
-  <text x="912" y="34" text-anchor="end" font-family="'IBM Plex Mono', Consolas, 'Liberation Mono', monospace" font-size="10" fill="#667085">AUTO-SYNCED DAILY</text>
-  <line x1="48" y1="46" x2="912" y2="46" stroke="#D9DEE7" stroke-width="1" />
   
-  <g transform="translate(48, 66)">
-    <rect x="0" y="0" width="206" height="104" fill="#FFFFFF" stroke="#D9DEE7" stroke-width="1" />
+  <defs>
+    <pattern id="atlasGrid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <path d="M 24 0 L 0 0 0 24" fill="none" stroke="#D9DEE7" stroke-width="0.6" opacity="0.45" />
+    </pattern>
+    <linearGradient id="topAccent" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#3457D5" />
+      <stop offset="45%" stop-color="#7E97EA" />
+      <stop offset="100%" stop-color="#D9DEE7" />
+    </linearGradient>
+  </defs>
+  <rect width="960" height="270" fill="#F7F8FA" />
+  <rect x="1" y="1" width="958" height="268" fill="url(#atlasGrid)" />
+  <rect x="0.5" y="0.5" width="959" height="269" fill="none" stroke="#D9DEE7" stroke-width="1" />
+  <rect x="0" y="0" width="960" height="3" fill="url(#topAccent)" />
+
+  <!-- Oversized Subtle Chapter Watermark -->
+  <text x="912" y="106" text-anchor="end" font-family="'Space Grotesk', 'Segoe UI', Arial, sans-serif" font-size="88" font-weight="700" fill="#EEF1F6" letter-spacing="-3">13</text>
+
+  <!-- Header Pill & Metadata -->
+  <rect x="48" y="24" width="12" height="12" rx="2" fill="#EDF1FC" stroke="#3457D5" stroke-width="1.2" />
+  <circle cx="54" cy="30" r="2.2" fill="#3457D5" />
+  <text x="70" y="34" font-family="'IBM Plex Mono', Consolas, 'Liberation Mono', monospace" font-size="10" font-weight="600" fill="#3457D5" letter-spacing="1.6">CHAPTER 13 // GITHUB ANALYTICS · ACTIVITY</text>
+  <text x="912" y="34" text-anchor="end" font-family="'IBM Plex Mono', Consolas, 'Liberation Mono', monospace" font-size="9.5" fill="#667085" letter-spacing="1.2">ENGINEERING ATLAS · SIGNATURE EDITION</text>
+  <line x1="48" y1="48" x2="912" y2="48" stroke="#D9DEE7" stroke-width="1" />
+
+  <text x="48" y="84" font-family="'Space Grotesk', 'Segoe UI', Arial, sans-serif" font-size="26" font-weight="700" fill="#151922" letter-spacing="-0.4">Development Activity Breakdown</text>
+  <text x="48" y="106" font-family="'Manrope', 'Segoe UI', Arial, sans-serif" font-size="13" fill="#667085">Synchronized from GitHub REST API &amp; contribution calendar (GraphQL runs in Actions).</text>
+
+  
+  <g transform="translate(48, 126)">
+    <rect x="0" y="0" width="206" height="110" rx="6" fill="#FFFFFF" stroke="#D9DEE7" stroke-width="1" />
     <line x1="0" y1="0" x2="206" y2="0" stroke="#3457D5" stroke-width="2" />
-    <text x="14" y="24" font-family="'IBM Plex Mono', Consolas, 'Liberation Mono', monospace" font-size="9" fill="#667085" letter-spacing="0.6">ANNUAL CONTRIBUTIONS</text>
-    <text x="14" y="64" font-family="'Space Grotesk', 'Segoe UI', Arial, sans-serif" font-size="28" font-weight="700" fill="#3457D5">338</text>
-    <text x="14" y="88" font-family="'IBM Plex Mono', Consolas, 'Liberation Mono', monospace" font-size="9" fill="#667085">Contribution calendar</text>
+    <text x="16" y="26" font-family="'IBM Plex Mono', Consolas, 'Liberation Mono', monospace" font-size="9" font-weight="600" fill="#667085">CONTRIBUTIONS</text>
+    <text x="16" y="68" font-family="'Space Grotesk', 'Segoe UI', Arial, sans-serif" font-size="28" font-weight="700" fill="#3457D5">338</text>
+    <text x="16" y="92" font-family="'IBM Plex Mono', Consolas, 'Liberation Mono', monospace" font-size="9" fill="#667085">Contribution calendar</text>
   </g>
-  <g transform="translate(268, 66)">
-    <rect x="0" y="0" width="206" height="104" fill="#FFFFFF" stroke="#D9DEE7" stroke-width="1" />
+  <g transform="translate(268, 126)">
+    <rect x="0" y="0" width="206" height="110" rx="6" fill="#FFFFFF" stroke="#D9DEE7" stroke-width="1" />
     <line x1="0" y1="0" x2="206" y2="0" stroke="#D9DEE7" stroke-width="2" />
-    <text x="14" y="24" font-family="'IBM Plex Mono', Consolas, 'Liberation Mono', monospace" font-size="9" fill="#667085" letter-spacing="0.6">ACTIVE CALENDAR DAYS</text>
-    <text x="14" y="64" font-family="'Space Grotesk', 'Segoe UI', Arial, sans-serif" font-size="28" font-weight="700" fill="#151922">58 / 366</text>
-    <text x="14" y="88" font-family="'IBM Plex Mono', Consolas, 'Liberation Mono', monospace" font-size="9" fill="#667085">Days with &gt;= 1 contribution</text>
+    <text x="16" y="26" font-family="'IBM Plex Mono', Consolas, 'Liberation Mono', monospace" font-size="9" font-weight="600" fill="#667085">ACTIVE DAYS</text>
+    <text x="16" y="68" font-family="'Space Grotesk', 'Segoe UI', Arial, sans-serif" font-size="28" font-weight="700" fill="#151922">58 / 366</text>
+    <text x="16" y="92" font-family="'IBM Plex Mono', Consolas, 'Liberation Mono', monospace" font-size="9" fill="#667085">Days with &gt;= 1 event</text>
   </g>
-  <g transform="translate(488, 66)">
-    <rect x="0" y="0" width="206" height="104" fill="#FFFFFF" stroke="#D9DEE7" stroke-width="1" />
+  <g transform="translate(488, 126)">
+    <rect x="0" y="0" width="206" height="110" rx="6" fill="#FFFFFF" stroke="#D9DEE7" stroke-width="1" />
     <line x1="0" y1="0" x2="206" y2="0" stroke="#D9DEE7" stroke-width="2" />
-    <text x="14" y="24" font-family="'IBM Plex Mono', Consolas, 'Liberation Mono', monospace" font-size="9" fill="#667085" letter-spacing="0.6">RECENT PUBLIC PUSHES</text>
-    <text x="14" y="64" font-family="'Space Grotesk', 'Segoe UI', Arial, sans-serif" font-size="28" font-weight="700" fill="#151922">5</text>
-    <text x="14" y="88" font-family="'IBM Plex Mono', Consolas, 'Liberation Mono', monospace" font-size="9" fill="#667085">Plus 1 create events</text>
+    <text x="16" y="26" font-family="'IBM Plex Mono', Consolas, 'Liberation Mono', monospace" font-size="9" font-weight="600" fill="#667085">PUBLIC PUSHES</text>
+    <text x="16" y="68" font-family="'Space Grotesk', 'Segoe UI', Arial, sans-serif" font-size="28" font-weight="700" fill="#151922">5</text>
+    <text x="16" y="92" font-family="'IBM Plex Mono', Consolas, 'Liberation Mono', monospace" font-size="9" fill="#667085">Plus 1 create events</text>
   </g>
-  <g transform="translate(708, 66)">
-    <rect x="0" y="0" width="206" height="104" fill="#FFFFFF" stroke="#D9DEE7" stroke-width="1" />
+  <g transform="translate(708, 126)">
+    <rect x="0" y="0" width="206" height="110" rx="6" fill="#FFFFFF" stroke="#D9DEE7" stroke-width="1" />
     <line x1="0" y1="0" x2="206" y2="0" stroke="#D9DEE7" stroke-width="2" />
-    <text x="14" y="24" font-family="'IBM Plex Mono', Consolas, 'Liberation Mono', monospace" font-size="9" fill="#667085" letter-spacing="0.6">ORIGINAL REPOSITORIES</text>
-    <text x="14" y="64" font-family="'Space Grotesk', 'Segoe UI', Arial, sans-serif" font-size="28" font-weight="700" fill="#151922">32 / 32</text>
-    <text x="14" y="88" font-family="'IBM Plex Mono', Consolas, 'Liberation Mono', monospace" font-size="9" fill="#667085">100% original codebases</text>
+    <text x="16" y="26" font-family="'IBM Plex Mono', Consolas, 'Liberation Mono', monospace" font-size="9" font-weight="600" fill="#667085">ORIGINAL REPOS</text>
+    <text x="16" y="68" font-family="'Space Grotesk', 'Segoe UI', Arial, sans-serif" font-size="28" font-weight="700" fill="#151922">32 / 32</text>
+    <text x="16" y="92" font-family="'IBM Plex Mono', Consolas, 'Liberation Mono', monospace" font-size="9" fill="#667085">100% original codebases</text>
   </g>
-  <text x="48" y="192" font-family="'IBM Plex Mono', Consolas, 'Liberation Mono', monospace" font-size="9" fill="#667085">SOURCE: GITHUB REST API &amp; CONTRIBUTION CALENDAR (GRAPHQL PR/ISSUE BREAKDOWN RUNS IN GITHUB ACTIONS).</text>
 
 </svg>
