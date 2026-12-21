@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 240" width="100%" role="img" aria-label="Government of India Design Registration 470097-001">
+  <title>Government of India Design Registration 470097-001</title>
+  <desc>Official archival plate for IoT Connectivity Device Design Registration No. 470097-001.</desc>
+  <rect width="960" height="240" fill="#F5F1E9" />
+  
+  <rect x="0.5" y="0.5" width="959" height="239" fill="#F5F1E9" stroke="#D7D0C3" stroke-width="1" />
+  <rect x="24" y="24" width="912" height="192" fill="#EAE5DA" stroke="#25231F" stroke-width="1" />
+  <rect x="30" y="30" width="900" height="180" fill="none" stroke="#D7D0C3" stroke-width="1" />
+  <line x1="24" y1="24" x2="936" y2="24" stroke="#803F46" stroke-width="2.5" />
+
+  <text x="56" y="60" font-family="'IBM Plex Mono', Consolas, 'Liberation Mono', monospace" font-size="10" fill="#803F46" letter-spacing="2">CHAPTER 08 // INTELLECTUAL PROPERTY RECORD</text>
+  <text x="56" y="96" font-family="'Cormorant Garamond', Georgia, 'Times New Roman', serif" font-size="30" font-weight="700" fill="#25231F">IoT Connectivity Device</text>
+  <text x="56" y="120" font-family="'Manrope', 'Segoe UI', Arial, sans-serif" font-size="13" fill="#77736B">Official Design Registration granted by the Intellectual Property Office, Government of India.</text>
+
+  <line x1="56" y1="140" x2="904" y2="140" stroke="#D7D0C3" stroke-width="1" />
+
+  <text x="56" y="164" font-family="'IBM Plex Mono', Consolas, 'Liberation Mono', monospace" font-size="9.5" fill="#77736B" letter-spacing="1.2">DESIGN REGISTRATION NO.</text>
+  <text x="56" y="186" font-family="'IBM Plex Mono', Consolas, 'Liberation Mono', monospace" font-size="18" font-weight="700" fill="#803F46">470097-001</text>
+
+  <text x="300" y="164" font-family="'IBM Plex Mono', Consolas, 'Liberation Mono', monospace" font-size="9.5" fill="#77736B" letter-spacing="1.2">AUTHORITY</text>
+  <text x="300" y="186" font-family="'DM Sans', 'Helvetica Neue', Arial, sans-serif" font-size="14" font-weight="600" fill="#25231F">Intellectual Property Office, Govt. of India</text>
+
+  <text x="690" y="164" font-family="'IBM Plex Mono', Consolas, 'Liberation Mono', monospace" font-size="9.5" fill="#77736B" letter-spacing="1.2">DATE OF REGISTRATION</text>
+  <text x="690" y="186" font-family="'DM Sans', 'Helvetica Neue', Arial, sans-serif" font-size="14" font-weight="600" fill="#25231F">August 2025</text>
+
+</svg>

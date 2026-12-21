@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 276" width="100%" role="img" aria-label="Patient360 Case Study">
+  <title>Patient360 Case Study</title>
+  <desc>Distributed clinical lakehouse for 30-day hospital readmission risk.</desc>
+  <rect width="960" height="276" fill="#F5F1E9" />
+  
+  <rect x="0.5" y="0.5" width="959" height="275" fill="#F5F1E9" stroke="#D7D0C3" stroke-width="1" />
+  <rect x="24" y="24" width="248" height="228" fill="#EAE5DA" stroke="#D7D0C3" stroke-width="1" />
+  <line x1="24" y1="24" x2="272" y2="24" stroke="#803F46" stroke-width="2.5" />
+  <text x="42" y="54" font-family="'IBM Plex Mono', Consolas, 'Liberation Mono', monospace" font-size="10" fill="#803F46" letter-spacing="1.5">CASE STUDY 02</text>
+  <text x="42" y="138" font-family="'Cormorant Garamond', Georgia, 'Times New Roman', serif" font-size="72" font-weight="700" fill="#D7D0C3">02</text>
+  <text x="42" y="168" font-family="'IBM Plex Mono', Consolas, 'Liberation Mono', monospace" font-size="9.5" fill="#77736B" letter-spacing="0.8">BIG DATA · CLINICAL ML</text>
+  <line x1="42" y1="186" x2="254" y2="186" stroke="#D7D0C3" stroke-width="1" />
+  <text x="42" y="212" font-family="'IBM Plex Mono', Consolas, 'Liberation Mono', monospace" font-size="9.5" fill="#25231F">SOURCE // PATIENT360-BIG-DATA-ANALYTICS</text>
+  <text x="42" y="232" font-family="'IBM Plex Mono', Consolas, 'Liberation Mono', monospace" font-size="9" fill="#803F46">CLICK TO OPEN REPOSITORY</text>
+
+  <text x="304" y="52" font-family="'Cormorant Garamond', Georgia, 'Times New Roman', serif" font-size="28" font-weight="700" fill="#25231F">Patient360</text>
+  <text x="304" y="76" font-family="'Manrope', 'Segoe UI', Arial, sans-serif" font-size="13.5" fill="#77736B">Distributed clinical lakehouse for 30-day hospital readmission risk.</text>
+  <line x1="304" y1="92" x2="928" y2="92" stroke="#D7D0C3" stroke-width="1" />
+
+  <text x="304" y="114" font-family="'IBM Plex Mono', Consolas, 'Liberation Mono', monospace" font-size="9.5" fill="#803F46" letter-spacing="1.2">PROBLEM STATEMENT</text>
+  <text x="304" y="134" font-family="'Manrope', 'Segoe UI', Arial, sans-serif" font-size="12.5" fill="#25231F">Readmission models often suffer from</text>
+  <text x="304" y="151" font-family="'Manrope', 'Segoe UI', Arial, sans-serif" font-size="12.5" fill="#25231F">target leakage and opaque predictions.</text>
+
+  <text x="626" y="114" font-family="'IBM Plex Mono', Consolas, 'Liberation Mono', monospace" font-size="9.5" fill="#803F46" letter-spacing="1.2">ENGINEERING SOLUTION</text>
+  <text x="626" y="134" font-family="'Manrope', 'Segoe UI', Arial, sans-serif" font-size="12.5" fill="#25231F">Built an HDFS + Hive + PySpark pipeline</text>
+  <text x="626" y="151" font-family="'Manrope', 'Segoe UI', Arial, sans-serif" font-size="12.5" fill="#25231F">feeding XGBoost with SHAP.</text>
+
+  <line x1="304" y1="202" x2="928" y2="202" stroke="#D7D0C3" stroke-width="1" />
+  <text x="304" y="224" font-family="'IBM Plex Mono', Consolas, 'Liberation Mono', monospace" font-size="10" fill="#77736B">ARCHITECTURE: <tspan fill="#25231F">Hadoop HDFS -&gt; Hive -&gt; PySpark -&gt; XGBoost + SHAP -&gt; FastAPI</tspan></text>
+  <text x="304" y="244" font-family="'IBM Plex Mono', Consolas, 'Liberation Mono', monospace" font-size="10" fill="#77736B">TECHNOLOGIES: <tspan fill="#803F46">Python · Hadoop · Hive · PySpark · XGBoost · SHAP · FastAPI</tspan></text>
+
+</svg>

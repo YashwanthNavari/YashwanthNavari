@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 318" width="100%" role="img" aria-label="SupportSphere AI and EMI-IntelliRisk">
+  <title>SupportSphere AI and EMI-IntelliRisk</title>
+  <desc>Autonomous customer support OS with FAISS RAG. and Credit underwriting &amp; EMI risk classification.</desc>
+  <rect width="960" height="318" fill="#F5F1E9" />
+  
+  <rect x="0.5" y="0.5" width="959" height="317" fill="#F5F1E9" stroke="#D7D0C3" stroke-width="1" />
+  
+  <g transform="translate(24, 20)">
+    <rect x="0" y="0" width="444" height="278" fill="#EAE5DA" stroke="#D7D0C3" stroke-width="1" />
+    <line x1="0" y1="0" x2="444" y2="0" stroke="#803F46" stroke-width="2" />
+    <text x="20" y="28" font-family="'IBM Plex Mono', Consolas, 'Liberation Mono', monospace" font-size="10" fill="#803F46" letter-spacing="1.4">CASE STUDY 05</text>
+    <text x="424" y="28" text-anchor="end" font-family="'IBM Plex Mono', Consolas, 'Liberation Mono', monospace" font-size="9" fill="#77736B">MULTI-AGENT GENAI</text>
+    <text x="20" y="58" font-family="'Cormorant Garamond', Georgia, 'Times New Roman', serif" font-size="24" font-weight="700" fill="#25231F">SupportSphere AI</text>
+    <text x="20" y="80" font-family="'Manrope', 'Segoe UI', Arial, sans-serif" font-size="12" fill="#77736B">Autonomous customer support OS with FAISS RAG.</text>
+    <line x1="20" y1="94" x2="424" y2="94" stroke="#D7D0C3" stroke-width="1" />
+    <text x="20" y="116" font-family="'IBM Plex Mono', Consolas, 'Liberation Mono', monospace" font-size="9" fill="#803F46" letter-spacing="1">PROBLEM</text>
+    <text x="20" y="134" font-family="'Manrope', 'Segoe UI', Arial, sans-serif" font-size="12" fill="#25231F">Single-prompt bots fail on multi-step routing</text>
+  <text x="20" y="150" font-family="'Manrope', 'Segoe UI', Arial, sans-serif" font-size="12" fill="#25231F">and grounded docs.</text>
+    <text x="20" y="182" font-family="'IBM Plex Mono', Consolas, 'Liberation Mono', monospace" font-size="9" fill="#803F46" letter-spacing="1">ENGINEERING APPROACH</text>
+    <text x="20" y="200" font-family="'Manrope', 'Segoe UI', Arial, sans-serif" font-size="12" fill="#25231F">Six-agent orchestration, FAISS semantic</text>
+  <text x="20" y="216" font-family="'Manrope', 'Segoe UI', Arial, sans-serif" font-size="12" fill="#25231F">retrieval, and WebSockets.</text>
+    <line x1="20" y1="240" x2="424" y2="240" stroke="#D7D0C3" stroke-width="1" />
+    <text x="20" y="260" font-family="'IBM Plex Mono', Consolas, 'Liberation Mono', monospace" font-size="9.5" fill="#77736B">Python · FastAPI · React · TypeScript · FAISS</text>
+  </g>
+  
+  <g transform="translate(492, 20)">
+    <rect x="0" y="0" width="444" height="278" fill="#EAE5DA" stroke="#D7D0C3" stroke-width="1" />
+    <line x1="0" y1="0" x2="444" y2="0" stroke="#803F46" stroke-width="2" />
+    <text x="20" y="28" font-family="'IBM Plex Mono', Consolas, 'Liberation Mono', monospace" font-size="10" fill="#803F46" letter-spacing="1.4">CASE STUDY 06</text>
+    <text x="424" y="28" text-anchor="end" font-family="'IBM Plex Mono', Consolas, 'Liberation Mono', monospace" font-size="9" fill="#77736B">FINTECH ML · XAI</text>
+    <text x="20" y="58" font-family="'Cormorant Garamond', Georgia, 'Times New Roman', serif" font-size="24" font-weight="700" fill="#25231F">EMI-IntelliRisk</text>
+    <text x="20" y="80" font-family="'Manrope', 'Segoe UI', Arial, sans-serif" font-size="12" fill="#77736B">Credit underwriting &amp; EMI risk classification.</text>
+    <line x1="20" y1="94" x2="424" y2="94" stroke="#D7D0C3" stroke-width="1" />
+    <text x="20" y="116" font-family="'IBM Plex Mono', Consolas, 'Liberation Mono', monospace" font-size="9" fill="#803F46" letter-spacing="1">PROBLEM</text>
+    <text x="20" y="134" font-family="'Manrope', 'Segoe UI', Arial, sans-serif" font-size="12" fill="#25231F">Opaque credit models prevent transparent</text>
+  <text x="20" y="150" font-family="'Manrope', 'Segoe UI', Arial, sans-serif" font-size="12" fill="#25231F">underwriting decisions.</text>
+    <text x="20" y="182" font-family="'IBM Plex Mono', Consolas, 'Liberation Mono', monospace" font-size="9" fill="#803F46" letter-spacing="1">ENGINEERING APPROACH</text>
+    <text x="20" y="200" font-family="'Manrope', 'Segoe UI', Arial, sans-serif" font-size="12" fill="#25231F">LightGBM classification &amp; regression with</text>
+  <text x="20" y="216" font-family="'Manrope', 'Segoe UI', Arial, sans-serif" font-size="12" fill="#25231F">TreeSHAP and MLflow.</text>
+    <line x1="20" y1="240" x2="424" y2="240" stroke="#D7D0C3" stroke-width="1" />
+    <text x="20" y="260" font-family="'IBM Plex Mono', Consolas, 'Liberation Mono', monospace" font-size="9.5" fill="#77736B">Python · LightGBM · Scikit-Learn · TreeSHAP</text>
+  </g>
+
+</svg>

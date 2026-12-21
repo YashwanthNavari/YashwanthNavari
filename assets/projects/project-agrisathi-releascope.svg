@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 318" width="100%" role="img" aria-label="AgriSathi and Releascope">
+  <title>AgriSathi and Releascope</title>
+  <desc>ML-driven agricultural decision &amp; pathology engine. and Evidence-backed CI/CD release assurance platform.</desc>
+  <rect width="960" height="318" fill="#F5F1E9" />
+  
+  <rect x="0.5" y="0.5" width="959" height="317" fill="#F5F1E9" stroke="#D7D0C3" stroke-width="1" />
+  
+  <g transform="translate(24, 20)">
+    <rect x="0" y="0" width="444" height="278" fill="#EAE5DA" stroke="#D7D0C3" stroke-width="1" />
+    <line x1="0" y1="0" x2="444" y2="0" stroke="#803F46" stroke-width="2" />
+    <text x="20" y="28" font-family="'IBM Plex Mono', Consolas, 'Liberation Mono', monospace" font-size="10" fill="#803F46" letter-spacing="1.4">CASE STUDY 03</text>
+    <text x="424" y="28" text-anchor="end" font-family="'IBM Plex Mono', Consolas, 'Liberation Mono', monospace" font-size="9" fill="#77736B">APPLIED ML · AGRI-TECH</text>
+    <text x="20" y="58" font-family="'Cormorant Garamond', Georgia, 'Times New Roman', serif" font-size="24" font-weight="700" fill="#25231F">AgriSathi</text>
+    <text x="20" y="80" font-family="'Manrope', 'Segoe UI', Arial, sans-serif" font-size="12" fill="#77736B">ML-driven agricultural decision &amp; pathology engine.</text>
+    <line x1="20" y1="94" x2="424" y2="94" stroke="#D7D0C3" stroke-width="1" />
+    <text x="20" y="116" font-family="'IBM Plex Mono', Consolas, 'Liberation Mono', monospace" font-size="9" fill="#803F46" letter-spacing="1">PROBLEM</text>
+    <text x="20" y="134" font-family="'Manrope', 'Segoe UI', Arial, sans-serif" font-size="12" fill="#25231F">Farmers lack unified guidance on soil N-P-K</text>
+  <text x="20" y="150" font-family="'Manrope', 'Segoe UI', Arial, sans-serif" font-size="12" fill="#25231F">and early leaf disease.</text>
+    <text x="20" y="182" font-family="'IBM Plex Mono', Consolas, 'Liberation Mono', monospace" font-size="9" fill="#803F46" letter-spacing="1">ENGINEERING APPROACH</text>
+    <text x="20" y="200" font-family="'Manrope', 'Segoe UI', Arial, sans-serif" font-size="12" fill="#25231F">Combines crop recommendation models, leaf</text>
+  <text x="20" y="216" font-family="'Manrope', 'Segoe UI', Arial, sans-serif" font-size="12" fill="#25231F">pathology vision, and Express APIs.</text>
+    <line x1="20" y1="240" x2="424" y2="240" stroke="#D7D0C3" stroke-width="1" />
+    <text x="20" y="260" font-family="'IBM Plex Mono', Consolas, 'Liberation Mono', monospace" font-size="9.5" fill="#77736B">TypeScript · React · Express · SQLite · ML</text>
+  </g>
+  
+  <g transform="translate(492, 20)">
+    <rect x="0" y="0" width="444" height="278" fill="#EAE5DA" stroke="#D7D0C3" stroke-width="1" />
+    <line x1="0" y1="0" x2="444" y2="0" stroke="#803F46" stroke-width="2" />
+    <text x="20" y="28" font-family="'IBM Plex Mono', Consolas, 'Liberation Mono', monospace" font-size="10" fill="#803F46" letter-spacing="1.4">CASE STUDY 04</text>
+    <text x="424" y="28" text-anchor="end" font-family="'IBM Plex Mono', Consolas, 'Liberation Mono', monospace" font-size="9" fill="#77736B">DEVOPS · AWS</text>
+    <text x="20" y="58" font-family="'Cormorant Garamond', Georgia, 'Times New Roman', serif" font-size="24" font-weight="700" fill="#25231F">Releascope</text>
+    <text x="20" y="80" font-family="'Manrope', 'Segoe UI', Arial, sans-serif" font-size="12" fill="#77736B">Evidence-backed CI/CD release assurance platform.</text>
+    <line x1="20" y1="94" x2="424" y2="94" stroke="#D7D0C3" stroke-width="1" />
+    <text x="20" y="116" font-family="'IBM Plex Mono', Consolas, 'Liberation Mono', monospace" font-size="9" fill="#803F46" letter-spacing="1">PROBLEM</text>
+    <text x="20" y="134" font-family="'Manrope', 'Segoe UI', Arial, sans-serif" font-size="12" fill="#25231F">Scattered build logs and regressions obscure</text>
+  <text x="20" y="150" font-family="'Manrope', 'Segoe UI', Arial, sans-serif" font-size="12" fill="#25231F">release readiness.</text>
+    <text x="20" y="182" font-family="'IBM Plex Mono', Consolas, 'Liberation Mono', monospace" font-size="9" fill="#803F46" letter-spacing="1">ENGINEERING APPROACH</text>
+    <text x="20" y="200" font-family="'Manrope', 'Segoe UI', Arial, sans-serif" font-size="12" fill="#25231F">Deterministic policy gates with SQLite WAL,</text>
+  <text x="20" y="216" font-family="'Manrope', 'Segoe UI', Arial, sans-serif" font-size="12" fill="#25231F">AWS, and 528 Vitest checks.</text>
+    <line x1="20" y1="240" x2="424" y2="240" stroke="#D7D0C3" stroke-width="1" />
+    <text x="20" y="260" font-family="'IBM Plex Mono', Consolas, 'Liberation Mono', monospace" font-size="9.5" fill="#77736B">TypeScript · React · Node.js · SQLite · AWS</text>
+  </g>
+
+</svg>

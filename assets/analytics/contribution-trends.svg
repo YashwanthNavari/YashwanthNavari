@@ -1,0 +1,100 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 260" width="100%" role="img" aria-label="GitHub Contribution Trends">
+  <title>GitHub Contribution Trends</title>
+  <desc>Monthly contribution trend line and weekly activity distribution.</desc>
+  <rect width="960" height="260" fill="#F5F1E9" />
+  
+  <rect x="0.5" y="0.5" width="959" height="259" fill="#F5F1E9" stroke="#D7D0C3" stroke-width="1" />
+  <text x="48" y="34" font-family="'IBM Plex Mono', Consolas, 'Liberation Mono', monospace" font-size="10" fill="#803F46" letter-spacing="2">CONTRIBUTION TRENDS // MONTHLY &amp; WEEKLY PATTERNS</text>
+  <text x="912" y="34" text-anchor="end" font-family="'IBM Plex Mono', Consolas, 'Liberation Mono', monospace" font-size="10" fill="#77736B">PEAK: 2026-09 (93)</text>
+  <line x1="48" y1="46" x2="912" y2="46" stroke="#D7D0C3" stroke-width="1" />
+
+  <text x="48" y="68" font-family="'IBM Plex Mono', Consolas, 'Liberation Mono', monospace" font-size="9.5" fill="#77736B">MONTHLY TREND (LAST 12 MONTHS)</text>
+  <line x1="56" y1="202" x2="516" y2="202" stroke="#D7D0C3" stroke-width="1" />
+  <line x1="56" y1="82" x2="516" y2="82" stroke="#D7D0C3" stroke-width="0.5" stroke-dasharray="3 3" />
+  <path d="M 56.0,202 L 56.0,191.7 L 97.8,191.7 L 139.6,172.3 L 181.5,123.3 L 223.3,202.0 L 265.1,198.1 L 306.9,162.0 L 348.7,163.3 L 390.5,82.0 L 432.4,116.8 L 474.2,195.5 L 516.0,189.1 L 516.0,202 Z" fill="#803F46" opacity="0.10" />
+  <polyline points="56.0,191.7 97.8,191.7 139.6,172.3 181.5,123.3 223.3,202.0 265.1,198.1 306.9,162.0 348.7,163.3 390.5,82.0 432.4,116.8 474.2,195.5 516.0,189.1" fill="none" stroke="#803F46" stroke-width="1.8" />
+  
+    <circle cx="56.0" cy="191.7" r="3.2" fill="#25231F" />
+    <text x="56.0" y="220" text-anchor="middle" font-family="'IBM Plex Mono', Consolas, 'Liberation Mono', monospace" font-size="8.5" fill="#77736B">01</text>
+  
+    <circle cx="97.8" cy="191.7" r="3.2" fill="#25231F" />
+    <text x="97.8" y="220" text-anchor="middle" font-family="'IBM Plex Mono', Consolas, 'Liberation Mono', monospace" font-size="8.5" fill="#77736B">02</text>
+  
+    <circle cx="139.6" cy="172.3" r="3.2" fill="#25231F" />
+    <text x="139.6" y="220" text-anchor="middle" font-family="'IBM Plex Mono', Consolas, 'Liberation Mono', monospace" font-size="8.5" fill="#77736B">03</text>
+  
+    <circle cx="181.5" cy="123.3" r="3.2" fill="#25231F" />
+    <text x="181.5" y="220" text-anchor="middle" font-family="'IBM Plex Mono', Consolas, 'Liberation Mono', monospace" font-size="8.5" fill="#77736B">04</text>
+  
+    <circle cx="223.3" cy="202.0" r="3.2" fill="#25231F" />
+    <text x="223.3" y="220" text-anchor="middle" font-family="'IBM Plex Mono', Consolas, 'Liberation Mono', monospace" font-size="8.5" fill="#77736B">05</text>
+  
+    <circle cx="265.1" cy="198.1" r="3.2" fill="#25231F" />
+    <text x="265.1" y="220" text-anchor="middle" font-family="'IBM Plex Mono', Consolas, 'Liberation Mono', monospace" font-size="8.5" fill="#77736B">06</text>
+  
+    <circle cx="306.9" cy="162.0" r="3.2" fill="#25231F" />
+    <text x="306.9" y="220" text-anchor="middle" font-family="'IBM Plex Mono', Consolas, 'Liberation Mono', monospace" font-size="8.5" fill="#77736B">07</text>
+  
+    <circle cx="348.7" cy="163.3" r="3.2" fill="#25231F" />
+    <text x="348.7" y="220" text-anchor="middle" font-family="'IBM Plex Mono', Consolas, 'Liberation Mono', monospace" font-size="8.5" fill="#77736B">08</text>
+  
+    <circle cx="390.5" cy="82.0" r="3.2" fill="#803F46" />
+    <text x="390.5" y="220" text-anchor="middle" font-family="'IBM Plex Mono', Consolas, 'Liberation Mono', monospace" font-size="8.5" fill="#77736B">09</text>
+  
+    <circle cx="432.4" cy="116.8" r="3.2" fill="#25231F" />
+    <text x="432.4" y="220" text-anchor="middle" font-family="'IBM Plex Mono', Consolas, 'Liberation Mono', monospace" font-size="8.5" fill="#77736B">10</text>
+  
+    <circle cx="474.2" cy="195.5" r="3.2" fill="#25231F" />
+    <text x="474.2" y="220" text-anchor="middle" font-family="'IBM Plex Mono', Consolas, 'Liberation Mono', monospace" font-size="8.5" fill="#77736B">11</text>
+  
+    <circle cx="516.0" cy="189.1" r="3.2" fill="#25231F" />
+    <text x="516.0" y="220" text-anchor="middle" font-family="'IBM Plex Mono', Consolas, 'Liberation Mono', monospace" font-size="8.5" fill="#77736B">12</text>
+  
+
+  <line x1="556" y1="62" x2="556" y2="238" stroke="#D7D0C3" stroke-width="1" />
+  <text x="590" y="68" font-family="'IBM Plex Mono', Consolas, 'Liberation Mono', monospace" font-size="9.5" fill="#77736B">WEEKLY ACTIVITY BY DAY</text>
+  
+  <g transform="translate(590, 84)">
+    <text x="0" y="11" font-family="'IBM Plex Mono', Consolas, 'Liberation Mono', monospace" font-size="9.5" fill="#25231F">Sun</text>
+    <rect x="42" y="2" width="180" height="10" fill="#EAE5DA" stroke="#D7D0C3" stroke-width="0.8" />
+    <rect x="42" y="2" width="90" height="10" fill="#25231F" opacity="0.7" />
+    <text x="234" y="11" font-family="'IBM Plex Mono', Consolas, 'Liberation Mono', monospace" font-size="9.5" fill="#77736B">52</text>
+  </g>
+  <g transform="translate(590, 105)">
+    <text x="0" y="11" font-family="'IBM Plex Mono', Consolas, 'Liberation Mono', monospace" font-size="9.5" fill="#25231F">Mon</text>
+    <rect x="42" y="2" width="180" height="10" fill="#EAE5DA" stroke="#D7D0C3" stroke-width="0.8" />
+    <rect x="42" y="2" width="73" height="10" fill="#25231F" opacity="0.7" />
+    <text x="234" y="11" font-family="'IBM Plex Mono', Consolas, 'Liberation Mono', monospace" font-size="9.5" fill="#77736B">42</text>
+  </g>
+  <g transform="translate(590, 126)">
+    <text x="0" y="11" font-family="'IBM Plex Mono', Consolas, 'Liberation Mono', monospace" font-size="9.5" fill="#25231F">Tue</text>
+    <rect x="42" y="2" width="180" height="10" fill="#EAE5DA" stroke="#D7D0C3" stroke-width="0.8" />
+    <rect x="42" y="2" width="36" height="10" fill="#25231F" opacity="0.7" />
+    <text x="234" y="11" font-family="'IBM Plex Mono', Consolas, 'Liberation Mono', monospace" font-size="9.5" fill="#77736B">21</text>
+  </g>
+  <g transform="translate(590, 147)">
+    <text x="0" y="11" font-family="'IBM Plex Mono', Consolas, 'Liberation Mono', monospace" font-size="9.5" fill="#25231F">Wed</text>
+    <rect x="42" y="2" width="180" height="10" fill="#EAE5DA" stroke="#D7D0C3" stroke-width="0.8" />
+    <rect x="42" y="2" width="45" height="10" fill="#25231F" opacity="0.7" />
+    <text x="234" y="11" font-family="'IBM Plex Mono', Consolas, 'Liberation Mono', monospace" font-size="9.5" fill="#77736B">26</text>
+  </g>
+  <g transform="translate(590, 168)">
+    <text x="0" y="11" font-family="'IBM Plex Mono', Consolas, 'Liberation Mono', monospace" font-size="9.5" fill="#25231F">Thu</text>
+    <rect x="42" y="2" width="180" height="10" fill="#EAE5DA" stroke="#D7D0C3" stroke-width="0.8" />
+    <rect x="42" y="2" width="50" height="10" fill="#25231F" opacity="0.7" />
+    <text x="234" y="11" font-family="'IBM Plex Mono', Consolas, 'Liberation Mono', monospace" font-size="9.5" fill="#77736B">29</text>
+  </g>
+  <g transform="translate(590, 189)">
+    <text x="0" y="11" font-family="'IBM Plex Mono', Consolas, 'Liberation Mono', monospace" font-size="9.5" fill="#25231F">Fri</text>
+    <rect x="42" y="2" width="180" height="10" fill="#EAE5DA" stroke="#D7D0C3" stroke-width="0.8" />
+    <rect x="42" y="2" width="180" height="10" fill="#803F46" opacity="1" />
+    <text x="234" y="11" font-family="'IBM Plex Mono', Consolas, 'Liberation Mono', monospace" font-size="9.5" fill="#77736B">104</text>
+  </g>
+  <g transform="translate(590, 210)">
+    <text x="0" y="11" font-family="'IBM Plex Mono', Consolas, 'Liberation Mono', monospace" font-size="9.5" fill="#25231F">Sat</text>
+    <rect x="42" y="2" width="180" height="10" fill="#EAE5DA" stroke="#D7D0C3" stroke-width="0.8" />
+    <rect x="42" y="2" width="111" height="10" fill="#25231F" opacity="0.7" />
+    <text x="234" y="11" font-family="'IBM Plex Mono', Consolas, 'Liberation Mono', monospace" font-size="9.5" fill="#77736B">64</text>
+  </g>
+
+</svg>

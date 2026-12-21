@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 346" width="100%" role="img" aria-label="Engineering Journey Timeline">
+  <title>Engineering Journey Timeline</title>
+  <desc>Chronological progression from 2023 to 2026.</desc>
+  <rect width="960" height="346" fill="#F5F1E9" />
+  
+  <rect x="0.5" y="0.5" width="959" height="345" fill="#F5F1E9" stroke="#D7D0C3" stroke-width="1" />
+  <text x="48" y="34" font-family="'IBM Plex Mono', Consolas, 'Liberation Mono', monospace" font-size="10" fill="#803F46" letter-spacing="2">CHAPTER 02 // ENGINEERING CHRONOLOGY</text>
+  <text x="912" y="34" text-anchor="end" font-family="'IBM Plex Mono', Consolas, 'Liberation Mono', monospace" font-size="10" fill="#77736B">2023 — PRESENT</text>
+  <text x="48" y="64" font-family="'Cormorant Garamond', Georgia, 'Times New Roman', serif" font-size="24" font-weight="600" fill="#25231F">From Academic Foundations to End-to-End Systems</text>
+  <line x1="48" y1="102" x2="912" y2="102" stroke="#D7D0C3" stroke-width="1" />
+  
+  <g transform="translate(48, 102)">
+    <circle cx="8" cy="0" r="5" fill="#F5F1E9" stroke="#803F46" stroke-width="2" />
+    <text x="22" y="4" font-family="'IBM Plex Mono', Consolas, 'Liberation Mono', monospace" font-size="10" fill="#803F46" letter-spacing="1.2">2023 · STAGE I</text>
+    <rect x="0" y="20" width="204" height="196" fill="#EAE5DA" stroke="#D7D0C3" stroke-width="1" />
+    <text x="16" y="48" font-family="'Cormorant Garamond', Georgia, 'Times New Roman', serif" font-size="20" font-weight="700" fill="#25231F">Foundations</text>
+    <text x="16" y="68" font-family="'IBM Plex Mono', Consolas, 'Liberation Mono', monospace" font-size="9.5" fill="#803F46">Woxsen University</text>
+    <line x1="16" y1="84" x2="188" y2="84" stroke="#D7D0C3" stroke-width="1" />
+    <text x="16" y="108" font-family="'Manrope', 'Segoe UI', Arial, sans-serif" font-size="12" fill="#77736B">Started B.Tech in Data</text>
+  <text x="16" y="126" font-family="'Manrope', 'Segoe UI', Arial, sans-serif" font-size="12" fill="#77736B">Science. Built</text>
+  <text x="16" y="144" font-family="'Manrope', 'Segoe UI', Arial, sans-serif" font-size="12" fill="#77736B">foundations in</text>
+  <text x="16" y="162" font-family="'Manrope', 'Segoe UI', Arial, sans-serif" font-size="12" fill="#77736B">programming, logic, and</text>
+  <text x="16" y="180" font-family="'Manrope', 'Segoe UI', Arial, sans-serif" font-size="12" fill="#77736B">mathematical modeling.</text>
+  </g>
+  <g transform="translate(270, 102)">
+    <circle cx="8" cy="0" r="5" fill="#F5F1E9" stroke="#803F46" stroke-width="2" />
+    <text x="22" y="4" font-family="'IBM Plex Mono', Consolas, 'Liberation Mono', monospace" font-size="10" fill="#803F46" letter-spacing="1.2">2024 · STAGE II</text>
+    <rect x="0" y="20" width="204" height="196" fill="#EAE5DA" stroke="#D7D0C3" stroke-width="1" />
+    <text x="16" y="48" font-family="'Cormorant Garamond', Georgia, 'Times New Roman', serif" font-size="20" font-weight="700" fill="#25231F">Technical Depth</text>
+    <text x="16" y="68" font-family="'IBM Plex Mono', Consolas, 'Liberation Mono', monospace" font-size="9.5" fill="#803F46">14 Certifications</text>
+    <line x1="16" y1="84" x2="188" y2="84" stroke="#D7D0C3" stroke-width="1" />
+    <text x="16" y="108" font-family="'Manrope', 'Segoe UI', Arial, sans-serif" font-size="12" fill="#77736B">Expanded into data</text>
+  <text x="16" y="126" font-family="'Manrope', 'Segoe UI', Arial, sans-serif" font-size="12" fill="#77736B">structures, relational</text>
+  <text x="16" y="144" font-family="'Manrope', 'Segoe UI', Arial, sans-serif" font-size="12" fill="#77736B">databases, machine</text>
+  <text x="16" y="162" font-family="'Manrope', 'Segoe UI', Arial, sans-serif" font-size="12" fill="#77736B">learning, and</text>
+  <text x="16" y="180" font-family="'Manrope', 'Segoe UI', Arial, sans-serif" font-size="12" fill="#77736B">object-oriented design.</text>
+  </g>
+  <g transform="translate(492, 102)">
+    <circle cx="8" cy="0" r="5" fill="#F5F1E9" stroke="#803F46" stroke-width="2" />
+    <text x="22" y="4" font-family="'IBM Plex Mono', Consolas, 'Liberation Mono', monospace" font-size="10" fill="#803F46" letter-spacing="1.2">2025 · STAGE III</text>
+    <rect x="0" y="20" width="204" height="196" fill="#EAE5DA" stroke="#D7D0C3" stroke-width="1" />
+    <text x="16" y="48" font-family="'Cormorant Garamond', Georgia, 'Times New Roman', serif" font-size="20" font-weight="700" fill="#25231F">Applied Innovation</text>
+    <text x="16" y="68" font-family="'IBM Plex Mono', Consolas, 'Liberation Mono', monospace" font-size="9.5" fill="#803F46">Design Reg. 470097-001</text>
+    <line x1="16" y1="84" x2="188" y2="84" stroke="#D7D0C3" stroke-width="1" />
+    <text x="16" y="108" font-family="'Manrope', 'Segoe UI', Arial, sans-serif" font-size="12" fill="#77736B">Registered IoT</text>
+  <text x="16" y="126" font-family="'Manrope', 'Segoe UI', Arial, sans-serif" font-size="12" fill="#77736B">Connectivity Device (Aug</text>
+  <text x="16" y="144" font-family="'Manrope', 'Segoe UI', Arial, sans-serif" font-size="12" fill="#77736B">2025) and built ML</text>
+  <text x="16" y="162" font-family="'Manrope', 'Segoe UI', Arial, sans-serif" font-size="12" fill="#77736B">systems for healthcare</text>
+  <text x="16" y="180" font-family="'Manrope', 'Segoe UI', Arial, sans-serif" font-size="12" fill="#77736B">and agri-tech.</text>
+  </g>
+  <g transform="translate(714, 102)">
+    <circle cx="8" cy="0" r="5" fill="#F5F1E9" stroke="#803F46" stroke-width="2" />
+    <text x="22" y="4" font-family="'IBM Plex Mono', Consolas, 'Liberation Mono', monospace" font-size="10" fill="#803F46" letter-spacing="1.2">2026 · STAGE IV</text>
+    <rect x="0" y="20" width="204" height="196" fill="#EAE5DA" stroke="#D7D0C3" stroke-width="1" />
+    <text x="16" y="48" font-family="'Cormorant Garamond', Georgia, 'Times New Roman', serif" font-size="20" font-weight="700" fill="#25231F">Systems Execution</text>
+    <text x="16" y="68" font-family="'IBM Plex Mono', Consolas, 'Liberation Mono', monospace" font-size="9.5" fill="#803F46">Innovexis · InAmigos</text>
+    <line x1="16" y1="84" x2="188" y2="84" stroke="#D7D0C3" stroke-width="1" />
+    <text x="16" y="108" font-family="'Manrope', 'Segoe UI', Arial, sans-serif" font-size="12" fill="#77736B">Completed Data</text>
+  <text x="16" y="126" font-family="'Manrope', 'Segoe UI', Arial, sans-serif" font-size="12" fill="#77736B">Science/GenAI and AI Web</text>
+  <text x="16" y="144" font-family="'Manrope', 'Segoe UI', Arial, sans-serif" font-size="12" fill="#77736B">internships; delivered</text>
+  <text x="16" y="162" font-family="'Manrope', 'Segoe UI', Arial, sans-serif" font-size="12" fill="#77736B">Surface AI, Patient360,</text>
+  <text x="16" y="180" font-family="'Manrope', 'Segoe UI', Arial, sans-serif" font-size="12" fill="#77736B">and Releascope.</text>
+  </g>
+
+</svg>

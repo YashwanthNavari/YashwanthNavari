@@ -1,41 +1,39 @@
-name: Command Center Telemetry Sync
+name: The Signature — GitHub Analytics Sync
 
 on:
   schedule:
-    - cron: "0 0 * * *" # Runs daily at midnight UTC
+    - cron: "0 0 * * *"
   workflow_dispatch:
 
 permissions:
   contents: write
 
 jobs:
-  sync-telemetry:
+  sync-analytics:
     runs-on: ubuntu-latest
     steps:
       - name: Checkout Repository
         uses: actions/checkout@v4.2.2
         with:
           token: ${{ secrets.GITHUB_TOKEN }}
-          fetch-depth: 0
 
-      - name: Setup Python Environment
-        uses: actions/setup-python@v5.3.0
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
         with:
-          python-version: "3.11"
+          node-version: "20"
 
-      - name: Generate Telemetry SVGs
+      - name: Generate Editorial GitHub Analytics SVGs
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-        run: |
-          python3 scripts/generate_telemetry.py
+        run: node scripts/update_github_analytics.mjs
 
       - name: Commit & Push Changes
         run: |
           git config --global user.name "github-actions[bot]"
           git config --global user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add profile/*.svg
+          git add assets/analytics/*.svg
           if [ -n "$(git status --porcelain)" ]; then
-            git commit -m "chore(telemetry): update self-hosted command center telemetry cards [skip ci]"
+            git commit -m "chore(analytics): update verified GitHub editorial analytics [skip ci]"
             git push
           else
             echo "No changes to commit"

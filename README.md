@@ -1,668 +1,294 @@
-<div align="center">
-
-<!-- ==================================================================== -->
-<!-- 00. MASTER EXECUTIVE HEADER (BESPOKE CLEAN LUXURY VECTOR SVG) -->
-<!-- ==================================================================== -->
 <p align="center">
-  <img src="https://raw.githubusercontent.com/YashwanthNavari/YashwanthNavari/main/profile/hero-command-header.svg?v=5" width="100%" alt="Navari Yashwanth Reddy Header" />
+  <img src="assets/editorial/archive-cover.svg" width="100%" alt="Navari Yashwanth Reddy — Data Science, AI, Machine Learning, and Software Engineering Portfolio" />
 </p>
 
-<!-- ==================================================================== -->
-<!-- 00B. PROMINENT INTERACTIVE 3D PORTFOLIO LAUNCH CALL-TO-ACTION -->
-<!-- ==================================================================== -->
 <p align="center">
-  <a href="https://yashwanthnavari.github.io/yashwanth-portfolio/" target="_blank">
-    <img src="https://raw.githubusercontent.com/YashwanthNavari/YashwanthNavari/main/profile/btn-portfolio-launch.svg?v=3" width="68%" alt="Launch Interactive 3D WebGL Portfolio" />
-  </a>
+  <a href="https://navariyashwanthreddy.vercel.app/">Portfolio</a> &nbsp;·&nbsp;
+  <a href="https://www.linkedin.com/in/navari-yashwanth-reddy/">LinkedIn</a> &nbsp;·&nbsp;
+  <a href="https://github.com/YashwanthNavari">GitHub</a> &nbsp;·&nbsp;
+  <a href="https://hackindia.org/profile/navari_yashwanth_reddy">HackIndia</a> &nbsp;·&nbsp;
+  <a href="https://www.wemakedevs.org/yashwanthreddy">WeMakeDevs</a>
 </p>
-
-<!-- Companion Action Buttons -->
-<p align="center">
-  <a href="https://ipindia.gov.in/" target="_blank">
-    <img src="https://raw.githubusercontent.com/YashwanthNavari/YashwanthNavari/main/profile/btn-patent-verification.svg?v=3" width="38%" alt="Patent Verification" />
-  </a>
-  &nbsp;&nbsp;
-  <a href="https://www.linkedin.com/in/navari-yashwanth-reddy-4a7065357/" target="_blank">
-    <img src="https://raw.githubusercontent.com/YashwanthNavari/YashwanthNavari/main/profile/btn-linkedin-connect.svg?v=3" width="38%" alt="Connect on LinkedIn" />
-  </a>
-</p>
-
-<br>
-
-<!-- ==================================================================== -->
-<!-- 01. REAL-TIME COMMAND CENTER STATUS BAR (SELF-HOSTED) -->
-<!-- ==================================================================== -->
-<p align="center">
-  <img src="https://raw.githubusercontent.com/YashwanthNavari/YashwanthNavari/main/profile/command-status-bar.svg?v=3" width="100%" alt="Command Center Real-Time Status" />
-</p>
-
-<!-- ==================================================================== -->
-<!-- INTERACTIVE ANIMATIONS & DYNAMIC TYPING MATRIX -->
-<!-- ==================================================================== -->
-<p align="center">
-  <img src="https://media.giphy.com/media/qgQUggCGvnPt9WGqp/giphy.gif" width="380" style="border-radius: 12px; margin-right: 8px;" alt="AI Brain Animation" />
-  <img src="https://i.pinimg.com/originals/a4/09/e5/a409e530666016cbeeb067824131af53.gif" width="380" style="border-radius: 12px; margin-left: 8px;" alt="Hardware Chip Animation" />
-</p>
-
-<br>
-
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=22&pause=1200&color=F97316&center=true&vCenter=true&width=1000&lines=Architecting+Production-Grade+AI%2FML+Pipelines;Patented+IoT+%26+M2M+Hardware+Engineering+(Design+No:+470097-001);Engineering+Scalable+Cloud+Microservices+%26+Distributed+Systems;Deploying+Client-Side+Computer+Vision+%26+Edge+Intelligence;Bridging+Physical+Nodes+with+Enterprise+Cloud+Platforms" alt="Dynamic Role Typing Animation" />
-
-<br><br>
-
-<!-- ==================================================================== -->
-<!-- STATUS BADGES & CREDENTIALS -->
-<!-- ==================================================================== -->
-[![Woxsen University](https://img.shields.io/badge/Woxsen_University-Data_Science_Undergraduate-2563eb?style=for-the-badge&logo=google-scholar&logoColor=white)](https://woxsen.edu.in/)
-[![Patent Awarded](https://img.shields.io/badge/Govt._of_India_Patent-Design_No._470097--001-F97316?style=for-the-badge&logo=smartthings&logoColor=white)](https://ipindia.gov.in/)
-[![Profile Views](https://komarev.com/ghpvc/?username=YashwanthNavari&label=COMMAND_TELEMETRY_VIEWS&color=0f172a&style=for-the-badge)](https://github.com/YashwanthNavari)
-[![Location](https://img.shields.io/badge/Location-Hyderabad%2C_India-16a34a?style=for-the-badge&logo=googlemaps&logoColor=white)](https://maps.google.com/?q=Hyderabad)
-
-</div>
-
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%">
-
-<div align="center">
-
-> *"Engineering is not about chasing isolated benchmarks. It is about applying first-principles reasoning to construct resilient, secure, and production-ready systems that solve real-world problems."*
-
-</div>
-
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%">
 
 ---
 
-<!-- ==================================================================== -->
-<!-- SECTION 1: THE CORE DIRECTIVES -->
-<!-- ==================================================================== -->
+## Chapter 01 · Professional Identity & Introduction
+
+I am **Navari Yashwanth Reddy**, a **B.Tech Data Science** student at **Woxsen University** in Hyderabad, Telangana, India. My engineering work connects **Data Science**, **Artificial Intelligence**, **Machine Learning**, **Deep Learning**, **Computer Vision**, **Full-Stack Software Engineering**, **Cloud Engineering**, **DevOps**, and **IoT Systems**.
+
+Across my academic and project work, I focus on building complete, inspectable systems rather than isolated model demonstrations. When I train a computer vision classifier or a tabular risk model, I treat the surrounding software—leakage-controlled data pipelines, spatial or feature-level explainability, typed **FastAPI** or **Express** backends, **SQLite WAL** or **PostgreSQL** persistence, **React / Next.js** operator interfaces, and **AWS / Docker** deployment—as part of the same engineering problem. Alongside software and AI systems, I hold a **Government of India Design Registration (No. 470097-001)** for an **IoT Connectivity Device**.
+
+---
+
+## Chapter 02 · My Engineering Journey
+
 <p align="center">
-  <img src="https://raw.githubusercontent.com/YashwanthNavari/YashwanthNavari/main/profile/section-core-directives.svg?v=3" width="100%" alt="The Core Directives" />
+  <img src="assets/editorial/journey-timeline.svg" width="100%" alt="Navari Yashwanth Reddy Engineering Chronology 2023 to Present" />
 </p>
 
-I operate at the intersection of **Deep Learning Systems**, **Cyber-Physical IoT Hardware**, and **High-Availability Cloud Microservices**.
+### Academic Foundation (2023)
+My engineering progression began in **2023** at **Woxsen University** upon entering the **B.Tech Data Science** program. Early coursework focused on programming fundamentals, discrete logic, data structures, and breaking complex problems into verifiable computational steps.
 
-```
-┌─────────────────────────┐      ┌─────────────────────────┐      ┌─────────────────────────┐
-│   PHYSICAL EDGE LAYER   │ ───► │  STREAMING & INFERENCE  │ ───► │   ENTERPRISE SERVICES   │
-│  Patented M2M Hardware  │      │   FastAPI / Flask ML    │      │  React 3D / WebSockets  │
-│  Sensors & Embedded C   │      │  SMOTE & CV Pipelines   │      │ PostgreSQL / AWS Cloud  │
-└─────────────────────────┘      └─────────────────────────┘      └─────────────────────────┘
-```
+### Development of Engineering Skills (2024)
+In **2024**, I expanded from core syntax into systems-level thinking—studying relational database design, object-oriented design patterns, computer networks, and supervised/unsupervised machine learning. During this period, I completed **14 verified technical certifications** across **Duke University**, **University of Alberta**, **UC Irvine**, **NYU Tandon School of Engineering**, **Fractal Analytics**, **Packt**, **Georgia Tech**, **Technion**, and **HackerRank**, connecting algorithmic theory with **Python**, **Java**, **Go**, **Embedded C**, and **React** implementations.
 
-### 🛡️ Operational Pillars
+### Applied Engineering & Hardware Innovation (2025)
+In **2025**, my work shifted from standalone exercises to domain-specific engineering systems. I registered the **IoT Connectivity Device** with the Intellectual Property Office, Government of India (**Design Registration No. 470097-001**, August 2025), and built applied machine learning platforms in healthcare (**StrokeGuard.ai**, **Heart Disease Risk Prediction**) and agriculture (**AgriSathi**).
 
-| Strategic Pillar | Core Focus | Engineering Implementation |
+### Production-Oriented Development & Internships (2026)
+In **2026**, through industry internships at **Innovexis** and **InAmigos Foundation** as well as national hackathons (**Cloudinary AI Hackathon 2026**, **First Commit — Bharat Builds Tour 2026**), my focus matured into production-oriented engineering: authentication (**JWT**, **Bcrypt**, **RBAC**), automated testing (**Vitest**), **AWS EC2 / Amplify / S3 / CloudWatch** deployment, **Docker Compose** + **Caddy** HTTPS reverse proxying, and model explainability (**Grad-CAM**, **TreeSHAP**).
+
+---
+
+## Chapter 03 · Engineering Decision-Making & Development Methodology
+
+Every engineering project I undertake follows a reproducible **development methodology**—from problem framing and split isolation to baseline-vs-transfer ablation, deterministic policy gates, and observable deployment:
+
+1. **Model Selection & Latency Trade-Offs** — Rather than defaulting to the largest backbone, I benchmark lightweight scratch architectures against transfer-learning models on target hardware. In **Surface AI**, comparing a 422K-parameter Custom CNN (`16.9 ms` / `59.2 FPS`, `91.11%` accuracy) against Fine-Tuned EfficientNetB0 (`25.9 ms` / `38.6 FPS`, `98.89%` accuracy) quantifies the exact cost of the final `7.78%` accuracy gain for edge vs. server deployment.
+2. **Imbalanced Data & Leakage Prevention** — In clinical and financial risk datasets (**Patient360** at `11.16%` readmission rate; **EMI-IntelliRisk** across `404,800` records), I evaluate with **PR-AUC**, **ROC-AUC**, **Macro-F1**, and recall rather than accuracy alone, and isolate scaling and **SMOTE** resampling strictly inside cross-validation folds.
+3. **Model Reliability & Explainability** — Predictions that cannot be inspected or abstained on are brittle in production. I pair vision models with **Grad-CAM** spatial heatmaps and reliability pipelines (`compute_reliability_metrics_v3.py`, consensus arbitration, calibration, OOD/uncertainty estimation, and abstention), and tabular models with **TreeSHAP** attributions.
+4. **Backend APIs, Persistence & Maintainability** — I separate typed client state (**React / Next.js / TypeScript**) from stateless or WAL-backed APIs (**FastAPI**, **Express** + **SQLite WAL** or **PostgreSQL**), enforce **JWT / Bcrypt / RBAC** boundaries, and lock critical logic behind automated **Vitest** or **Pytest** suites.
+5. **Deployment & Failure Handling** — In **Releascope**, CI/CD logs are redacted before persistence, polled with conditional `ETag` (`304`) caching and Deletion Guards, and gated by deterministic rules so no autonomous AI suggestion can override a failing test suite.
+
+---
+
+## Chapter 04 · Technical Expertise
+
+<p align="center">
+  <img src="assets/editorial/technical-foundation.svg" width="100%" alt="14-Category Technical Expertise Matrix for Navari Yashwanth Reddy" />
+</p>
+
+- **Programming & Systems:** `Python` for ML/FastAPI services; `TypeScript` and `JavaScript` for React/Next.js and Node.js backends; `SQL` for relational modeling; `Embedded C/C++` for microcontrollers; `Java`, `Go`, and `Rust` (Tauri v2).
+- **Data, AI & Vision:** `TensorFlow / Keras`, `PyTorch`, `Scikit-Learn`, `LightGBM`, `XGBoost`, `OpenCV`, `YOLO`, `Grad-CAM`, `SHAP`, `FAISS`, `Faster-Whisper`, `Silero VAD`, `Hadoop`, `Hive`, `PySpark`, `MLflow`.
+- **Web, Cloud & DevOps:** `React`, `Next.js`, `FastAPI`, `Flask`, `Express.js`, `PostgreSQL`, `MySQL`, `SQLite (WAL)`, `AWS (EC2, Amplify, S3, CloudWatch)`, `Docker`, `Caddy`, `GitHub Actions`, `Vitest`.
+
+---
+
+## Chapter 05 · Detailed Flagship Project Case Studies
+
+### 01 · Surface AI — Industrial Steel Surface-Defect Inspection & Explainable Vision
+
+<p align="center">
+  <a href="https://github.com/YashwanthNavari/Surface-AI">
+    <img src="assets/projects/project-surface-ai.svg" width="100%" alt="Surface AI — Industrial Vision and Grad-CAM Case Study" />
+  </a>
+</p>
+
+- **Project Overview:** An end-to-end manufacturing computer vision platform built to classify six steel surface defect morphologies (*Crazing, Inclusion, Patches, Pitted Surface, Rolled-in Scale, Scratches*) on the **NEU-CLS** benchmark (1,800 grayscale images, stratified 70/15/15 split with 270 untouched test images).
+- **Verified Benchmark Results:**
+  - **EfficientNetB0 (Fine-Tuned):** **98.89%** test accuracy, **98.89%** Macro F1 (`3/270` misclassified), `25.9 ms` CPU latency (`38.6 FPS`), `4.21M` parameters (`29.2 MB`).
+  - **EfficientNetB0 (Frozen):** **98.15%** test accuracy, `31.9 ms` CPU latency (`31.4 FPS`).
+  - **Custom 4-Stage CNN (Scratch):** **91.11%** test accuracy, **90.93%** Macro F1, `422,086` parameters (`4.9 MB`), **16.9 ms** CPU latency (**59.2 FPS**) — demonstrating edge suitability.
+  - **HOG + GLCM + SVM Baseline:** `92.22%` test accuracy (`10.7 ms`, `93.5 FPS`).
+- **Architecture & Engineering Contribution:**
+  - Strict training-only augmentation (flips, $\pm 15^\circ$ rotation, $\pm 10\%$ zoom) isolated from validation and test splits.
+  - **Multi-Model Consensus Arbitration Engine** comparing predictions across the 3 neural models to flag disagreements for manual inspection.
+  - **Grad-CAM Spatial Explainability** overlays verifying attention aligns with physical defect morphologies, exposed via an asynchronous **FastAPI** backend, **React 18 + Vite** workstation, and **SQLite** (`inspections.db`) audit logging.
+- **Status:** Completed & Deployed · [SOURCE CODE](https://github.com/YashwanthNavari/Surface-AI) &nbsp;|&nbsp; [LIVE DEMO](https://surface-ai-theta.vercel.app)
+
+---
+
+### 02 · Releascope — Evidence-Backed Software Delivery Intelligence & AWS Release Assurance
+
+- **Project Overview:** Built on the DeployPulse engineering core, Releascope correlates real-time **GitHub Actions** CI/CD failures, grounds code modifications using directional diff polarity, executes optional local LLM inference, archives **SHA-256** canonical evidence bundles to **Amazon S3**, and enforces deterministic policy gates.
+- **Technical Implementation & Cloud Infrastructure:**
+  - **Frontend:** **React 18.3 + Vite** SPA hosted on **AWS Amplify** (`ap-south-1`, Mumbai), featuring a Settings & Runtime Administration Center, Code Studio (with path-traversal protection and TypeScript AST validation), and Releascope Journal.
+  - **Backend & Persistence:** **Express + TypeScript** API on **Node.js 24 LTS** with **SQLite WAL** persistence on an EBS volume, running inside **Docker Compose** on **AWS EC2 (`c7i-flex.large`)** behind **Caddy** automatic HTTPS (`127.0.0.1:3001`).
+  - **Monitoring & Diagnostics:** 30-second GitHub poller supporting 500-branch discovery, HTTP `304` ETag caching, Deletion Guard, `10 MB` capped log streaming, secret redaction (`sanitizeGitHubMessage()`), and a **47-rule deterministic failure analyzer**.
+  - **Cloud Observability & Security:** **AES256 + SHA-256** evidence archival to private **AWS S3**, **CloudWatch** (`awslogs` driver at `/releascope/app`), and optional 100% local **Ollama (`qwen2.5-coder:3b`)** inference with a **6-check unified diff validator**.
+  - **Verification:** **528 / 528 passing Vitest tests**, plus validated against both a controlled CRC32 arithmetic defect (`YashwanthNavari/testingfile`) and a simulated Winter Hacks 2026 scenario (`build-bros/winter-relief-dispatch`).
+- **Status:** Deployed on AWS · [SOURCE CODE](https://github.com/YashwanthNavari/releascope) &nbsp;|&nbsp; [LIVE DEMO](https://main.d2t0fkmgdd1yme.amplifyapp.com) &nbsp;|&nbsp; [HEALTH API](https://13.206.198.78.sslip.io/api/health)
+
+---
+
+### 03 · AI Clipping Studio — Speech AI Transcription & Highlight Detection Platform
+
+- **Project Overview:** A full-stack speech intelligence and automated video-clipping platform designed to transcribe long-form video/audio, generate word-accurate subtitles, and score high-impact segments for short-form extraction.
+- **Completed Architecture & Implementation:**
+  - **Backend (`FastAPI`):** Integrates **Faster-Whisper** for high-throughput speech-to-text transcription and **Silero Voice Activity Detection (VAD)** to filter silence and stabilize segmentation.
+  - **Timestamp & Subtitle Pipeline:** Generates **word-level timestamps** and exports structured **SRT**, **WebVTT**, and **JSON** transcription outputs.
+  - **AI Highlight Detection:** Implements a **seven-factor weighted scoring** engine to rank candidate clip windows by semantic density, pacing, and structural cues.
+  - **Frontend (`Next.js 15`):** Interactive interface for uploading media, inspecting word-level transcripts, and reviewing scored highlight candidates.
+- **Planned Roadmap (Distinguished from Completed Features):** Automated server-side video rendering and frame-accurate FFmpeg clip export are planned next phases.
+- **Status:** Feature-Complete Core Pipeline (Private / Active Development; Automated Video Rendering Planned)
+
+---
+
+### 04 · Patient360 — Distributed Big Data Clinical Lakehouse & Readmission Risk Platform
+
+<p align="center">
+  <a href="https://github.com/YashwanthNavari/Patient360-Big-Data-Analytics">
+    <img src="assets/projects/project-patient360.svg" width="100%" alt="Patient360 — Clinical Big Data Lakehouse and XGBoost Case Study" />
+  </a>
+</p>
+
+- **Project Overview:** Scalable clinical lakehouse and explainable AI platform for 30-day hospital readmission risk stratification, processing **101,766 inpatient encounters across 71,518 unique patients** (1999–2008, 130 US hospitals, **UCI Diabetes 130-US** dataset, `11.16%` readmission rate) evaluated with **PR-AUC** and **ROC-AUC**.
+- **Technical Implementation:** **Apache Hadoop 3.3.6 (HDFS)** storage, **Apache Hive 3.1.3** data warehousing, and **Apache Spark 3.5.1 / PySpark** feature pipelines feeding leakage-controlled **XGBoost** ensembles with **SHAP** explanations, served via **FastAPI** and **React 18 + TypeScript**.
+- **Status:** Completed · [SOURCE CODE](https://github.com/YashwanthNavari/Patient360-Big-Data-Analytics)
+
+---
+
+### 05 · Smart Bin System — Time-Series Waste Fill-Level Forecasting
+
+- **Project Overview:** Predictive waste-management modeling system built to forecast urban bin fill levels 24 hours ahead for route and collection optimization.
+- **Technical Implementation:** Trained an **XGBoost** regression/forecasting model on a dataset of **876,000 hourly aggregated observations** spanning **100 monitored bins** over a **24-month collection period**, targeting a **24-hour prediction horizon**.
+- **Status:** Completed ML Modeling Project (Documented on [Portfolio](https://navariyashwanthreddy.vercel.app/))
+
+---
+
+### 06–09 · Additional Flagship Systems
+
+<p align="center">
+  <img src="assets/projects/project-agrisathi-releascope.svg" width="100%" alt="AgriSathi and Releascope Case Studies" />
+</p>
+
+<p align="center">
+  <img src="assets/projects/project-supportsphere-emi.svg" width="100%" alt="SupportSphere AI and EMI-IntelliRisk Case Studies" />
+</p>
+
+<p align="center">
+  <img src="assets/projects/project-neurovision-developerzip.svg" width="100%" alt="NeuroVision, DeepFER-Live, and DeveloperZip Case Studies" />
+</p>
+
+| System | Engineering Highlights | Links |
 | :--- | :--- | :--- |
-| **💡 Patented Hardware & M2M** | Edge Microcontrollers & Hardware Ingestion | Granted an official **IoT Connectivity Device Design Patent** (*Govt. of India Design No: 470097-001*). Engineered low-noise PCB routing, micro-controller power states, and high-throughput M2M communication protocols. |
-| **🧠 Algorithmic Reliability** | Production Machine Learning & Triage | Designed zero-tolerance classification pipelines for imbalanced datasets. Focused on threshold calibration, SMOTE oversampling, cross-validation invariance, and false-negative elimination over vanity metrics. |
-| **☁️ High-Availability SaaS** | Microservices, WebSockets & APIs | Engineered robust RESTful endpoints with FastAPI/Flask, asynchronous connection pooling, and WebSocket streaming telemetry for concurrent multi-client dashboards. |
-| **🔒 Cyber-Physical Resilience** | Zero-Trust & Defensive Design | Implemented end-to-end security architectures including RBAC, secure API gateway handshakes, input sanitation, and robust exception-handling fail-safes. |
+| **AgriSathi** | Crop recommendation, leaf pathology diagnosis, Open-Meteo advisory; React 18.3, Express 4.21, SQLite WAL, JWT (7d) + 12-round Bcrypt, OpenAPI `/api/docs`. | [SOURCE CODE](https://github.com/YashwanthNavari/agrisathi--smart-farmer-assistant) · [LIVE DEMO](https://yashwanthnavari.github.io/agrisathi--smart-farmer-assistant/) |
+| **SupportSphere AI** | 6-agent autonomous customer support OS with **FAISS** vector RAG, **LangChain**, **FastAPI** WebSocket streaming, and **React 18.3 + TypeScript**. | [SOURCE CODE](https://github.com/YashwanthNavari/SupportSphere-AI) · [LIVE DEMO](https://support-sphere-ai-flax.vercel.app) |
+| **EMI-IntelliRisk** | Dual-engine **LightGBM** & **Scikit-Learn** credit underwriting (404,800 records), **TreeSHAP** attribution, **MLflow**, **Streamlit** + SQLite CRUD. | [SOURCE CODE](https://github.com/YashwanthNavari/EMI-IntelliRisk) |
+| **NeuroVision & DeepFER-Live** | Custom **YOLO** object detection + **OpenCV** inference platform (`React/Vite/TS`), plus real-time FER-2013 7-emotion CNN (`TensorFlow/Keras`). | [NeuroVision CODE](https://github.com/YashwanthNavari/nuerovision-ml-platform) · [LIVE DEMO](https://yashwanthnavari.github.io/nuerovision-ml-platform/) · [DeepFER CODE](https://github.com/YashwanthNavari/DeepFER-Live) |
+| **DeveloperZip** | Native desktop codebase packager in **Tauri v2**, **Rust**, **React 18.2**, and **TypeScript** stripping `node_modules` and build caches. | [SOURCE CODE](https://github.com/YashwanthNavari/DeveloperZip-Intelligent-Project-Packaging-for-Software-Developers) · [LIVE DEMO](https://yashwanthnavari.github.io/DeveloperZip-Intelligent-Project-Packaging-for-Software-Developers/) |
+| **Smart Campus Network** | Zero-trust access control & intrusion detection simulation in **Python**, **Scikit-Learn**, and **Streamlit**. | [SOURCE CODE](https://github.com/YashwanthNavari/smart-campus-network) · [LIVE DEMO](https://smart-campus-network-k9feappqfunnympjco6gpfs.streamlit.app/) |
+| **SecureFlow AI** | Cloudinary AI media intelligence & processing workflow built for HackIndia 2026. | [SOURCE CODE](https://github.com/YashwanthNavari/pixels-to-products-cloudinary-ai-hackathon-2026-build-bros) · [LIVE DEMO](https://pixels-to-products-cloudinary-ai-ha-sigma.vercel.app) |
 
 ---
 
-<!-- ==================================================================== -->
-<!-- SECTION 2: LIVE COMMAND TELEMETRY -->
-<!-- ==================================================================== -->
+## Chapter 06 · Systems & Architecture
+
 <p align="center">
-  <img src="https://raw.githubusercontent.com/YashwanthNavari/YashwanthNavari/main/profile/section-telemetry.svg?v=3" width="100%" alt="Live Command Telemetry" />
-</p>
-
-<div align="center">
-
-<!-- ROW 1: TELEMETRY STATS & TOP COMPUTATIONAL LANGUAGES -->
-<p align="center">
-  <img src="https://raw.githubusercontent.com/YashwanthNavari/YashwanthNavari/main/profile/stats-card.svg?v=3" width="49%" alt="Engineering Telemetry Stats" />
-  <img src="https://raw.githubusercontent.com/YashwanthNavari/YashwanthNavari/main/profile/top-langs.svg?v=3" width="49%" alt="Top Computational Languages" />
-</p>
-
-<!-- ROW 2: DOMAIN RADAR & PIPELINE HEALTH -->
-<p align="center">
-  <img src="https://raw.githubusercontent.com/YashwanthNavari/YashwanthNavari/main/profile/skill-radar.svg?v=3" width="49%" alt="Engineering Domain Radar Chart" />
-  <img src="https://raw.githubusercontent.com/YashwanthNavari/YashwanthNavari/main/profile/pipeline-telemetry.svg?v=3" width="49%" alt="Pipeline & Runtime Telemetry" />
-</p>
-
-</div>
-
----
-
-<!-- ==================================================================== -->
-<!-- SECTION 3: INTERACTIVE TERMINAL SESSION -->
-<!-- ==================================================================== -->
-<p align="center">
-  <img src="https://raw.githubusercontent.com/YashwanthNavari/YashwanthNavari/main/profile/section-terminal-session.svg?v=3" width="100%" alt="Terminal Session" />
+  <img src="assets/architecture/ml-vision-workflow.svg" width="100%" alt="Machine Learning and Computer Vision Pipeline Architecture" />
 </p>
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/YashwanthNavari/YashwanthNavari/main/profile/interactive-terminal.svg?v=3" width="100%" alt="Interactive Terminal Session" />
+  <img src="assets/architecture/fullstack-cloud-iot.svg" width="100%" alt="Full-Stack, Cloud, and IoT-to-Cloud Architecture" />
 </p>
 
 ---
 
-<!-- ==================================================================== -->
-<!-- SECTION 4: EMPIRICAL SYSTEM BENCHMARKS & LATENCY -->
-<!-- ==================================================================== -->
-<p align="center">
-  <img src="https://raw.githubusercontent.com/YashwanthNavari/YashwanthNavari/main/profile/section-model-benchmarks.svg?v=3" width="100%" alt="Model Benchmarks" />
-</p>
+## Chapter 07 · Professional Experience
 
-<p align="center">
-  <img src="https://raw.githubusercontent.com/YashwanthNavari/YashwanthNavari/main/profile/model-benchmarks.svg?v=3" width="100%" alt="Empirical Latency and Benchmarks" />
-</p>
+### Data Science with Gen AI Intern — **Innovexis**
+*01 Jul 2026 – 01 Oct 2026 (3 Months · Remote · Completed & Verified)*
+- Developed machine learning and deep learning pipelines alongside LLM-integrated applications using **Python**.
+- Contributed to end-to-end model evaluation, prompt/workflow integration, and intelligent application delivery.
+- Awarded both an official **Internship Completion Certificate** and an executive **Letter of Recommendation**.
 
----
-
-<!-- ==================================================================== -->
-<!-- SECTION 5: CAREER & ENGINEERING ROADMAP -->
-<!-- ==================================================================== -->
-<p align="center">
-  <img src="https://raw.githubusercontent.com/YashwanthNavari/YashwanthNavari/main/profile/section-roadmap-timeline.svg?v=3" width="100%" alt="Roadmap Timeline" />
-</p>
-
-<p align="center">
-  <img src="https://raw.githubusercontent.com/YashwanthNavari/YashwanthNavari/main/profile/career-roadmap-timeline.svg?v=3" width="100%" alt="Career Milestones" />
-</p>
+### AI Web Development Intern — **InAmigos Foundation (IAF)**
+*23 Jun 2026 – 06 Jul 2026 (Verified Certificate)*
+- Engineered responsive **React** and **JavaScript** frontend components and integrated **REST APIs**.
+- Connected AI-assisted features into production web workflows, accelerating frontend delivery timelines.
 
 ---
 
-<!-- ==================================================================== -->
-<!-- SECTION 6: ACADEMIC HONORS & DISTINCTIONS -->
-<!-- ==================================================================== -->
-<p align="center">
-  <img src="https://raw.githubusercontent.com/YashwanthNavari/YashwanthNavari/main/profile/section-trophies-accolades.svg?v=3" width="100%" alt="Trophies and Accolades" />
-</p>
+## Chapter 08 · Engineering Achievements & Technical Milestones
 
-<p align="center">
-  <img src="https://raw.githubusercontent.com/YashwanthNavari/YashwanthNavari/main/profile/accolades-trophy-showcase.svg?v=3" width="100%" alt="Academic Accolades Showcase" />
-</p>
+An index of verified engineering milestones connecting each technical outcome to its experimental context and repository evidence.
 
----
-
-<!-- ==================================================================== -->
-<!-- SECTION 7: END-TO-END IOT TO CLOUD TOPOLOGY -->
-<!-- ==================================================================== -->
-<p align="center">
-  <img src="https://raw.githubusercontent.com/YashwanthNavari/YashwanthNavari/main/profile/section-iot-architecture.svg?v=3" width="100%" alt="IoT to Cloud Architecture" />
-</p>
-
-<p align="center">
-  <img src="https://raw.githubusercontent.com/YashwanthNavari/YashwanthNavari/main/profile/iot-cloud-end-to-end-architecture.svg?v=3" width="100%" alt="IoT Cloud Topology" />
-</p>
-
----
-
-<!-- ==================================================================== -->
-<!-- SECTION 8: PATENTED HARDWARE & PINOUT SCHEMATICS -->
-<!-- ==================================================================== -->
-<p align="center">
-  <img src="https://raw.githubusercontent.com/YashwanthNavari/YashwanthNavari/main/profile/section-hardware.svg?v=3" width="100%" alt="Patented Hardware" />
-</p>
-
-<p align="center">
-  <img src="https://raw.githubusercontent.com/YashwanthNavari/YashwanthNavari/main/profile/patent-official-badge.svg?v=3" width="100%" alt="Official Patent Seal" />
-</p>
-
-<p align="center">
-  <img src="https://raw.githubusercontent.com/YashwanthNavari/YashwanthNavari/main/profile/hardware-patent-node.svg?v=3" width="100%" alt="Hardware Patent Node Schematic" />
-</p>
-
-<p align="center">
-  <img src="https://raw.githubusercontent.com/YashwanthNavari/YashwanthNavari/main/profile/pcb-pinout-diagram.svg?v=3" width="100%" alt="PCB Pinout Diagram" />
-</p>
-
----
-
-<!-- ==================================================================== -->
-<!-- SECTION 9: DISTRIBUTED CLOUD MICROSERVICES -->
-<!-- ==================================================================== -->
-<p align="center">
-  <img src="https://raw.githubusercontent.com/YashwanthNavari/YashwanthNavari/main/profile/section-microservices.svg?v=3" width="100%" alt="Microservices Architecture" />
-</p>
-
-<p align="center">
-  <img src="https://raw.githubusercontent.com/YashwanthNavari/YashwanthNavari/main/profile/microservices-architecture.svg?v=3" width="100%" alt="Distributed Microservices" />
-</p>
-
----
-
-<!-- ==================================================================== -->
-<!-- SECTION 10: DEEP LEARNING CONVOLUTIONAL VISION PIPELINE -->
-<!-- ==================================================================== -->
-<p align="center">
-  <img src="https://raw.githubusercontent.com/YashwanthNavari/YashwanthNavari/main/profile/section-cnn-architecture.svg?v=3" width="100%" alt="CNN Vision Pipeline" />
-</p>
-
-<p align="center">
-  <img src="https://raw.githubusercontent.com/YashwanthNavari/YashwanthNavari/main/profile/cnn-neural-architecture.svg?v=3" width="100%" alt="CNN Feature Extraction" />
-</p>
-
----
-
-<!-- ==================================================================== -->
-<!-- SECTION 11: ZERO-TRUST CYBERSECURITY & DEFENSE -->
-<!-- ==================================================================== -->
-<p align="center">
-  <img src="https://raw.githubusercontent.com/YashwanthNavari/YashwanthNavari/main/profile/section-zero-trust-security.svg?v=3" width="100%" alt="Zero Trust Security" />
-</p>
-
-<p align="center">
-  <img src="https://raw.githubusercontent.com/YashwanthNavari/YashwanthNavari/main/profile/zero-trust-security-model.svg?v=3" width="100%" alt="Zero Trust Security Model" />
-</p>
-
----
-
-<!-- ==================================================================== -->
-<!-- SECTION 12: ALGORITHMIC COMPLEXITY & DATA STRUCTURES -->
-<!-- ==================================================================== -->
-<p align="center">
-  <img src="https://raw.githubusercontent.com/YashwanthNavari/YashwanthNavari/main/profile/section-algorithmic-mastery.svg?v=3" width="100%" alt="Algorithmic Mastery" />
-</p>
-
-<p align="center">
-  <img src="https://raw.githubusercontent.com/YashwanthNavari/YashwanthNavari/main/profile/algorithmic-mastery.svg?v=3" width="100%" alt="Algorithmic Complexity Profiles" />
-</p>
-
----
-
-<!-- ==================================================================== -->
-<!-- SECTION 13: FLAGSHIP SYSTEMS & REPOSITORIES -->
-<!-- ==================================================================== -->
-<p align="center">
-  <img src="https://raw.githubusercontent.com/YashwanthNavari/YashwanthNavari/main/profile/section-flagship-projects.svg?v=3" width="100%" alt="Flagship Projects" />
-</p>
-
-<p align="center">
-  <a href="https://github.com/YashwanthNavari?tab=repositories">
-    <img src="https://raw.githubusercontent.com/YashwanthNavari/YashwanthNavari/main/profile/live-repo-grid.svg?v=3" width="100%" alt="Verified Flagship Repositories Grid" />
-  </a>
-</p>
-
-<!-- Dedicated Project Card Grid -->
-<div align="center">
-
-<p align="center">
-  <a href="https://github.com/YashwanthNavari/SupportSphere-AI"><img src="https://raw.githubusercontent.com/YashwanthNavari/YashwanthNavari/main/profile/card-supportsphere.svg?v=3" width="49%" alt="SupportSphere Card" /></a>
-  <a href="https://github.com/YashwanthNavari/agrisathi--smart-farmer-assistant"><img src="https://raw.githubusercontent.com/YashwanthNavari/YashwanthNavari/main/profile/card-agrisathi.svg?v=3" width="49%" alt="AgriSathi Card" /></a>
-</p>
-
-<p align="center">
-  <a href="https://github.com/YashwanthNavari/nuerovision-ml-platform"><img src="https://raw.githubusercontent.com/YashwanthNavari/YashwanthNavari/main/profile/card-neurovision.svg?v=3" width="49%" alt="NeuroVision Card" /></a>
-  <a href="https://github.com/YashwanthNavari/smart-campus-network"><img src="https://raw.githubusercontent.com/YashwanthNavari/YashwanthNavari/main/profile/card-smartcampus.svg?v=3" width="49%" alt="Smart Campus Card" /></a>
-</p>
-
-<p align="center">
-  <a href="https://github.com/YashwanthNavari/-Cricbuzz-LiveStats"><img src="https://raw.githubusercontent.com/YashwanthNavari/YashwanthNavari/main/profile/card-cricbuzz.svg?v=3" width="49%" alt="Cricbuzz Card" /></a>
-  <a href="https://github.com/YashwanthNavari/DeveloperZip-Intelligent-Project-Packaging-for-Software-Developers"><img src="https://raw.githubusercontent.com/YashwanthNavari/YashwanthNavari/main/profile/card-developerzip.svg?v=3" width="49%" alt="DeveloperZip Card" /></a>
-</p>
-
-</div>
-
-<br>
-
-<!-- ==================================================================== -->
-<!-- PROJECT 1: SUPPORTSPHERE AI -->
-<!-- ==================================================================== -->
-<details open>
-<summary><b><kbd>🤖</kbd> SupportSphere-AI — Enterprise Multi-Agent Customer Support Platform</b></summary>
-<br>
-
-<div align="center">
-  <img src="https://media1.tenor.com/m/o6B8kH3XHOYAAAAd/code-matrix.gif" width="220" align="right" style="margin-left: 20px; border-radius: 12px;" alt="Matrix" />
-</div>
-
-**System Overview:**  
-An enterprise-grade AI-powered customer support platform featuring intelligent query resolution, real-time conversational AI, multi-agent workflows, advanced analytics, automation, knowledge retrieval, and a premium interactive user experience.
-
-**Key Technical Achievements:**
-* 🧠 **Multi-Agent Orchestration:** Structured modular agent delegation allowing parallel intent parsing, database query formulation, and response synthesis.
-* ⚡ **Knowledge Retrieval Architecture:** Integrated vector embeddings for contextual semantic search across enterprise documentation.
-* 🛡️ **Interactive UI:** Crafted an ultra-responsive client interface with real-time streaming tokens and agent state visualization.
-
-<p align="left">
-  <a href="https://github.com/YashwanthNavari/SupportSphere-AI"><img src="https://img.shields.io/badge/GitHub_Repo-SupportSphere--AI-F97316?style=for-the-badge&logo=github&logoColor=white" alt="Repo"/></a>
-  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript"/>
-  <img src="https://img.shields.io/badge/Multi--Agent_AI-7C3AED?style=for-the-badge&logo=openai&logoColor=white" alt="AI"/>
-  <img src="https://img.shields.io/badge/Real--Time_WebSockets-010101?style=for-the-badge&logo=socketdotio&logoColor=white" alt="WebSockets"/>
-</p>
-<br clear="both"/>
-</details>
-
-<br>
-
-<!-- ==================================================================== -->
-<!-- PROJECT 2: PATENTED IOT NODE -->
-<!-- ==================================================================== -->
-<details open>
-<summary><b><kbd>🖲️</kbd> Patented M2M IoT Connectivity Device — Edge Telemetry Node</b></summary>
-<br>
-
-<div align="center">
-  <img src="https://media.tenor.com/D_iZ_Qf11A8AAAAC/microship-microcontroller.gif" width="220" align="right" style="margin-left: 20px; border-radius: 12px;" alt="Microcontroller" />
-</div>
-
-**System Overview:**  
-Architected, diagrammed, and patented an industrial **IoT Connectivity Device** designed to bridge edge sensors with distributed cloud ingestion pipelines with minimal energy overhead and zero packet loss.
-
-**Key Technical Achievements:**
-* 🏆 **Legal Standing:** Officially Granted an Innovation Patent (*Design Patent No: 470097-001 by Intellectual Property India*).
-* ⚡ **Firmware & Embedded C:** Implemented low-level microcontroller routines optimizing UART/SPI/I2C communication buses under heavy sensor polling.
-* 🔋 **Power Optimization:** Structured duty-cycled sleep modes and current draw regulation for sustained remote field operations.
-* 📡 **Edge-to-Cloud Bridge:** Formulated resilient payload compression for telemetry transmission to cloud gateways over bandwidth-constrained networks.
-
-<p align="left">
-  <img src="https://img.shields.io/badge/Patent_Granted-Design_No._470097--001-F97316?style=for-the-badge&logo=smartthings&logoColor=white" alt="Patent Granted" />
-  <img src="https://img.shields.io/badge/Embedded_C-00599C?style=for-the-badge&logo=c&logoColor=white" alt="Embedded C" />
-  <img src="https://img.shields.io/badge/Hardware_Architecture-121011?style=for-the-badge&logo=microchip&logoColor=white" alt="Hardware Architecture" />
-  <img src="https://img.shields.io/badge/Microcontrollers-Arduino%2FESP32-00979D?style=for-the-badge&logo=arduino&logoColor=white" alt="Microcontrollers" />
-</p>
-<br clear="both"/>
-</details>
-
-<br>
-
-<!-- ==================================================================== -->
-<!-- PROJECT 3: AGRISATHI -->
-<!-- ==================================================================== -->
-<details open>
-<summary><b><kbd>🌾</kbd> AgriSathi — Smart Farmer Assistant (ML-Driven Agriculture Engine)</b></summary>
-<br>
-
-<div align="center">
-  <img src="https://media.tenor.com/6U1t3MhKxWwAAAAC/circuit-board-technology.gif" width="220" align="left" style="margin-right: 20px; border-radius: 12px;" alt="Tech Board" />
-</div>
-
-**System Overview:**  
-An agricultural decision engine that analyzes soil N-P-K profiles, ambient humidity, rainfall data, and pH vectors to provide real-time crop optimization, image-based disease detection, and yield prediction.
-
-**Key Technical Achievements:**
-* 🧠 **Multi-Model Inference:** Combines random forests for soil suitability with CNNs for leaf disease identification.
-* ⚛️ **Reactive Frontend:** Designed an interactive React visualization dashboard with state synchronization and persistent client-side data pipelines.
-* 🚀 **Deterministic Offline Mode:** Client-side caching enables uninterrupted simulations even across rural networks.
-
-<p align="right">
-  <a href="https://github.com/YashwanthNavari/agrisathi--smart-farmer-assistant"><img src="https://img.shields.io/badge/GitHub_Repo-AgriSathi-F97316?style=for-the-badge&logo=github&logoColor=white" alt="Repo"/></a>
-  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript" />
-  <img src="https://img.shields.io/badge/Machine_Learning-F7931E?style=for-the-badge&logo=scikit-learn&logoColor=white" alt="ML" />
-  <img src="https://img.shields.io/badge/Agri--Tech-16a34a?style=for-the-badge&logo=leaflet&logoColor=white" alt="Agri" />
-</p>
-<br clear="both"/>
-</details>
-
-<br>
-
-<!-- ==================================================================== -->
-<!-- PROJECT 4: NUEROVISION ML -->
-<!-- ==================================================================== -->
-<details open>
-<summary><b><kbd>👁️</kbd> NeuroVision ML Platform — YOLO Object Detection & Computer Vision</b></summary>
-<br>
-
-<div align="center">
-  <img src="https://media.tenor.com/9vGv1m261X8AAAAC/face-recognition-scanning.gif" width="220" align="right" style="margin-left: 20px; border-radius: 12px;" alt="Vision" />
-</div>
-
-**System Overview:**  
-Designed and trained custom object detection models using deep learning by annotating custom datasets, performing extensive data augmentation, fine-tuning YOLO architectures, and deploying with OpenCV.
-
-**Key Technical Achievements:**
-* 🎯 **Precision & Recall Tuning:** Evaluated models using rigorous mAP metrics across varying illumination conditions.
-* ⚡ **High-Speed OpenCV Inference:** Optimized frame rate and boundary-box rendering for smooth real-time video stream analysis.
-
-<p align="left">
-  <a href="https://github.com/YashwanthNavari/nuerovision-ml-platform"><img src="https://img.shields.io/badge/GitHub_Repo-NeuroVision-F97316?style=for-the-badge&logo=github&logoColor=white" alt="Repo"/></a>
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
-  <img src="https://img.shields.io/badge/YOLO-00FFFF?style=for-the-badge&logo=yolo&logoColor=black" alt="YOLO" />
-  <img src="https://img.shields.io/badge/OpenCV-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white" alt="OpenCV" />
-</p>
-<br clear="both"/>
-</details>
-
-<br>
-
-<!-- ==================================================================== -->
-<!-- PROJECT 5: SMART CAMPUS NETWORK -->
-<!-- ==================================================================== -->
-<details open>
-<summary><b><kbd>🛡️</kbd> Smart Campus Network — Automated Zero-Trust Access Control</b></summary>
-<br>
-
-<div align="center">
-  <img src="https://media.tenor.com/b_xHh-L_Eq4AAAAC/dna-data.gif" width="220" align="left" style="margin-right: 20px; border-radius: 12px;" alt="Network" />
-</div>
-
-**System Overview:**  
-An enterprise network infrastructure simulation implementing automatic access control, Role-Based Access Control (RBAC), and network security defense mechanisms across complex campus environments.
-
-**Key Technical Achievements:**
-* 🔒 **Zero-Trust Access Policies:** Enforced segment isolation and packet inspection for authenticated devices.
-* 📡 **Packet Tracer Simulation:** Mapped routing protocols, firewall rules, and VLAN configurations.
-
-<p align="right">
-  <a href="https://github.com/YashwanthNavari/smart-campus-network"><img src="https://img.shields.io/badge/GitHub_Repo-Smart_Campus_Network-F97316?style=for-the-badge&logo=github&logoColor=white" alt="Repo"/></a>
-  <img src="https://img.shields.io/badge/Network_Security-DC2626?style=for-the-badge&logo=cisco&logoColor=white" alt="Security" />
-  <img src="https://img.shields.io/badge/Zero_Trust-0F172A?style=for-the-badge&logo=auth0&logoColor=white" alt="Zero Trust" />
-</p>
-<br clear="both"/>
-</details>
-
-<br>
-
-<!-- ==================================================================== -->
-<!-- PROJECT 6: CRICBUZZ LIVE STATS -->
-<!-- ==================================================================== -->
-<details open>
-<summary><b><kbd>🏏</kbd> Cricbuzz LiveStats — Real-Time Sports Telemetry & PostgreSQL Dashboard</b></summary>
-<br>
-
-<div align="center">
-  <img src="https://media1.tenor.com/m/_kR1rM3i0iAAAAAd/brain-spinning.gif" width="220" align="right" style="margin-left: 20px; border-radius: 12px;" alt="Analytics" />
-</div>
-
-**System Overview:**  
-Real-time sports telemetry dashboard parsing live APIs, persisting historical match telemetry in PostgreSQL, and delivering dynamic analytics visualizations via Streamlit.
-
-**Key Technical Achievements:**
-* 🗄️ **Relational Indexing:** Structured optimized SQL queries for sub-second aggregations on ball-by-ball match data.
-* 📊 **Dynamic Visualizations:** Built interactive run-rate predictors and live match progression graphs.
-
-<p align="left">
-  <a href="https://github.com/YashwanthNavari/-Cricbuzz-LiveStats"><img src="https://img.shields.io/badge/GitHub_Repo-Cricbuzz_LiveStats-F97316?style=for-the-badge&logo=github&logoColor=white" alt="Repo"/></a>
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
-  <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" alt="Postgres" />
-  <img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white" alt="Streamlit" />
-</p>
-<br clear="both"/>
-</details>
-
-<br>
-
-<!-- ==================================================================== -->
-<!-- PROJECT 7: DEVELOPERZIP -->
-<!-- ==================================================================== -->
-<details open>
-<summary><b><kbd>📦</kbd> DeveloperZip — Intelligent Project Packaging for Software Developers</b></summary>
-<br>
-
-<div align="center">
-  <img src="https://media.tenor.com/_F7c5qP2BEMAAAAC/heartbeat-line.gif" width="220" align="left" style="margin-right: 20px; border-radius: 12px;" alt="Tool" />
-</div>
-
-**System Overview:**  
-An intelligent desktop application designed to optimize and simplify the compression and packaging of software engineering codebases by smartly stripping bloat (e.g. `node_modules`, build caches) while preserving project integrity.
-
-**Key Technical Achievements:**
-* ⚡ **AST-Aware Packaging:** Smartly filters development artifacts and caches to produce 80%+ smaller bundle sizes.
-* 🖥️ **Cross-Platform Desktop UI:** Built using TypeScript with a fast, modern graphical user experience.
-
-<p align="right">
-  <a href="https://github.com/YashwanthNavari/DeveloperZip-Intelligent-Project-Packaging-for-Software-Developers"><img src="https://img.shields.io/badge/GitHub_Repo-DeveloperZip-F97316?style=for-the-badge&logo=github&logoColor=white" alt="Repo"/></a>
-  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript" />
-  <img src="https://img.shields.io/badge/Developer_Tooling-0F172A?style=for-the-badge&logo=webpack&logoColor=white" alt="Tools" />
-</p>
-<br clear="both"/>
-</details>
-
----
-
-<!-- ==================================================================== -->
-<!-- SECTION 14: APPLIED RESEARCH & ML BENCHMARKS -->
-<!-- ==================================================================== -->
-<p align="center">
-  <img src="https://raw.githubusercontent.com/YashwanthNavari/YashwanthNavari/main/profile/section-research.svg?v=3" width="100%" alt="Applied Research and ML Benchmarks" />
-</p>
-
-<div align="center">
-
-<p align="center">
-  <a href="https://github.com/YashwanthNavari/Netflix-Movies-and-TV-Shows-Clustering-using-Unsupervised-Machine-Learning"><img src="https://raw.githubusercontent.com/YashwanthNavari/YashwanthNavari/main/profile/card-netflix-clustering.svg?v=3" width="32%" alt="Netflix Clustering Card" /></a>
-  <a href="https://github.com/YashwanthNavari/-Heart-Disease-Risk-Prediction-System"><img src="https://raw.githubusercontent.com/YashwanthNavari/YashwanthNavari/main/profile/card-heart-disease.svg?v=3" width="32%" alt="Heart Risk Card" /></a>
-  <a href="https://github.com/YashwanthNavari/DeepFER-Live"><img src="https://raw.githubusercontent.com/YashwanthNavari/YashwanthNavari/main/profile/card-deepfer.svg?v=3" width="32%" alt="DeepFER Card" /></a>
-</p>
-
-</div>
-
-<br>
-
-| Empirical Research Domain | Methodological Architecture | Technical Results & Artifacts |
+| Achievement | Verified Scope & Experimental Context | System / Evidence |
 | :--- | :--- | :--- |
-| **🎬 Unsupervised NLP Catalog Clustering** | TF-IDF vectorization, PCA dimensionality reduction, and K-Means / Silhouette optimization across multi-genre streaming catalogs. | Formulated high-cohesion topic clusters achieving minimal intra-cluster distance without supervised labels. |
-| **🫀 Supervised Clinical Risk Stratification** | Stratified cross-validation, feature correlation analysis, and cost-sensitive threshold tuning for cardiovascular risk prediction. | Optimized recall to eliminate false negatives in high-risk patient subgroups. |
-| **🎭 Real-Time Facial Emotion CNN (DeepFER)** | Convolutional neural networks trained on FER-2013 dataset integrated with OpenCV webcam streaming pipelines. | Sub-25ms per-frame classification with live bounding-box emotion overlays. |
+| **Industrial Steel-Defect Classification & Reliability** | `98.89%` test accuracy & Macro-F1 (Fine-Tuned EfficientNetB0, `3/270` misclassified on untouched NEU-CLS test split); `59.2 FPS` / `4.9 MB` (Custom 4-Stage CNN); Grad-CAM + `compute_reliability_metrics_v3.py` | [Surface-AI](https://github.com/YashwanthNavari/Surface-AI) |
+| **Automated CI/CD Release Assurance on AWS** | `528 / 528` passing Vitest tests; `47`-rule deterministic failure analyzer; Docker Compose + Caddy HTTPS on AWS EC2 + Amplify + AES256 S3 + CloudWatch | [releascope](https://github.com/YashwanthNavari/releascope) |
+| **Clinical Big Data Lakehouse & Risk Stratification** | `101,766` inpatient encounters (`71,518` patients, UCI Diabetes 130-US); Hadoop HDFS + Hive + PySpark + leakage-controlled XGBoost + SHAP | [Patient360](https://github.com/YashwanthNavari/Patient360-Big-Data-Analytics) |
+| **Speech AI Transcription & Highlight Scoring** | FastAPI + Next.js 15 pipeline with Faster-Whisper, Silero VAD, word-level timestamps (SRT/WebVTT/JSON), and 7-factor weighted highlight scoring *(automated rendering planned)* | AI Clipping Studio *(Private)* |
+| **24-Hour Predictive Waste Fill-Level Forecasting** | XGBoost forecasting model trained on `876,000` hourly observations across `100` monitored bins over `24` months for a `24`-hour prediction horizon | [Portfolio](https://navariyashwanthreddy.vercel.app/) |
+| **Formal Hardware Intellectual Property** | **Government of India Design Registration No. 470097-001** (*IoT Connectivity Device*, Intellectual Property Office, August 2025) | [Chapter 09](#chapter-08--research-and-recognition) |
 
 ---
 
-<!-- ==================================================================== -->
-<!-- SECTION 15: AUTOMATED CI/CD & DEPLOYMENT LIFECYCLE -->
-<!-- ==================================================================== -->
-<p align="center">
-  <img src="https://raw.githubusercontent.com/YashwanthNavari/YashwanthNavari/main/profile/section-cicd-lifecycle.svg?v=3" width="100%" alt="CI/CD Lifecycle" />
-</p>
+<a id="chapter-08--research-and-recognition"></a>
+
+## Chapter 09 · Innovation & Intellectual Property
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/YashwanthNavari/YashwanthNavari/main/profile/cicd-lifecycle.svg?v=3" width="100%" alt="CI/CD Automation Flow" />
+  <img src="assets/editorial/patent-plate.svg" width="100%" alt="Government of India Design Registration No. 470097-001 — IoT Connectivity Device" />
 </p>
+
+- **Registered Design:** *IoT Connectivity Device* — **Design Registration No. 470097-001**
+- **Issuing Authority:** Intellectual Property Office, Government of India (**August 2025**)
+- **Engineering Significance:** Translates connected-systems architecture—bridging edge sensor telemetry, microcontroller serial buses, and power-conscious M2M communication—into a formally protected hardware design.
 
 ---
 
-<!-- ==================================================================== -->
-<!-- SECTION 16: MASTER TECH ARSENAL -->
-<!-- ==================================================================== -->
-<p align="center">
-  <img src="https://raw.githubusercontent.com/YashwanthNavari/YashwanthNavari/main/profile/section-tech-arsenal.svg?v=3" width="100%" alt="Master Tech Arsenal" />
-</p>
+## Chapter 10 · Research & Publications, Hackathons & Certifications
 
-<div align="center">
+### Research & Publications
+- **Accepted Manuscript (Awaiting Publication): *Risk-Calibrated Adaptive Multi-Agent Orchestration***
+  - **Problem Investigated:** Standard multi-agent LLM workflows often route queries with fixed confidence assumptions, compounding errors when upstream tool or retrieval steps are uncertain.
+  - **Objective & Proposed Approach:** Investigates adaptive orchestration policies that calibrate routing and execution decisions against estimated task risk, building on deterministic fallback and arbitration patterns.
+  - **Status:** Accepted manuscript (not yet published).
+- **Applied Empirical Research:** Comparative benchmarking of scratch CNNs vs. transfer learning under CPU latency constraints (**Surface AI**), and leakage-controlled clinical risk modeling (**Patient360**).
 
-<img src="https://skillicons.dev/icons?i=python,java,go,ts,js,c,cpp,mysql,postgres,mongodb,react,html,css,tailwind,fastapi,flask,nodejs,express,tensorflow,pytorch,opencv,scikitlearn,aws,docker,linux,bash,arduino,git,github,postman&theme=dark&perline=10" alt="Skill Icons" />
+### Hackathons & Technical Events
+- **Pixels to Products — Cloudinary AI Hackathon 2026** *(HackIndia · Team Build Bros · Sep 15, 2026)* — Built and deployed *SecureFlow AI* for unified AI media tagging, moderation, and transformation.
+- **First Commit — Bharat Builds Tour 2026** *(WeMakeDevs × AWS · Sep 20, 2026)* — Participated in Event 01 of the Bharat Builds Tour, collaborating on cloud-backed rapid prototyping.
 
-<br><br>
+### Verified Certifications (14 Credentials)
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=19&pause=1000&color=F97316&center=true&vCenter=true&width=1000&lines=Python+>>+TensorFlow+>>+PyTorch+>>+Scikit-Learn+>>+OpenCV;FastAPI+>>+Flask+>>+Node.js+>>+Express+>>+REST+APIs;PostgreSQL+>>+MySQL+>>+MongoDB+>>+Redis;ESP32+>>+Arduino+>>+Embedded+C+>>+M2M+Hardware;AWS+>>+Docker+>>+Linux+>>+Git+CI%2FCD" alt="Arsenal Typing" />
-
-</div>
-
-<br>
-
-<details open>
-<summary><b>🔥 Comprehensive Layer-by-Layer Technology Matrix</b></summary>
-
-<br>
-
-| Domain Layer | Technologies & Frameworks | Methodological Focus |
+| Domain Group | Certifications & Issuing Organizations | Technical Focus |
 | :--- | :--- | :--- |
-| **🧠 Intelligence & ML** | `Python`, `PyTorch`, `TensorFlow`, `Scikit-Learn`, `OpenCV`, `YOLO`, `Pandas`, `NumPy`, `Hugging Face`, `Gradio` | SMOTE, Cost-Sensitive Classification, Threshold Tuning, CNNs, Object Detection, Latent Embeddings, Feature Engineering |
-| **🏗️ Backend & Services** | `FastAPI`, `Flask`, `Node.js`, `Express.js`, `Java`, `Go`, `RESTful APIs`, `WebSockets` | Async Coroutines, Connection Pooling, Deadlock-Free Scheduling, Microservices, Middleware Security |
-| **🖲️ IoT & Embedded Hardware** | `Embedded C`, `Arduino IDE`, `ESP32`, `Microcontrollers`, `PCB Design`, `M2M Protocols`, `Sensors` | Government Design Patent No. 470097-001, Power State Tuning, Edge-to-Cloud Telemetry, Hardware Serial Buses |
-| **🗄️ Database & Storage** | `PostgreSQL`, `MySQL`, `SQLite`, `MongoDB`, `Redis` | ACID Transactions, Index Optimization, Normalization, Query Caching, Relational Integrity |
-| **🖥️ Frontend & Visualization** | `React.js`, `TypeScript`, `JavaScript (ES6+)`, `Tailwind CSS`, `HTML5`, `CSS3`, `Streamlit`, `WebGL` | Reactive State Management, Dynamic 3D Portfolios, Component Reusability, Client-Side WASM Rendering |
-| **☁️ DevOps, Cloud & Tools** | `AWS`, `Docker`, `Linux / Bash`, `Git`, `GitHub Actions`, `Postman`, `VS Code` | Containerization, CI/CD Automation, Zero-Trust Access, Defect Isolation, Serverless Hosting |
-
-</details>
+| **Software & Algorithms** | **Duke University** (*Java Programming: Solving Problems with Software*) · **University of Alberta** (*Object-Oriented Design & Design Patterns*) · **Packt** (*Data Structures & Algorithms Using Python*) · **HackerRank** (*Frontend Developer React*, *Go Basic*) | Data structures, OOP patterns, reactive UI engineering, and systems programming |
+| **IoT & Embedded Systems** | **UC Irvine** (*The Arduino Platform & C Programming*, *Interfacing with the Arduino Microcontroller*) | Embedded C firmware, GPIO/serial interfacing, and microcontroller hardware |
+| **Security & Emerging Tech** | **NYU Tandon** (*Introduction to Cyber Attacks & Defensive Systems*) · **Fractal Analytics** (*Quantum Computing For Everyone*) · **Technion** (*Nanotechnology and Nanosensors*) | Network defense, threat modeling, and foundational quantum/sensor concepts |
+| **Communication** | **Georgia Institute of Technology** (*Professional Technical Communications*) | Technical documentation and engineering specification writing |
 
 ---
 
-<!-- ==================================================================== -->
-<!-- SECTION 17: ENGINEERING PHILOSOPHY & PRINCIPLES -->
-<!-- ==================================================================== -->
+## Chapter 11 · GitHub Engineering Analytics
+
+Automated daily data report synchronized from the GitHub REST/GraphQL API and contribution calendar. Account-wide GitHub repository metrics (`32` repositories) are tracked separately from curated portfolio project counts (`29` projects).
+
 <p align="center">
-  <img src="https://raw.githubusercontent.com/YashwanthNavari/YashwanthNavari/main/profile/section-philosophy.svg?v=3" width="100%" alt="Engineering Philosophy and Principles" />
-</p>
-
-```
-┌────────────────────────────────────────────────────────────────────────────────────────┐
-│                          FIRST-PRINCIPLES SYSTEMS AXIOMS                               │
-├────────────────────────────────────────────────────────────────────────────────────────┤
-│ 1. ZERO DATA LEAKAGE: Transform parameters fit exclusively inside cross-validation.    │
-│ 2. DETERMINISTIC HARDWARE: Memory-safe C firmware with hardware interrupt prioritization│
-│ 3. ZERO-TRUST DEFENSE: Microservices enforce strict RBAC and cryptographic signatures.  │
-│ 4. RESILIENT ASYNC FLOWS: Non-blocking coroutines with bounded pools and circuit break.│
-└────────────────────────────────────────────────────────────────────────────────────────┘
-```
-
----
-
-<!-- ==================================================================== -->
-<!-- SECTION 18: COLLABORATION PROTOCOL & INQUIRIES -->
-<!-- ==================================================================== -->
-<p align="center">
-  <img src="https://raw.githubusercontent.com/YashwanthNavari/YashwanthNavari/main/profile/section-collaboration-protocol.svg?v=3" width="100%" alt="Collaboration Protocol" />
+  <img src="assets/analytics/analytics-overview.svg" width="100%" alt="GitHub Account Overview Analytics" />
 </p>
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/YashwanthNavari/YashwanthNavari/main/profile/collaboration-protocol.svg?v=3" width="100%" alt="Collaboration Guidelines" />
+  <img src="assets/analytics/contribution-calendar.svg" width="100%" alt="GitHub 365-Day Contribution Calendar" />
+</p>
+
+<p align="center">
+  <img src="assets/analytics/contribution-trends.svg" width="100%" alt="GitHub Monthly and Weekly Contribution Trends" />
+</p>
+
+<p align="center">
+  <img src="assets/analytics/language-analysis.svg" width="100%" alt="GitHub Byte-Weighted Language Analysis" />
+</p>
+
+<p align="center">
+  <img src="assets/analytics/repository-rankings.svg" width="100%" alt="GitHub Repository Rankings and Recent Activity" />
+</p>
+
+<p align="center">
+  <img src="assets/analytics/development-activity.svg" width="100%" alt="GitHub Development Activity Breakdown" />
 </p>
 
 ---
 
-<!-- ==================================================================== -->
-<!-- SECTION 19: VERIFIED ACADEMIC CREDENTIALS -->
-<!-- ==================================================================== -->
-<p align="center">
-  <img src="https://raw.githubusercontent.com/YashwanthNavari/YashwanthNavari/main/profile/section-credentials.svg?v=3" width="100%" alt="Academic Credentials" />
-</p>
+## Chapter 12 · Current Direction & Professional Network
 
-My engineering foundation is reinforced by rigorous coursework, practical certifications, and verified credentials across algorithms, systems design, quantum computing, and networking:
+I am continuing to build at the intersection of **explainable computer vision**, **speech & multi-agent AI**, **leakage-controlled ML**, and **AWS/Docker production engineering**.
 
-| Focus Area | Course / Certification | Issuing Organization | Verification Status |
-| :--- | :--- | :--- | :---: |
-| <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f3c6/512.gif" width="24" alt="Trophy"/> **Advanced Algorithms** | Java Programming: Solving Problems with Software | **Duke University** (via Coursera) | Verified |
-| <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f3c6/512.gif" width="24" alt="Trophy"/> **Data Engineering** | Data Structures & Algorithms Using Python | **Packt** (via Coursera) | Verified |
-| <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f3c6/512.gif" width="24" alt="Trophy"/> **Quantum Systems** | Quantum Computing For Everyone | **Fractal Analytics** (via Coursera) | Verified |
-| <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f3c6/512.gif" width="24" alt="Trophy"/> **Software Architecture** | Object-Oriented Design & Design Patterns | **University of Alberta** (via Coursera) | Verified |
-| <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f3c6/512.gif" width="24" alt="Trophy"/> **Embedded Systems** | The Arduino Platform & C Programming | **UC Irvine** (via Coursera) | Verified |
-| <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f3c6/512.gif" width="24" alt="Trophy"/> **Microcontroller IO** | Interfacing with the Arduino Microcontroller | **UC Irvine** (via Coursera) | Verified |
-| <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f3c6/512.gif" width="24" alt="Trophy"/> **Network Security** | Introduction to Cyber Attacks & Defensive Systems | **NYU Tandon School of Engineering** | Verified |
-| <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f3c6/512.gif" width="24" alt="Trophy"/> **Nanotechnology** | Nanotechnology and Nanosensors | **Technion - Israel Institute of Tech** | Verified |
-| <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f3c6/512.gif" width="24" alt="Trophy"/> **Frontend Development** | Frontend Developer (React) Skill Certificate | **HackerRank** | Verified |
-| <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f3c6/512.gif" width="24" alt="Trophy"/> **Backend Systems** | Go (Basic) Programming Proficiency | **HackerRank** | Verified |
-| <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f3c6/512.gif" width="24" alt="Trophy"/> **Technical Writing** | Professional Technical Communications | **Georgia Institute of Technology** | Verified |
+| Platform | Profile Link |
+| :--- | :--- |
+| **Portfolio** | [navariyashwanthreddy.vercel.app](https://navariyashwanthreddy.vercel.app/) |
+| **LinkedIn** | [linkedin.com/in/navari-yashwanth-reddy](https://www.linkedin.com/in/navari-yashwanth-reddy/) |
+| **GitHub** | [github.com/YashwanthNavari](https://github.com/YashwanthNavari) |
+| **HackIndia** | [hackindia.org/profile/navari_yashwanth_reddy](https://hackindia.org/profile/navari_yashwanth_reddy) |
+| **WeMakeDevs** | [wemakedevs.org/yashwanthreddy](https://www.wemakedevs.org/yashwanthreddy) |
+| **Email** | [ekomotsu@gmail.com](mailto:ekomotsu@gmail.com) |
 
 ---
 
-<!-- ==================================================================== -->
-<!-- SECTION 20: COMMAND NETWORK HANDSHAKE -->
-<!-- ==================================================================== -->
+## Chapter 13 · Signed Conclusion
+
 <p align="center">
-  <img src="https://raw.githubusercontent.com/YashwanthNavari/YashwanthNavari/main/profile/section-comm-links.svg?v=3" width="100%" alt="Command Network Handshake" />
+  <img src="assets/editorial/signed-colophon.svg" width="100%" alt="Signed Conclusion — Navari Yashwanth Reddy" />
 </p>
-
-<div align="center">
-
-<img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f44b_1f3fd/512.gif" alt="Wave Greeting" width="48" />
-
-<br><br>
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/navari-yashwanth-reddy-4a7065357/)
-[![3D Interactive Portfolio](https://img.shields.io/badge/3D_Portfolio-0f172a?style=for-the-badge&logo=webgl&logoColor=F97316)](https://yashwanthnavari.github.io/yashwanth-portfolio/)
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/YashwanthNavari)
-[![HackerRank](https://img.shields.io/badge/HackerRank-2EC866?style=for-the-badge&logo=hackerrank&logoColor=white)](https://www.hackerrank.com/profile/ekomotsu)
-
-<br><br>
-
-<!-- ==================================================================== -->
-<!-- 21. MASTER FOOTER COMMAND BANNER (CUSTOM BESPOKE VECTOR SVG) -->
-<!-- ==================================================================== -->
-<p align="center">
-  <img src="https://raw.githubusercontent.com/YashwanthNavari/YashwanthNavari/main/profile/footer-command-banner.svg?v=3" width="100%" alt="Footer Command Banner" />
-</p>
-
-</div>

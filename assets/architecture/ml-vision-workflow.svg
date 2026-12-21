@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 230" width="100%" role="img" aria-label="ML and Computer Vision Architecture">
+  <title>ML and Computer Vision Architecture</title>
+  <desc>Four-stage leakage-controlled machine learning and computer vision pipeline.</desc>
+  <rect width="960" height="230" fill="#F5F1E9" />
+  
+  <rect x="0.5" y="0.5" width="959" height="229" fill="#F5F1E9" stroke="#D7D0C3" stroke-width="1" />
+  <text x="48" y="34" font-family="'IBM Plex Mono', Consolas, 'Liberation Mono', monospace" font-size="10" fill="#803F46" letter-spacing="2">CHAPTER 06 // ARCHITECTURE I — ML &amp; COMPUTER VISION PIPELINE</text>
+  <text x="912" y="34" text-anchor="end" font-family="'IBM Plex Mono', Consolas, 'Liberation Mono', monospace" font-size="10" fill="#77736B">LEAKAGE-CONTROLLED</text>
+  
+  <g transform="translate(48, 56)">
+    <rect x="0" y="0" width="196" height="118" fill="#EAE5DA" stroke="#D7D0C3" stroke-width="1" />
+    <line x1="0" y1="0" x2="196" y2="0" stroke="#803F46" stroke-width="2" />
+    <text x="14" y="22" font-family="'IBM Plex Mono', Consolas, 'Liberation Mono', monospace" font-size="9.5" fill="#803F46" letter-spacing="1.2">01 · INGESTION</text>
+    <text x="14" y="46" font-family="'Cormorant Garamond', Georgia, 'Times New Roman', serif" font-size="17" font-weight="700" fill="#25231F">Splits &amp;amp; Lakehouse</text>
+    <line x1="14" y1="58" x2="182" y2="58" stroke="#D7D0C3" stroke-width="1" />
+    <text x="14" y="78" font-family="'Manrope', 'Segoe UI', Arial, sans-serif" font-size="11.5" fill="#77736B">Stratified CV isolation</text>
+    <text x="14" y="96" font-family="'Manrope', 'Segoe UI', Arial, sans-serif" font-size="11.5" fill="#77736B">HDFS / Hive / Pandas</text>
+  </g>
+  <line x1="244" y1="115" x2="272" y2="115" stroke="#803F46" stroke-width="1.2" /><polygon points="272,115 266,111.5 266,118.5" fill="#803F46" />
+  
+  <g transform="translate(272, 56)">
+    <rect x="0" y="0" width="196" height="118" fill="#EAE5DA" stroke="#D7D0C3" stroke-width="1" />
+    
+    <text x="14" y="22" font-family="'IBM Plex Mono', Consolas, 'Liberation Mono', monospace" font-size="9.5" fill="#803F46" letter-spacing="1.2">02 · PREPROCESS</text>
+    <text x="14" y="46" font-family="'Cormorant Garamond', Georgia, 'Times New Roman', serif" font-size="17" font-weight="700" fill="#25231F">Features &amp;amp; Balance</text>
+    <line x1="14" y1="58" x2="182" y2="58" stroke="#D7D0C3" stroke-width="1" />
+    <text x="14" y="78" font-family="'Manrope', 'Segoe UI', Arial, sans-serif" font-size="11.5" fill="#77736B">SMOTE inside CV folds</text>
+    <text x="14" y="96" font-family="'Manrope', 'Segoe UI', Arial, sans-serif" font-size="11.5" fill="#77736B">Augmentation &amp;amp; scaling</text>
+  </g>
+  <line x1="468" y1="115" x2="496" y2="115" stroke="#803F46" stroke-width="1.2" /><polygon points="496,115 490,111.5 490,118.5" fill="#803F46" />
+  
+  <g transform="translate(496, 56)">
+    <rect x="0" y="0" width="196" height="118" fill="#EAE5DA" stroke="#D7D0C3" stroke-width="1" />
+    
+    <text x="14" y="22" font-family="'IBM Plex Mono', Consolas, 'Liberation Mono', monospace" font-size="9.5" fill="#803F46" letter-spacing="1.2">03 · MODEL &amp;amp; XAI</text>
+    <text x="14" y="46" font-family="'Cormorant Garamond', Georgia, 'Times New Roman', serif" font-size="17" font-weight="700" fill="#25231F">Training &amp;amp; Attribution</text>
+    <line x1="14" y1="58" x2="182" y2="58" stroke="#D7D0C3" stroke-width="1" />
+    <text x="14" y="78" font-family="'Manrope', 'Segoe UI', Arial, sans-serif" font-size="11.5" fill="#77736B">CNN / YOLO / XGBoost</text>
+    <text x="14" y="96" font-family="'Manrope', 'Segoe UI', Arial, sans-serif" font-size="11.5" fill="#77736B">Grad-CAM &amp;amp; TreeSHAP</text>
+  </g>
+  <line x1="692" y1="115" x2="720" y2="115" stroke="#803F46" stroke-width="1.2" /><polygon points="720,115 714,111.5 714,118.5" fill="#803F46" />
+  
+  <g transform="translate(720, 56)">
+    <rect x="0" y="0" width="192" height="118" fill="#EAE5DA" stroke="#D7D0C3" stroke-width="1" />
+    <line x1="0" y1="0" x2="192" y2="0" stroke="#803F46" stroke-width="2" />
+    <text x="14" y="22" font-family="'IBM Plex Mono', Consolas, 'Liberation Mono', monospace" font-size="9.5" fill="#803F46" letter-spacing="1.2">04 · SERVING</text>
+    <text x="14" y="46" font-family="'Cormorant Garamond', Georgia, 'Times New Roman', serif" font-size="17" font-weight="700" fill="#25231F">Inference &amp;amp; UI</text>
+    <line x1="14" y1="58" x2="178" y2="58" stroke="#D7D0C3" stroke-width="1" />
+    <text x="14" y="78" font-family="'Manrope', 'Segoe UI', Arial, sans-serif" font-size="11.5" fill="#77736B">FastAPI / Streamlit</text>
+    <text x="14" y="96" font-family="'Manrope', 'Segoe UI', Arial, sans-serif" font-size="11.5" fill="#77736B">Calibrated thresholds</text>
+  </g>
+  <text x="48" y="204" font-family="'IBM Plex Mono', Consolas, 'Liberation Mono', monospace" font-size="10" fill="#77736B">IMPLEMENTED IN: SURFACE AI · PATIENT360 · EMI-INTELLIRISK · NEUROVISION</text>
+
+</svg>
