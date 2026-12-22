@@ -43,36 +43,36 @@
   <line x1="48" y1="48" x2="912" y2="48" stroke="#D9DEE7" stroke-width="1" />
 
   <text x="48" y="84" font-family="'Bricolage Grotesque', 'Space Grotesk', 'Segoe UI', Arial, sans-serif" font-size="27" font-weight="800" fill="#151922" letter-spacing="-0.5">Development Activity <tspan font-family="'Instrument Serif', 'Cormorant Garamond', Georgia, 'Times New Roman', serif" font-style="italic" font-weight="400" fill="#3457D5">Breakdown</tspan></text>
-  <text x="48" y="107" font-family="'Manrope', 'Segoe UI', Arial, sans-serif" font-size="13" fill="#667085">Synchronized from GitHub REST API &amp; contribution calendar (GraphQL runs in Actions).</text>
+  <text x="48" y="107" font-family="'Manrope', 'Segoe UI', Arial, sans-serif" font-size="13" fill="#667085">Synchronized from GitHub GraphQL contributionsCollection.</text>
 
   
   <g transform="translate(48, 126)">
     <rect x="0" y="0" width="206" height="112" rx="8" fill="#FFFFFF" stroke="#D9DEE7" stroke-width="1" filter="url(#elev)" />
     <line x1="0" y1="0" x2="206" y2="0" stroke="#3457D5" stroke-width="2.5" />
-    <text x="16" y="26" font-family="'IBM Plex Mono', Consolas, 'Liberation Mono', monospace" font-size="9" font-weight="600" fill="#667085">CONTRIBUTIONS</text>
-    <text x="16" y="68" font-family="'Syne', 'Space Grotesk', 'Segoe UI', Arial, sans-serif" font-size="28" font-weight="800" fill="#3457D5">338</text>
-    <text x="16" y="92" font-family="'IBM Plex Mono', Consolas, 'Liberation Mono', monospace" font-size="9" fill="#667085">Contribution calendar</text>
+    <text x="16" y="26" font-family="'IBM Plex Mono', Consolas, 'Liberation Mono', monospace" font-size="9" font-weight="600" fill="#667085">COMMITS</text>
+    <text x="16" y="68" font-family="'Syne', 'Space Grotesk', 'Segoe UI', Arial, sans-serif" font-size="28" font-weight="800" fill="#3457D5">315</text>
+    <text x="16" y="92" font-family="'IBM Plex Mono', Consolas, 'Liberation Mono', monospace" font-size="9" fill="#667085">12 months (GraphQL)</text>
   </g>
   <g transform="translate(268, 126)">
     <rect x="0" y="0" width="206" height="112" rx="8" fill="#FFFFFF" stroke="#D9DEE7" stroke-width="1" filter="url(#elev)" />
     <line x1="0" y1="0" x2="206" y2="0" stroke="#D9DEE7" stroke-width="2.5" />
-    <text x="16" y="26" font-family="'IBM Plex Mono', Consolas, 'Liberation Mono', monospace" font-size="9" font-weight="600" fill="#667085">ACTIVE DAYS</text>
-    <text x="16" y="68" font-family="'Syne', 'Space Grotesk', 'Segoe UI', Arial, sans-serif" font-size="28" font-weight="800" fill="#151922">58 / 366</text>
-    <text x="16" y="92" font-family="'IBM Plex Mono', Consolas, 'Liberation Mono', monospace" font-size="9" fill="#667085">Days with &gt;= 1 event</text>
+    <text x="16" y="26" font-family="'IBM Plex Mono', Consolas, 'Liberation Mono', monospace" font-size="9" font-weight="600" fill="#667085">PULL REQUESTS</text>
+    <text x="16" y="68" font-family="'Syne', 'Space Grotesk', 'Segoe UI', Arial, sans-serif" font-size="28" font-weight="800" fill="#151922">5</text>
+    <text x="16" y="92" font-family="'IBM Plex Mono', Consolas, 'Liberation Mono', monospace" font-size="9" fill="#667085">Opened / merged</text>
   </g>
   <g transform="translate(488, 126)">
     <rect x="0" y="0" width="206" height="112" rx="8" fill="#FFFFFF" stroke="#D9DEE7" stroke-width="1" filter="url(#elev)" />
     <line x1="0" y1="0" x2="206" y2="0" stroke="#D9DEE7" stroke-width="2.5" />
-    <text x="16" y="26" font-family="'IBM Plex Mono', Consolas, 'Liberation Mono', monospace" font-size="9" font-weight="600" fill="#667085">PUBLIC PUSHES</text>
-    <text x="16" y="68" font-family="'Syne', 'Space Grotesk', 'Segoe UI', Arial, sans-serif" font-size="28" font-weight="800" fill="#151922">5</text>
-    <text x="16" y="92" font-family="'IBM Plex Mono', Consolas, 'Liberation Mono', monospace" font-size="9" fill="#667085">Plus 1 create events</text>
+    <text x="16" y="26" font-family="'IBM Plex Mono', Consolas, 'Liberation Mono', monospace" font-size="9" font-weight="600" fill="#667085">ISSUES</text>
+    <text x="16" y="68" font-family="'Syne', 'Space Grotesk', 'Segoe UI', Arial, sans-serif" font-size="28" font-weight="800" fill="#151922">0</text>
+    <text x="16" y="92" font-family="'IBM Plex Mono', Consolas, 'Liberation Mono', monospace" font-size="9" fill="#667085">Opened (GraphQL)</text>
   </g>
   <g transform="translate(708, 126)">
     <rect x="0" y="0" width="206" height="112" rx="8" fill="#FFFFFF" stroke="#D9DEE7" stroke-width="1" filter="url(#elev)" />
     <line x1="0" y1="0" x2="206" y2="0" stroke="#D9DEE7" stroke-width="2.5" />
-    <text x="16" y="26" font-family="'IBM Plex Mono', Consolas, 'Liberation Mono', monospace" font-size="9" font-weight="600" fill="#667085">ORIGINAL REPOS</text>
-    <text x="16" y="68" font-family="'Syne', 'Space Grotesk', 'Segoe UI', Arial, sans-serif" font-size="28" font-weight="800" fill="#151922">32 / 32</text>
-    <text x="16" y="92" font-family="'IBM Plex Mono', Consolas, 'Liberation Mono', monospace" font-size="9" fill="#667085">100% original codebases</text>
+    <text x="16" y="26" font-family="'IBM Plex Mono', Consolas, 'Liberation Mono', monospace" font-size="9" font-weight="600" fill="#667085">REPOS CREATED</text>
+    <text x="16" y="68" font-family="'Syne', 'Space Grotesk', 'Segoe UI', Arial, sans-serif" font-size="28" font-weight="800" fill="#151922">30</text>
+    <text x="16" y="92" font-family="'IBM Plex Mono', Consolas, 'Liberation Mono', monospace" font-size="9" fill="#667085">12 months (GraphQL)</text>
   </g>
 
 </svg>
