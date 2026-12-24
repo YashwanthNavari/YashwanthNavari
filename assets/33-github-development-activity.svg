@@ -50,7 +50,7 @@
     <rect x="0" y="0" width="206" height="112" rx="8" fill="#FFFFFF" stroke="#D9DEE7" stroke-width="1" filter="url(#elev)" />
     <line x1="0" y1="0" x2="206" y2="0" stroke="#3457D5" stroke-width="2.5" />
     <text x="16" y="26" font-family="'IBM Plex Mono', Consolas, 'Liberation Mono', monospace" font-size="9" font-weight="600" fill="#667085">COMMITS</text>
-    <text x="16" y="68" font-family="'Syne', 'Space Grotesk', 'Segoe UI', Arial, sans-serif" font-size="28" font-weight="800" fill="#3457D5">342</text>
+    <text x="16" y="68" font-family="'Syne', 'Space Grotesk', 'Segoe UI', Arial, sans-serif" font-size="28" font-weight="800" fill="#3457D5">359</text>
     <text x="16" y="92" font-family="'IBM Plex Mono', Consolas, 'Liberation Mono', monospace" font-size="9" fill="#667085">12 months (GraphQL)</text>
   </g>
   <g transform="translate(268, 126)">
