@@ -58,8 +58,8 @@
             <text x="66" y="238.3" text-anchor="end" font-family="'IBM Plex Mono', Consolas, 'Liberation Mono', monospace" font-size="8.5" fill="#667085">31</text><line x1="76" y1="196.7" x2="544" y2="196.7" stroke="#D9DEE7" stroke-width="0.8" stroke-dasharray="3 3" />
             <text x="66" y="199.7" text-anchor="end" font-family="'IBM Plex Mono', Consolas, 'Liberation Mono', monospace" font-size="8.5" fill="#667085">62</text><line x1="76" y1="158.0" x2="544" y2="158.0" stroke="#D9DEE7" stroke-width="0.8" stroke-dasharray="3 3" />
             <text x="66" y="161.0" text-anchor="end" font-family="'IBM Plex Mono', Consolas, 'Liberation Mono', monospace" font-size="8.5" fill="#667085">93</text>
-  <path d="M 76.0,264.0 C 97.3,264.0 97.3,264.0 118.5,264.0 C 139.8,264.0 139.8,245.3 161.1,245.3 C 182.4,245.3 182.4,197.9 203.6,197.9 C 224.9,197.9 224.9,274.0 246.2,274.0 C 267.5,274.0 267.5,270.3 288.7,270.3 C 310.0,270.3 310.0,235.3 331.3,235.3 C 352.5,235.3 352.5,236.6 373.8,236.6 C 395.1,236.6 395.1,158.0 416.4,158.0 C 437.6,158.0 437.6,191.7 458.9,191.7 C 480.2,191.7 480.2,256.5 501.5,256.5 C 522.7,256.5 522.7,199.2 544.0,199.2 L 544.0,274 L 76.0,274 Z" fill="url(#v3Area)" />
-  <path d="M 76.0,264.0 C 97.3,264.0 97.3,264.0 118.5,264.0 C 139.8,264.0 139.8,245.3 161.1,245.3 C 182.4,245.3 182.4,197.9 203.6,197.9 C 224.9,197.9 224.9,274.0 246.2,274.0 C 267.5,274.0 267.5,270.3 288.7,270.3 C 310.0,270.3 310.0,235.3 331.3,235.3 C 352.5,235.3 352.5,236.6 373.8,236.6 C 395.1,236.6 395.1,158.0 416.4,158.0 C 437.6,158.0 437.6,191.7 458.9,191.7 C 480.2,191.7 480.2,256.5 501.5,256.5 C 522.7,256.5 522.7,199.2 544.0,199.2" fill="none" stroke="#3457D5" stroke-width="2.2" />
+  <path d="M 76.0,264.0 C 97.3,264.0 97.3,264.0 118.5,264.0 C 139.8,264.0 139.8,245.3 161.1,245.3 C 182.4,245.3 182.4,197.9 203.6,197.9 C 224.9,197.9 224.9,274.0 246.2,274.0 C 267.5,274.0 267.5,270.3 288.7,270.3 C 310.0,270.3 310.0,235.3 331.3,235.3 C 352.5,235.3 352.5,236.6 373.8,236.6 C 395.1,236.6 395.1,158.0 416.4,158.0 C 437.6,158.0 437.6,191.7 458.9,191.7 C 480.2,191.7 480.2,256.5 501.5,256.5 C 522.7,256.5 522.7,189.2 544.0,189.2 L 544.0,274 L 76.0,274 Z" fill="url(#v3Area)" />
+  <path d="M 76.0,264.0 C 97.3,264.0 97.3,264.0 118.5,264.0 C 139.8,264.0 139.8,245.3 161.1,245.3 C 182.4,245.3 182.4,197.9 203.6,197.9 C 224.9,197.9 224.9,274.0 246.2,274.0 C 267.5,274.0 267.5,270.3 288.7,270.3 C 310.0,270.3 310.0,235.3 331.3,235.3 C 352.5,235.3 352.5,236.6 373.8,236.6 C 395.1,236.6 395.1,158.0 416.4,158.0 C 437.6,158.0 437.6,191.7 458.9,191.7 C 480.2,191.7 480.2,256.5 501.5,256.5 C 522.7,256.5 522.7,189.2 544.0,189.2" fill="none" stroke="#3457D5" stroke-width="2.2" />
   
     <circle cx="76.0" cy="264.0" r="3" fill="#FFFFFF" stroke="#3457D5" stroke-width="2" />
     <text x="76.0" y="292" text-anchor="middle" font-family="'IBM Plex Mono', Consolas, 'Liberation Mono', monospace" font-size="8.5" fill="#667085">01</text>
@@ -94,7 +94,7 @@
     <circle cx="501.5" cy="256.5" r="3" fill="#FFFFFF" stroke="#3457D5" stroke-width="2" />
     <text x="501.5" y="292" text-anchor="middle" font-family="'IBM Plex Mono', Consolas, 'Liberation Mono', monospace" font-size="8.5" fill="#667085">11</text>
   
-    <circle cx="544.0" cy="199.2" r="3" fill="#FFFFFF" stroke="#3457D5" stroke-width="2" />
+    <circle cx="544.0" cy="189.2" r="3" fill="#FFFFFF" stroke="#3457D5" stroke-width="2" />
     <text x="544.0" y="292" text-anchor="middle" font-family="'IBM Plex Mono', Consolas, 'Liberation Mono', monospace" font-size="8.5" fill="#667085">12</text>
   
 
@@ -119,8 +119,8 @@
     <text x="892" y="232" text-anchor="end" font-family="'IBM Plex Mono', Consolas, 'Liberation Mono', monospace" font-size="9.5" font-weight="600" fill="#667085">31</text>
     <text x="616" y="252" font-family="'IBM Plex Mono', Consolas, 'Liberation Mono', monospace" font-size="9.5" fill="#151922">Thu</text>
     <rect x="652" y="243" width="168" height="10" rx="5" fill="#EEF1F6" />
-    <rect x="652" y="243" width="81" height="10" rx="5" fill="#151922" opacity="0.75" />
-    <text x="892" y="252" text-anchor="end" font-family="'IBM Plex Mono', Consolas, 'Liberation Mono', monospace" font-size="9.5" font-weight="600" fill="#667085">50</text>
+    <rect x="652" y="243" width="94" height="10" rx="5" fill="#151922" opacity="0.75" />
+    <text x="892" y="252" text-anchor="end" font-family="'IBM Plex Mono', Consolas, 'Liberation Mono', monospace" font-size="9.5" font-weight="600" fill="#667085">58</text>
     <text x="616" y="272" font-family="'IBM Plex Mono', Consolas, 'Liberation Mono', monospace" font-size="9.5" fill="#151922">Fri</text>
     <rect x="652" y="263" width="168" height="10" rx="5" fill="#EEF1F6" />
     <rect x="652" y="263" width="168" height="10" rx="5" fill="#3457D5" opacity="1" />
